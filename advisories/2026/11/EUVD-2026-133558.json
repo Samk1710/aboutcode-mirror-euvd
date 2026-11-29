@@ -8,7 +8,7 @@
   "references": "https://www.facebook.com/security/advisories/cve-2026-124851\n",
   "aliases": "CVE-2026-124851\nGHSA-8hpw-86q9-rgx9\n",
   "assigner": "Meta",
-  "epss": 0.34,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "bddfd1ef-dbc2-33bb-81b5-a4cdb1df8db1",

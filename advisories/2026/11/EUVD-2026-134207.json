@@ -10,7 +10,7 @@
   "references": "https://github.com/pion/dtls/security/advisories/GHSA-hhpj-h56m-9f2p\nhttps://github.com/pion/dtls/pull/1234\nhttps://github.com/pion/dtls/commit/410ac0ef28df49757d3a695c10dda75137e1dbf2\nhttps://github.com/pion/dtls/commit/ce84b979bcb5449727b3ea5c57add4e1edb33284\nhttps://github.com/pion/dtls/releases/tag/v3.1.14\nhttps://github.com/pion/dtls/releases/tag/v4.0.0-rc.6\n",
   "aliases": "CVE-2026-135389\n",
   "assigner": "GitHub_M",
-  "epss": 0.64,
+  "epss": 0.74,
   "enisaIdProduct": [
     {
       "id": "43bd14b6-60cd-31c2-a92e-7d4221544e75",

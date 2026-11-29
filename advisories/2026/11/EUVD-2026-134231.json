@@ -10,7 +10,7 @@
   "references": "https://github.com/PrismorSec/prismor/security/advisories/GHSA-9xjv-g2ch-rfhc\nhttps://github.com/PrismorSec/prismor/commit/46ccc2c1fdaa3bad6dd3a077629f3f6528ebac5f\nhttps://github.com/PrismorSec/prismor/releases/tag/v1.57.0\nhttps://github.com/PrismorSec/prismor/blob/v1.56.0/prismor/runtime/server.py#L901-L927\nhttps://www.vulncheck.com/advisories/prismor-before-1.57.0-cross-site-policy-overwrite-via-wildcard-cors-local-api\n",
   "aliases": "CVE-2026-136185\nGHSA-7c69-jrh3-rvpc\n",
   "assigner": "VulnCheck",
-  "epss": 0.66,
+  "epss": 0.9,
   "enisaIdProduct": [
     {
       "id": "7f754e62-2382-3f72-a9cf-2c729d1309a4",

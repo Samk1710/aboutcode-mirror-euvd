@@ -10,7 +10,7 @@
   "references": "https://github.com/openemr/openemr/security/advisories/GHSA-9f97-gqgj-wr6g\nhttps://github.com/openemr/openemr/pull/13965\nhttps://github.com/openemr/openemr/commit/0d9fc442492ca0a37f39c27a4e9b4fb8fbbd74f7\nhttps://github.com/openemr/openemr/releases/tag/v8_5_0\n",
   "aliases": "CVE-2026-134020\n",
   "assigner": "GitHub_M",
-  "epss": 0.44,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "c53260f3-b881-3418-a8b8-80e543d866ff",

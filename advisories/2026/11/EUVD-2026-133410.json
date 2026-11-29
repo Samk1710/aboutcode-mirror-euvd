@@ -10,7 +10,7 @@
   "references": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-p22p-9ph6-gmrh\nhttps://github.com/NousResearch/hermes-agent/pull/154487\nhttps://github.com/NousResearch/hermes-agent/commit/9c44c34ac74bec800ca25c32e7d5e9b1dd47168d\n",
   "aliases": "CVE-2026-130164\n",
   "assigner": "GitHub_M",
-  "epss": 0.16,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "66abe6b2-3fa4-3c46-8061-b837990e4cba",

@@ -10,7 +10,7 @@
   "references": "https://github.com/fosrl/pangolin/security/advisories/GHSA-5h3v-3645-78xj\nhttps://github.com/fosrl/pangolin/commit/9561d23f1e77cdea5d69db820639c0ebc62f03e1\nhttps://github.com/fosrl/pangolin/blob/113b7a0b843df0c6ddc17117618ecfde6d962c9c/server/lib/pathMatch.ts#L19\nhttps://github.com/fosrl/pangolin/releases/tag/1.21.0\nhttps://www.vulncheck.com/advisories/pangolin-before-1.21.0-authentication-bypass-via-url-encoded-slashes-in-path-rules\n",
   "aliases": "CVE-2026-136132\nGHSA-vg9w-pr99-7q53\n",
   "assigner": "VulnCheck",
-  "epss": 0.99,
+  "epss": 1.42,
   "enisaIdProduct": [
     {
       "id": "28a33c37-97d3-34d8-8d1f-8fddeead0f73",
