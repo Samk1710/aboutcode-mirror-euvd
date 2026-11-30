@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445017\nhttps://vuldb.com/vuln/445017/cti\nhttps://vuldb.com/cve/CVE-2026-138099\nhttps://vuldb.com/submit/1071708\nhttps://gist.github.com/12041002/83d48217c60032d27360451620a64703\nhttps://www.tenda.com.cn/\n",
-  "aliases": "CVE-2026-138099\n",
+  "aliases": "CVE-2026-138099\nGHSA-qccv-2x8q-vx5x\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

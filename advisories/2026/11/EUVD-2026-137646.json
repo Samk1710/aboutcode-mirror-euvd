@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445021\nhttps://vuldb.com/vuln/445021/cti\nhttps://vuldb.com/cve/CVE-2026-138103\nhttps://vuldb.com/submit/1073820\nhttps://github.com/ssssssss-team/magic-api/issues/138\nhttps://github.com/ssssssss-team/magic-api/\n",
-  "aliases": "CVE-2026-138103\n",
+  "aliases": "GHSA-m78x-hcrq-f2wv\nCVE-2026-138103\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

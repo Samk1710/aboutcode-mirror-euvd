@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445022\nhttps://vuldb.com/vuln/445022/cti\nhttps://vuldb.com/cve/CVE-2026-138104\nhttps://vuldb.com/submit/1073821\nhttps://github.com/ssssssss-team/magic-api/issues/139\nhttps://github.com/ssssssss-team/magic-api/\n",
-  "aliases": "CVE-2026-138104\n",
+  "aliases": "GHSA-r978-4g5p-fc75\nCVE-2026-138104\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
