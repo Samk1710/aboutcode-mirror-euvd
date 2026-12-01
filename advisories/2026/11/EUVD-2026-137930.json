@@ -6,9 +6,9 @@
   "dateUpdated": "Nov 30, 2026, 12:26:11 AM",
   "baseScore": 0.0,
   "references": "https://gitlab.com/lembark/findbin-libs/-/commit/9cf0a05e97f56899f125d53b9a5e87ea265c9179.patch\nhttps://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes\n",
-  "aliases": "CVE-2026-120359\n",
+  "aliases": "CVE-2026-120359\nGHSA-h25p-9jcq-46r7\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

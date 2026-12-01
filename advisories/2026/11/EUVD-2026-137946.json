@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445162\nhttps://vuldb.com/vuln/445162/cti\nhttps://vuldb.com/cve/CVE-2026-138359\nhttps://vuldb.com/submit/1075850\nhttps://github.com/wujunjing875-max/submit/issues/1\nhttps://itsourcecode.com/\n",
-  "aliases": "CVE-2026-138359\n",
+  "aliases": "GHSA-gf2h-4f7q-r854\nCVE-2026-138359\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "7336dc11-5914-34ca-a3f3-ab436b20145a",

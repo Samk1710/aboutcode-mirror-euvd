@@ -8,7 +8,7 @@
   "references": "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes\n",
   "aliases": "GHSA-3v72-xrq6-8x62\nCVE-2026-130488\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -3,7 +3,7 @@
   "enisaUuid": "f7fcb4b3-7b08-3616-b770-829e25f8fb07",
   "description": "A weakness has been identified in DWS Antik Browser 1.17.0. Affected by this issue is some unknown functionality of the file src/server/index.ts of the component Local API Server. Executing a manipulation can lead to origin validation error. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
   "datePublished": "Nov 25, 2026, 12:45:24 AM",
-  "dateUpdated": "Nov 25, 2026, 12:45:24 AM",
+  "dateUpdated": "Nov 30, 2026, 7:33:24 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",

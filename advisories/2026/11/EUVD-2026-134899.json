@@ -3,7 +3,7 @@
   "enisaUuid": "ca08e484-f625-3121-ae5b-3e6c26689d07",
   "description": "Webmin through 2.670 contains a missing authentication vulnerability in fastrpc.cgi that allows unauthenticated network peers to connect to tcpwrite and tcpread file-transfer listeners without session checks. Attackers can race to connect to the predictable transfer port during cluster operations to steal transferred files or replace staged packages, achieving root code execution.",
   "datePublished": "Nov 25, 2026, 3:20:53 AM",
-  "dateUpdated": "Nov 25, 2026, 3:20:53 AM",
+  "dateUpdated": "Nov 30, 2026, 6:21:47 PM",
   "baseScore": 7.7,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",

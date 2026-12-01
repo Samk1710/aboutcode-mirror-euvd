@@ -8,7 +8,7 @@
   "references": "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch\nhttps://metacpan.org/release/SHAY/libnet-3.17/changes\n",
   "aliases": "GHSA-gpfx-rpc3-h6c9\nCVE-2026-40558\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

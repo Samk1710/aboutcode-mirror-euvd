@@ -3,7 +3,7 @@
   "enisaUuid": "29f709ea-e9f1-3322-bf4d-869b96576368",
   "description": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in useradmin/edit_user.cgi that displays home directory paths without HTML escaping to users with the autohome ACL. A Webmin user with broader Users and Groups rights can store a home path containing script via save_user.cgi, executing it in a restricted sub-administrator's Webmin session.",
   "datePublished": "Nov 25, 2026, 3:20:44 AM",
-  "dateUpdated": "Nov 25, 2026, 3:20:44 AM",
+  "dateUpdated": "Nov 30, 2026, 6:31:57 PM",
   "baseScore": 2.0,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",

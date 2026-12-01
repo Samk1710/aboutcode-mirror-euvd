@@ -3,7 +3,7 @@
   "enisaUuid": "1ce31690-30fb-33c1-a60a-7c3e4df67bb1",
   "description": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in init/mass_systemd.cgi that prints unescaped journalctl output when a systemd service fails to start. Attackers can inject script into the journal via logger or sshd invalid user names, executing it in an administrator's Webmin session.",
   "datePublished": "Nov 25, 2026, 3:21:03 AM",
-  "dateUpdated": "Nov 25, 2026, 3:21:03 AM",
+  "dateUpdated": "Nov 30, 2026, 6:24:12 PM",
   "baseScore": 2.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",

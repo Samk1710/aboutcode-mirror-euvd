@@ -3,7 +3,7 @@
   "enisaUuid": "eb17e3a3-8cef-3495-9d7b-5c85124a1117",
   "description": "pain001-mcp 0.0.72 before 0.0.80 contains a path traversal vulnerability in the commit_payment_batch MCP tool that allows attackers to write files outside any output directory via output_file_path. Attackers can stage a batch, reuse the self-issued confirmation_token, and supply absolute, dot-dot, or symlinked paths to create or overwrite server-writable files with generated XML.",
   "datePublished": "Nov 25, 2026, 3:09:34 AM",
-  "dateUpdated": "Nov 25, 2026, 3:09:34 AM",
+  "dateUpdated": "Nov 30, 2026, 6:46:15 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",

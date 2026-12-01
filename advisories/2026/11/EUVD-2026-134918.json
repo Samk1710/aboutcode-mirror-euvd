@@ -3,7 +3,7 @@
   "enisaUuid": "8d81300e-41de-3177-b608-782bf5dce2e3",
   "description": "Webmin through 2.670 contains a weak random password generation vulnerability in generate_random_password() that allows attackers to predict generated account passwords because seed_random() effectively seeds Perl rand() with only time XOR process ID. When the non-default random_password option is enabled and administrators keep the pre-filled password in edit_user.cgi, attackers can enumerate time and PID seeds to recover passwords and authenticate as new accounts.",
   "datePublished": "Nov 25, 2026, 3:21:14 AM",
-  "dateUpdated": "Nov 25, 2026, 3:21:14 AM",
+  "dateUpdated": "Nov 30, 2026, 6:27:21 PM",
   "baseScore": 6.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",

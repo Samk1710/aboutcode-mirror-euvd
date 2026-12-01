@@ -3,14 +3,14 @@
   "enisaUuid": "bed4a2ce-df51-37f5-b81a-71222c7c1445",
   "description": "A vulnerability was detected in David-Crty Databasement up to 1.8.1. Affected is the function violation of the file app/Rules/SafeDumpFlags.php. The manipulation of the argument dump_flags results in argument injection. The attack can be launched remotely. The exploit is now public and may be used. Upgrading to version 1.8.2 is able to address this issue. The patch is identified as 22258e3eac594e653f9d04a69d93e83923d61499. It is suggested to upgrade the affected component.",
   "datePublished": "Nov 29, 2026, 12:30:22 PM",
-  "dateUpdated": "Nov 29, 2026, 12:30:22 PM",
+  "dateUpdated": "Nov 30, 2026, 7:58:32 PM",
   "baseScore": 5.1,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445093\nhttps://vuldb.com/vuln/445093/cti\nhttps://vuldb.com/cve/CVE-2026-138224\nhttps://vuldb.com/submit/1074333\nhttps://github.com/David-Crty/databasement/security/advisories/GHSA-p37f-64w2-j6hw\nhttps://github.com/David-Crty/databasement/pull/639\nhttps://github.com/David-Crty/databasement/commit/22258e3eac594e653f9d04a69d93e83923d61499\nhttps://github.com/David-Crty/databasement/releases/tag/v1.8.2\nhttps://github.com/David-Crty/databasement/\n",
   "aliases": "CVE-2026-138224\nGHSA-w85v-fh34-rh4p\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.74,
   "enisaIdProduct": [
     {
       "id": "1fdb6994-885a-3498-85c1-f500d6867440",

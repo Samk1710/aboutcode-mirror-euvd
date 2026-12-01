@@ -3,14 +3,14 @@
   "enisaUuid": "5ce9dec8-ad99-3462-bb37-0e8bd8f6ceca",
   "description": "Tanium addressed a command injection vulnerability in Comply.",
   "datePublished": "Nov 23, 2026, 11:26:20 PM",
-  "dateUpdated": "Nov 23, 2026, 11:26:20 PM",
+  "dateUpdated": "Nov 30, 2026, 2:29:01 PM",
   "baseScore": 8.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://security.tanium.com/TAN-2026-140\n",
   "aliases": "CVE-2026-120747\nGHSA-w838-mvp3-282j\n",
   "assigner": "Tanium",
-  "epss": 0.0,
+  "epss": 1.48,
   "enisaIdProduct": [
     {
       "id": "32108c9c-0d4a-35e8-a6c5-bc6043b06290",

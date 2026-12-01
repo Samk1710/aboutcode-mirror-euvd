@@ -3,7 +3,7 @@
   "enisaUuid": "3513fae8-32eb-3516-ab0f-7d864bb0143f",
   "description": "COVESA Open1722 before 0.9.8 contains an out-of-bounds read vulnerability in Avtp_Vss_CalcVssPathLength in src/avtp/acf/custom/Vss.c, which reads the INTEROP path-length prefix without checking the declared ACF message length. Attackers can send header-only 12-byte INTEROP-mode VSS frames to trigger reads past the buffer, or prefix values 0xFFFE and 0xFFFF that wrap uint16 lengths and cause Avtp_Vss_SetVssData to overwrite the path area.",
   "datePublished": "Nov 25, 2026, 3:09:38 AM",
-  "dateUpdated": "Nov 25, 2026, 3:09:38 AM",
+  "dateUpdated": "Nov 30, 2026, 6:44:32 PM",
   "baseScore": 2.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:A/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",

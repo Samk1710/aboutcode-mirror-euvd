@@ -3,14 +3,14 @@
   "enisaUuid": "3851412c-75d0-394f-94fc-93c4ef43f796",
   "description": "A vulnerability was detected in MayDay-wpf snow-cli up to 0.9.14. This issue affects the function checkAndApproveTools of the file source/utils/execution/subAgentToolApproval.ts of the component Subagent Tool Approval. Performing a manipulation results in improper authorization. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 0.9.15 is capable of addressing this issue. The patch is named dec050facf54365876b4a8779ebb64bc608da1f7. The affected component should be upgraded.",
   "datePublished": "Nov 29, 2026, 6:00:29 PM",
-  "dateUpdated": "Nov 29, 2026, 6:00:29 PM",
+  "dateUpdated": "Nov 30, 2026, 1:50:01 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445120\nhttps://vuldb.com/vuln/445120/cti\nhttps://vuldb.com/cve/CVE-2026-138297\nhttps://vuldb.com/submit/1074589\nhttps://github.com/MayDay-wpf/snow-cli/issues/246\nhttps://github.com/MayDay-wpf/snow-cli/commit/dec050facf54365876b4a8779ebb64bc608da1f7\nhttps://github.com/MayDay-wpf/snow-cli/releases/tag/v0.9.15\nhttps://github.com/MayDay-wpf/snow-cli/\n",
   "aliases": "GHSA-4x58-vhqc-g58x\nCVE-2026-138297\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "0d41aed5-0e6c-3b73-9418-aebbef29bfa9",

@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/445166\nhttps://vuldb.com/vuln/445166/cti\nhttps://vuldb.com/cve/CVE-2026-138363\nhttps://vuldb.com/submit/1075865\nhttps://github.com/open5gs/open5gs/issues/4890\nhttps://github.com/open5gs/open5gs/pull/4962\nhttps://github.com/open5gs/open5gs/commit/48c0cc03740f1c36e5d868c94d21774a86bd8512\nhttps://github.com/open5gs/open5gs/\n",
-  "aliases": "CVE-2026-138363\n",
+  "aliases": "GHSA-qjjj-r2fh-jvm3\nCVE-2026-138363\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "a2f0651c-6717-3c9b-8cce-3a6d845ee856",

@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://docs.litespeedtech.com/lsws/changelog/#v6-3-7-build-10\nhttps://github.com/kristupasp/CVE-2026-131924\n",
-  "aliases": "CVE-2026-131924\n",
+  "aliases": "CVE-2026-131924\nGHSA-29wm-jrqh-pvxr\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.82,
   "enisaIdProduct": [
     {
       "id": "e7b75339-f494-3ae6-ba21-3f52d3842e83",

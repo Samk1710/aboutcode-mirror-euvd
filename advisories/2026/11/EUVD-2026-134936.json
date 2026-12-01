@@ -3,7 +3,7 @@
   "enisaUuid": "ebebaa67-d4eb-3e13-b4d4-0831b8179a2f",
   "description": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in apache/restart.cgi that displays the last five Apache ErrorLog lines without HTML escaping. Unauthenticated attackers can inject script into error_log via malformed requests or denied paths, executing in a Webmin user's session when Apache fails to restart.",
   "datePublished": "Nov 25, 2026, 3:21:34 AM",
-  "dateUpdated": "Nov 25, 2026, 3:21:34 AM",
+  "dateUpdated": "Nov 30, 2026, 5:48:03 PM",
   "baseScore": 2.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",

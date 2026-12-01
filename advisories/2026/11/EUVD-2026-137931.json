@@ -6,9 +6,9 @@
   "dateUpdated": "Nov 30, 2026, 12:26:32 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes\n",
-  "aliases": "CVE-2026-120361\n",
+  "aliases": "CVE-2026-120361\nGHSA-vhj3-wp66-fq7r\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -6,9 +6,9 @@
   "dateUpdated": "Nov 30, 2026, 2:07:58 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/PALI/Email-Address-XS-1.06/changes\nhttps://metacpan.org/release/PALI/Email-Address-XS-1.06/diff/PALI/Email-Address-XS-1.05\n",
-  "aliases": "CVE-2026-120362\n",
+  "aliases": "GHSA-9fhf-33g6-vmvv\nCVE-2026-120362\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

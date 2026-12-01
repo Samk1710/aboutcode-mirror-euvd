@@ -3,7 +3,7 @@
   "enisaUuid": "b4b301a2-fd7c-3a59-9fe8-f91e29a1f68b",
   "description": "Webmin through 2.670 contains a STARTTLS downgrade vulnerability in send_mail in mailboxes/boxes-lib.pl that continues over plaintext when STARTTLS is rejected. Man-in-the-middle attackers can strip or reject STARTTLS to capture configured SMTP AUTH credentials, crackable CRAM-MD5 exchanges, and the content of sent mail.",
   "datePublished": "Nov 25, 2026, 3:20:59 AM",
-  "dateUpdated": "Nov 25, 2026, 3:20:59 AM",
+  "dateUpdated": "Nov 30, 2026, 6:23:17 PM",
   "baseScore": 8.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",

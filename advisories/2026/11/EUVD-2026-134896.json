@@ -3,7 +3,7 @@
   "enisaUuid": "71d04e5d-58f8-33a2-824c-e13c23918ef8",
   "description": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in proc/trace.cgi that allows local unprivileged OS users to inject markup via unescaped process arguments and system call parameters. Attackers can craft process command lines or file names passed to open so that script executes in a Webmin user's session when they trace the process.",
   "datePublished": "Nov 25, 2026, 3:20:50 AM",
-  "dateUpdated": "Nov 25, 2026, 3:20:50 AM",
+  "dateUpdated": "Nov 30, 2026, 6:41:40 PM",
   "baseScore": 2.4,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",

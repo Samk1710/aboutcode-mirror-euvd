@@ -3,7 +3,7 @@
   "enisaUuid": "44a1d58b-10ee-3893-9457-db8ef206bb4d",
   "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Arraytics WPCafe wp-cafe allows Code Injection.This issue affects WPCafe: from n/a through 3.0.24.",
   "datePublished": "Nov 25, 2026, 8:34:56 AM",
-  "dateUpdated": "Nov 25, 2026, 8:35:57 AM",
+  "dateUpdated": "Nov 30, 2026, 12:35:16 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",

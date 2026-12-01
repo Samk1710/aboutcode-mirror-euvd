@@ -3,14 +3,14 @@
   "enisaUuid": "3fa88fbc-d685-30ae-8678-27c626197a11",
   "description": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely. The exploit has been published and may be used.",
   "datePublished": "Nov 29, 2026, 12:45:16 PM",
-  "dateUpdated": "Nov 29, 2026, 12:45:16 PM",
+  "dateUpdated": "Nov 30, 2026, 5:28:55 PM",
   "baseScore": 10.0,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
   "references": "https://vuldb.com/vuln/445094\nhttps://vuldb.com/vuln/445094/cti\nhttps://vuldb.com/cve/CVE-2026-138225\nhttps://vuldb.com/submit/1074363\nhttps://github.com/jiangnandiyishenqin/D-link-R95A1\nhttps://www.dlink.com/\n",
   "aliases": "GHSA-65hq-6qv8-4gcf\nCVE-2026-138225\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 2.47,
   "enisaIdProduct": [
     {
       "id": "b75846c4-dee6-3ae6-9b7b-1daa79eb0773",

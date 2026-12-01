@@ -3,7 +3,7 @@
   "enisaUuid": "87c06b26-e373-35e5-b5b9-e23593d99cb3",
   "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.4.2 before 0.11.0, the E2B code-execution blocks ExecuteCodeBlock, InstantiateCodeSandboxBlock, and ClaudeCodeBlock can leave sandboxes running on the operator's shared E2B credential for up to the sandbox's full timeout, while users are billed only for the block's run time. Any user with a positive credit balance can keep sandboxes running for up to 24 hours on a Pro plan for a flat 1 credit, and each run adds another sandbox. This issue is fixed in version 0.11.0.",
   "datePublished": "Nov 25, 2026, 12:26:42 AM",
-  "dateUpdated": "Nov 25, 2026, 12:26:42 AM",
+  "dateUpdated": "Nov 30, 2026, 6:05:01 PM",
   "baseScore": 6.5,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",

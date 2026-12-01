@@ -3,7 +3,7 @@
   "enisaUuid": "250bc366-2e04-3513-942e-958465311b69",
   "description": "A vulnerability has been found in TAILG Feimeng up to 20261028. Affected is an unknown function of the component Wireless Remote Control System. The manipulation leads to authentication bypass by capture-replay. The attack needs to be initiated within the local network. The attack is considered to have high complexity. The exploitability is told to be difficult. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
   "datePublished": "Nov 26, 2026, 2:00:25 AM",
-  "dateUpdated": "Nov 26, 2026, 2:00:25 AM",
+  "dateUpdated": "Dec 1, 2026, 4:22:08 AM",
   "baseScore": 2.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:A/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",

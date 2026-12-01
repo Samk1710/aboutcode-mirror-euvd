@@ -3,7 +3,7 @@
   "enisaUuid": "0e28de73-f09c-370a-8055-559c0ac880fb",
   "description": "LTplus-AG ifc-lite @ifc-lite/export before 4.13.1 and ifc-lite-export before 27.0.0 contain a STEP record injection vulnerability in the mutation writer via unescaped typed-value type names. Attackers controlling the mutations payload can place parentheses, semicolons, and newlines in typed.type to append arbitrary entity records to exported IFC files, bypassing the class-name guard.",
   "datePublished": "Nov 25, 2026, 3:09:33 AM",
-  "dateUpdated": "Nov 25, 2026, 3:09:33 AM",
+  "dateUpdated": "Nov 30, 2026, 6:17:46 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
