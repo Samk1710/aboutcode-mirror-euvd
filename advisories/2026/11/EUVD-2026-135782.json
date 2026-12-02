@@ -10,7 +10,7 @@
   "references": "https://github.com/chatwoot/chatwoot/pull/16546\nhttps://github.com/chatwoot/chatwoot/pull/16620\nhttps://github.com/chatwoot/chatwoot/commit/a61ce89e0d52a89083e7e5f8844d61d6a89d7342\nhttps://github.com/chatwoot/chatwoot/releases/tag/v4.20.0\nhttps://github.com/chatwoot/chatwoot/blob/v4.19.1/app/controllers/webhooks/sms_controller.rb#L1-L6\nhttps://github.com/chatwoot/chatwoot/blob/v4.19.1/app/jobs/webhooks/sms_events_job.rb#L6-L13\nhttps://www.vulncheck.com/advisories/chatwoot-before-4.20.0-missing-authentication-in-bandwidth-sms-webhook\nhttps://github.com/Caycon/cve-advisories/blob/main/2026/Chatwoot/CVE-2026-66024.md\n",
   "aliases": "GHSA-hmfh-rv5c-6wf3\nCVE-2026-137064\n",
   "assigner": "VulnCheck",
-  "epss": 0.67,
+  "epss": 0.68,
   "enisaIdProduct": [
     {
       "id": "59f00d9b-edcc-3a2b-ba8e-908a58267a34",

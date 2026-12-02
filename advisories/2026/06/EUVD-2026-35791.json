@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-8863\nhttps://kb.cert.org/vuls/id/616257\n",
   "aliases": "CVE-2026-8863\nGHSA-4hqv-6cp5-4rq9\n",
   "assigner": "certcc",
-  "epss": 0.11,
+  "epss": 0.12,
   "enisaIdProduct": [
     {
       "id": "000657ae-2f07-35fc-b578-6b9b62b15524",

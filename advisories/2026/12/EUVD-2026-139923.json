@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/446830\nhttps://vuldb.com/vuln/446830/cti\nhttps://vuldb.com/cve/CVE-2026-140127\nhttps://vuldb.com/submit/1071528\nhttps://mcniyfj5bw9b.feishu.cn/wiki/AUVRwJmIKidja9kaw6hcF3SqnEh\n",
   "aliases": "CVE-2026-140127\nGHSA-56v9-xv3c-wjv9\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "10ed8108-7e63-38cd-9bec-9a798221cfe3",

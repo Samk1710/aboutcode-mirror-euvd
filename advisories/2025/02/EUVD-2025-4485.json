@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHBA-2025:0304\nhttps://access.redhat.com/errata/RHSA-2025:0381\nhttps://access.redhat.com/errata/RHSA-2025:10853\nhttps://access.redhat.com/errata/RHSA-2025:1334\nhttps://access.redhat.com/errata/RHSA-2025:1468\nhttps://access.redhat.com/errata/RHSA-2025:21068\nhttps://access.redhat.com/errata/RHSA-2025:21203\nhttps://access.redhat.com/errata/RHSA-2025:3870\nhttps://access.redhat.com/errata/RHSA-2025:4511\nhttps://access.redhat.com/errata/RHSA-2025:8059\nhttps://access.redhat.com/errata/RHSA-2025:8078\nhttps://access.redhat.com/errata/RHSA-2025:8233\nhttps://access.redhat.com/errata/RHSA-2025:8479\nhttps://access.redhat.com/errata/RHSA-2025:8512\nhttps://access.redhat.com/errata/RHSA-2025:8544\nhttps://access.redhat.com/errata/RHSA-2025:8551\nhttps://access.redhat.com/errata/RHSA-2025:9294\nhttps://access.redhat.com/errata/RHSA-2026:1536\nhttps://access.redhat.com/errata/RHSA-2026:2769\nhttps://access.redhat.com/errata/RHSA-2026:61939\nhttps://access.redhat.com/errata/RHSA-2026:62115\nhttps://access.redhat.com/errata/RHSA-2026:83515\nhttps://access.redhat.com/errata/RHSA-2026:83548\nhttps://access.redhat.com/errata/RHSA-2026:8568\nhttps://access.redhat.com/security/cve/CVE-2024-11831\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2312579\nhttps://github.com/yahoo/serialize-javascript/commit/f27d65d3de42affe2aac14607066c293891cec4e\nhttps://github.com/yahoo/serialize-javascript/pull/173\n",
   "aliases": "CVE-2024-11831\nGHSA-76p7-773f-r4q5\n",
   "assigner": "redhat",
-  "epss": 1.86,
+  "epss": 1.16,
   "enisaIdProduct": [
     {
       "id": "03c3ba33-c52a-3616-80fa-436e29fdd324",

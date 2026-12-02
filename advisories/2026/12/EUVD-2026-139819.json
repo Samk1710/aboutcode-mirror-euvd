@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-140094\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2587603\n",
   "aliases": "CVE-2026-140094\nGHSA-6xf2-2f2r-9mpx\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

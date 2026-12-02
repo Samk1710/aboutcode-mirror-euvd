@@ -3,14 +3,14 @@
   "enisaUuid": "f667ba64-83d0-391e-9bf3-a6eb58293522",
   "description": "An out-of-bounds read in the BACnet NPDU parser of the bacrouter service allows an unauthenticated remote attacker to crash the service via a single crafted, truncated NPDU sent to UDP port 47808, resulting in a denial of service of BACnet routing.",
   "datePublished": "Nov 30, 2026, 10:49:14 AM",
-  "dateUpdated": "Nov 30, 2026, 10:49:14 AM",
+  "dateUpdated": "Dec 1, 2026, 7:38:08 PM",
   "baseScore": 8.7,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://www.certvde.com/en/advisories/VDE-2026-130/\n",
   "aliases": "CVE-2026-115406\nGHSA-p8v8-p597-5pw6\n",
   "assigner": "CERTVDE",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "040473f9-2691-3047-ae12-8f41321cb9e2",

@@ -3,14 +3,14 @@
   "enisaUuid": "95253127-c628-3f19-b00c-2a036d65622e",
   "description": "A flaw has been found in ONNX ONNXMLTools up to 1.16.0. This impacts the function visualize_model of the file onnxmltools/utils/visualize.py. This manipulation of the argument producer_name causes basic cross site scripting. The attack is possible to be carried out remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
   "datePublished": "Nov 26, 2026, 11:45:19 PM",
-  "dateUpdated": "Nov 26, 2026, 11:45:19 PM",
+  "dateUpdated": "Dec 1, 2026, 4:55:24 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/444608\nhttps://vuldb.com/vuln/444608/cti\nhttps://vuldb.com/cve/CVE-2026-137668\nhttps://vuldb.com/submit/1064377\nhttps://github.com/onnx/onnxmltools/issues/816\nhttps://github.com/onnx/onnxmltools/pull/817\nhttps://github.com/user-attachments/files/34132822/poc.zip\nhttps://github.com/onnx/onnxmltools/\n",
   "aliases": "GHSA-w87m-77wg-pmhq\nCVE-2026-137668\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "0298ac05-9c44-3f2a-aadc-01cf36cb8d5f",

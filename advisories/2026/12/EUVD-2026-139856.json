@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/446187\nhttps://vuldb.com/vuln/446187/cti\nhttps://vuldb.com/cve/CVE-2026-139983\nhttps://vuldb.com/submit/1071170\n",
   "aliases": "CVE-2026-139983\nGHSA-r4rm-m78x-v9px\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "4091ab6f-d9e2-3333-af3a-915067255cdd",

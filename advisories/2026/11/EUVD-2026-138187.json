@@ -10,7 +10,7 @@
   "references": "https://cwiki.apache.org/confluence/display/WW/S2-081\n",
   "aliases": "GHSA-2www-j5fx-7287\nCVE-2026-133637\n",
   "assigner": "apache",
-  "epss": 0.0,
+  "epss": 1.26,
   "enisaIdProduct": [
     {
       "id": "83622d75-126e-3650-8620-9a8766b455aa",

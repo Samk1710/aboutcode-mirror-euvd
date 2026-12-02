@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://assakosmart.lv/WINLATS.7z\nhttps://offseq.com/en/case-studies/\nhttps://cwe.mitre.org/data/definitions/494.html\nhttps://cwe.mitre.org/data/definitions/319.html\nhttps://cwe.mitre.org/data/definitions/798.html\nhttps://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H\nhttps://offseq.com\n",
-  "aliases": "CVE-2026-59110\n",
+  "aliases": "GHSA-x6fm-8436-v72j\nCVE-2026-59110\n",
   "assigner": "ENISA",
   "epss": 0.0,
   "enisaIdProduct": [

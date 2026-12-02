@@ -10,7 +10,7 @@
   "references": "https://consumer.huawei.com/en/support/bulletin/2026/11/\n",
   "aliases": "GHSA-j9f4-hcrp-pwfw\nCVE-2026-119010\n",
   "assigner": "huawei",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "34454dbc-da18-3684-90b6-99fc99273f85",

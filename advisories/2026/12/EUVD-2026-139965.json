@@ -10,7 +10,7 @@
   "references": "https://www.teltonika-networks.com/support/security-centre?report=CVE-2026-79702\n",
   "aliases": "CVE-2026-79702\nGHSA-9q6f-h4vw-8cr9\n",
   "assigner": "tlt_net",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "5db0e1e0-e325-3c92-be95-2faefc3cc7da",

@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/d557cd126601a73a8756b0b18e1aadfb702df67b\nhttps://git.kernel.org/stable/c/47f5b21856845382e6e0f4b74e6f93165e1f49bc\nhttps://git.kernel.org/stable/c/4dc46f3c9a44bd1a6ab41d7626abb0992283afb4\nhttps://git.kernel.org/stable/c/da01399b90a73cd00b502f7903fa5acbfac4a103\n",
   "aliases": "GHSA-23xr-j8f6-4f4q\nCVE-2026-139657\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.13,
   "enisaIdProduct": [
     {
       "id": "204046eb-d143-3260-9832-6609e9d254eb",

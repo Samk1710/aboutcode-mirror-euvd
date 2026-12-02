@@ -3,7 +3,7 @@
   "enisaUuid": "2b7d9119-1aaa-3c2c-b6da-63cf1fbacc7c",
   "description": "An improper authorization vulnerability exists in the patch management functionality of StellarOne. An attacker with Viewer web access can perform administrative patch management operations. This issue affects StellarOne: before 5.0.3232.",
   "datePublished": "Nov 26, 2026, 3:06:19 AM",
-  "dateUpdated": "Nov 26, 2026, 3:06:19 AM",
+  "dateUpdated": "Dec 2, 2026, 3:25:45 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",

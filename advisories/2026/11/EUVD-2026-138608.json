@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/ed06bca3414b045dd29a0a5ca65e64e83e0b5373\nhttps://git.kernel.org/stable/c/7347bd55fdc61db467400439a038a38ff69bc041\nhttps://git.kernel.org/stable/c/5dfb45a44264484dd6cdb82c8e9bdefd4d091842\nhttps://git.kernel.org/stable/c/8a2486fbd2fb552a89adbfe7bd4e4437f9bdb1f7\nhttps://git.kernel.org/stable/c/563dfdc969c1bf63e4ace17a53aaaedd59595a01\nhttps://git.kernel.org/stable/c/855012e5e1bb64b7f7e50422c02b2ebdcd872657\nhttps://git.kernel.org/stable/c/b6f62366bc014a3a20fa0a3c42e51cadd198fb41\nhttps://git.kernel.org/stable/c/c657eb609197e289b054bc2c4e86a0fc32dd7ebe\n",
   "aliases": "CVE-2026-138905\nGHSA-mfqp-crwm-2646\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "0c0f9fdd-86d6-3813-a62f-46d49eefdca5",

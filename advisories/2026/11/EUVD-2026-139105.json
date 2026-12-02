@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/75849948cf4401c7bf01e0ac7a070c48c4e733a8\nhttps://git.kernel.org/stable/c/be556c7761d5f9cbaae5baba821940d5b0523e89\nhttps://git.kernel.org/stable/c/c2b4c37bd98626ba9436823672cdc54d35ce143d\nhttps://git.kernel.org/stable/c/2ee5a26ec6d3b3e2b3d6ed981b46d9bd59a1fd4d\nhttps://git.kernel.org/stable/c/6908a702955929b0876baac9fdc57070780a76f0\n",
   "aliases": "GHSA-fjr3-p2rp-5q8g\nCVE-2026-139400\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "0646e327-a482-39a2-b5c3-f8f880d49692",

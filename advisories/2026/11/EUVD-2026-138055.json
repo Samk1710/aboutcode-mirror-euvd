@@ -10,7 +10,7 @@
   "references": "https://www.solidshop.app/\nhttps://www.solidshop.app/blog/solidshop-core-1-9-0-swatches-in-filters-and-on-cards-and-one-download-id\n",
   "aliases": "CVE-2026-133728\nGHSA-gpgm-273m-m2m5\n",
   "assigner": "Joomla",
-  "epss": 0.44,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "19ff73cc-ca62-3437-a191-b86cd819c220",

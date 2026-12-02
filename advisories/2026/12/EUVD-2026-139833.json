@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-140063\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2471775\n",
   "aliases": "GHSA-35wp-8q6f-5p5m\nCVE-2026-140063\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

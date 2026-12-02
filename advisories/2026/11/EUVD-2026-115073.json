@@ -10,7 +10,7 @@
   "references": "https://consumer.huawei.com/en/support/bulletin/2026/10/\nhttps://consumer.huawei.com/en/support/bulletinvision/2026/10/\nhttps://consumer.huawei.com/en/support/bulletinlaptops/2026/10/\nhttps://consumer.huawei.com/en/support/bulletin/2026/11/\n",
   "aliases": "GHSA-h9qf-xvw8-pmr6\nCVE-2026-101170\n",
   "assigner": "huawei",
-  "epss": 0.13,
+  "epss": 0.12,
   "enisaIdProduct": [
     {
       "id": "32a4380f-cecd-334d-b40a-878d39ca463e",

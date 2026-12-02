@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/7ac52a09bf8902b2a18998c652454227c3d3a9b9\nhttps://git.kernel.org/stable/c/5e208e3883fd79e841bd98d99ae9f3cfef5ad191\nhttps://git.kernel.org/stable/c/2edb62384a06a9efcafc2c47135d4cdb948b2085\nhttps://git.kernel.org/stable/c/7cfdfdd6557906fd09cf0a9a564a07012e7fb0c1\n",
   "aliases": "GHSA-8249-cr8r-x33p\nCVE-2026-99932\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "29e1197c-52ea-3a65-8c2c-34d763ff2759",

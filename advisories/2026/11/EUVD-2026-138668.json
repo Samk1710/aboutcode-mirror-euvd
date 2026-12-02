@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/fedc9790a6244a78dddd7960624ad9d00cc1a483\nhttps://git.kernel.org/stable/c/a110a2d2d319bd88678d376192dba618a27e6689\nhttps://git.kernel.org/stable/c/4062767ee2066685018987e24645741350acff9b\nhttps://git.kernel.org/stable/c/b372510d792ab1ee6feaa51affc750ad19e5f5c3\nhttps://git.kernel.org/stable/c/7ebd7b6652a45ced3ea6455c4516d1bff9667b77\nhttps://git.kernel.org/stable/c/fe6edac8f026c17b2ccf378de9ed77f2eebb86c6\nhttps://git.kernel.org/stable/c/81941915d53ef3384ab4e4b68e92673e66cf66d7\n",
   "aliases": "GHSA-r99x-vjpm-vj8g\nCVE-2026-139114\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 1.26,
   "enisaIdProduct": [
     {
       "id": "3cc9fd9d-2467-3806-a4cf-dce65a3dfc63",

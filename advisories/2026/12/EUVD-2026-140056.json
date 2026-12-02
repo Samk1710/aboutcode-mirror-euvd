@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U",
   "references": "https://www.acn.gov.it/portale/w/rilevate-vulnerabilita-in-ufi-farm\n",
-  "aliases": "CVE-2026-123055\n",
+  "aliases": "GHSA-v7wf-7c5j-5fcr\nCVE-2026-123055\n",
   "assigner": "ENISA",
   "epss": 0.0,
   "enisaIdProduct": [

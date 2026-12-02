@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/87f72492245bcc04a9145315dd44f0493988b9a9\nhttps://git.kernel.org/stable/c/c94e08ae4ad38ef847e273d9d989b106a083dd2e\nhttps://git.kernel.org/stable/c/d2f96029c08ac0f5298270c227963c4e3ffab3dc\nhttps://git.kernel.org/stable/c/823d21c78453fcdf58dbd8ecefbb41f4f3eb6540\n",
   "aliases": "CVE-2026-99888\nGHSA-hmfv-rjwp-jwrm\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "14e800ec-149f-319b-984a-7deff2f4917d",

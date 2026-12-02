@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/55a5ecf8531f57f714925b28c1a1bb4601b224c6\nhttps://git.kernel.org/stable/c/42a02f01ec4fb8716ce747c3934d925638ff5c44\nhttps://git.kernel.org/stable/c/f014c65f9de79122e818a977af7261127ee0e98c\nhttps://git.kernel.org/stable/c/b3ca872947ef322c475ceaa7a76a9ebb3356152e\n",
   "aliases": "CVE-2026-139326\nGHSA-pw93-cjfq-pmw5\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.57,
   "enisaIdProduct": [
     {
       "id": "03970f16-88dd-3932-a51f-1e28fc231d70",

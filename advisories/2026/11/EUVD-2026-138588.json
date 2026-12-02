@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/fa99f662158801704628e0e4efc825c9b5b77b64\nhttps://git.kernel.org/stable/c/104acda59872786902ef4b40e50b0795bea45551\nhttps://git.kernel.org/stable/c/e31af818bf5bc66b2d170a4ed9c28175890c8f7b\nhttps://git.kernel.org/stable/c/a7871a7ae5a8625f0ba0a89454ac734c383dd538\n",
   "aliases": "GHSA-gw6r-gfcp-vhjf\nCVE-2026-138885\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "0a67e2af-97d4-33e3-a306-63a39f6007c8",

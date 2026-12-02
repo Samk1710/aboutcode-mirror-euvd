@@ -3,7 +3,7 @@
   "enisaUuid": "47e3b5a4-e2a5-3091-89ba-56f8b1cd408d",
   "description": "A security flaw has been discovered in Tenda RX3 16.03.13.11_multi. The impacted element is the function formSetSafeWanWebMan of the file /goform/SetRemoteWebCfg. The manipulation of the argument remoteIp results in command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks.",
   "datePublished": "Nov 25, 2026, 5:30:17 AM",
-  "dateUpdated": "Nov 25, 2026, 5:30:17 AM",
+  "dateUpdated": "Dec 1, 2026, 3:15:46 PM",
   "baseScore": 10.0,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:102088\nhttps://access.redhat.com/errata/RHSA-2026:105490\nhttps://access.redhat.com/errata/RHSA-2026:105491\nhttps://access.redhat.com/errata/RHSA-2026:105492\nhttps://access.redhat.com/errata/RHSA-2026:105493\nhttps://access.redhat.com/errata/RHSA-2026:94629\nhttps://access.redhat.com/errata/RHSA-2026:94630\nhttps://access.redhat.com/errata/RHSA-2026:96083\nhttps://access.redhat.com/errata/RHSA-2026:98505\nhttps://access.redhat.com/errata/RHSA-2026:98616\nhttps://access.redhat.com/security/cve/CVE-2026-86565\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2529683\n",
   "aliases": "CVE-2026-86565\nGHSA-frh8-6rpp-rx74\n",
   "assigner": "redhat",
-  "epss": 0.21,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "209efebe-d376-31d8-ae57-823fdac3df53",

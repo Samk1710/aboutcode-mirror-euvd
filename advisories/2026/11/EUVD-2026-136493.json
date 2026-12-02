@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/444233\nhttps://vuldb.com/vuln/444233/cti\nhttps://vuldb.com/cve/CVE-2026-137403\nhttps://vuldb.com/submit/1062357\nhttps://gist.github.com/Ka7arotto/c74ecc431ff3df8150a66bd3063113c5\nhttps://www.sourcecodester.com/\n",
   "aliases": "GHSA-5w66-79v9-6jp5\nCVE-2026-137403\n",
   "assigner": "VulDB",
-  "epss": 0.37,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "85b3055d-ee2b-363f-8fa9-3a0c3e15948c",

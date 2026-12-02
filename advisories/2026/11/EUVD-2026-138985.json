@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/60c1c825bdc40a0413d6ca4705b0403ee9489a49\nhttps://git.kernel.org/stable/c/9e650c0a9f9b9c876826c036b2ab609f159d6f79\nhttps://git.kernel.org/stable/c/86d47d4c84a1b8470ba3fc16df13ea2a220b74ff\n",
   "aliases": "GHSA-h345-43xr-c2fw\nCVE-2026-139280\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "0175fd38-4e8e-3650-a107-12ad07a91470",

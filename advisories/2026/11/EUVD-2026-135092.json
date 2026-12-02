@@ -3,7 +3,7 @@
   "enisaUuid": "2ec1f716-03e6-353c-b906-7a952f3205dc",
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Slim & Dapper Theater for WordPress theatre allows Stored XSS.This issue affects Theater for WordPress: from n/a through 0.19.1.",
   "datePublished": "Nov 25, 2026, 8:47:28 AM",
-  "dateUpdated": "Nov 25, 2026, 8:47:29 AM",
+  "dateUpdated": "Dec 1, 2026, 7:37:14 PM",
   "baseScore": 6.5,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",

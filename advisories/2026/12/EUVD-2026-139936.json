@@ -10,7 +10,7 @@
   "references": "https://consumer.huawei.com/en/support/bulletin/2026/11/\n",
   "aliases": "GHSA-27cx-3j89-wgm2\nCVE-2026-119011\n",
   "assigner": "huawei",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "939e7cc0-b413-3f38-af79-dde1c6b36dae",

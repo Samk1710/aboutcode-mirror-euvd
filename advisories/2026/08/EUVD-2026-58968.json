@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/b06b4fc2138ded8ee0b3dc602991ff6dbb10dd0a\nhttps://git.kernel.org/stable/c/6626fb859f4c4772f2f59751d23937716e03f98f\nhttps://git.kernel.org/stable/c/7ffa8f3d30236e0ab897c30bdb01224ff1fe1c89\nhttps://git.kernel.org/stable/c/bfe835e535fe0aa5767fdd8116f62e835ba50b55\nhttps://git.kernel.org/stable/c/18760a74ef7c28df93726445b5595162e62ed341\n",
   "aliases": "CVE-2026-72210\nGHSA-hpv2-jq93-768m\n",
   "assigner": "Linux",
-  "epss": 0.55,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "0ecd1475-4e0f-3c76-ad7b-cc78f9d14749",

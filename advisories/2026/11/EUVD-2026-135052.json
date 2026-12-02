@@ -3,7 +3,7 @@
   "enisaUuid": "a8f88514-5d58-3d29-8b29-68ba08956fd4",
   "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP ManageNinja LLC Ninja Tables ninja-tables allows Stored XSS.This issue affects Ninja Tables: from n/a through 5.5.2.",
   "datePublished": "Nov 25, 2026, 8:17:55 AM",
-  "dateUpdated": "Nov 25, 2026, 8:18:57 AM",
+  "dateUpdated": "Dec 1, 2026, 7:37:17 PM",
   "baseScore": 6.5,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",

@@ -3,14 +3,14 @@
   "enisaUuid": "d10cc765-9bdc-3ea6-8a6e-bf96d1bffb0d",
   "description": "A weakness has been identified in walinejs Waline up to 1.43.6. The affected element is an unknown function of the component OAuth Login Callback Handler. Executing a manipulation of the argument Type can lead to improper input validation. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.",
   "datePublished": "Dec 1, 2026, 3:15:15 AM",
-  "dateUpdated": "Dec 1, 2026, 3:15:15 AM",
+  "dateUpdated": "Dec 1, 2026, 2:39:01 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/446189\nhttps://vuldb.com/vuln/446189/cti\nhttps://vuldb.com/cve/CVE-2026-139984\nhttps://vuldb.com/submit/1071171\n",
   "aliases": "GHSA-vmq3-7fcg-m658\nCVE-2026-139984\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "094f766a-57f5-3bc8-8455-bad1e4901fc3",

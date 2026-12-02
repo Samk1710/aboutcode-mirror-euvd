@@ -10,7 +10,7 @@
   "references": "https://kb.cert.org/vuls/id/253266\nhttps://www.kb.cert.org/vuls/id/253266\n",
   "aliases": "PYSEC-2026-369\nGHSA-x4wf-678h-2pmq\nCVE-2024-3660\n",
   "assigner": "certcc",
-  "epss": 2.46,
+  "epss": 1.74,
   "enisaIdProduct": [
     {
       "id": "0f4fc7b5-2f04-3d7a-a7f9-a027a399d772",

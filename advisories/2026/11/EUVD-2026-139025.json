@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/5a9a6eb7bad37d72867734dc69f1b99a423cd50a\nhttps://git.kernel.org/stable/c/5cea952976eb9b0b2dcc630dc87e207359b1292f\nhttps://git.kernel.org/stable/c/a2c98b2a86b0f7011c9debf249208074bfb9c7f8\nhttps://git.kernel.org/stable/c/ee4f44e0e3c8125eebe9ac967b6984bc9253d489\n",
   "aliases": "GHSA-wx88-c548-285p\nCVE-2026-139320\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "1a4c5b8b-b52a-3263-9f86-69a252cf1735",

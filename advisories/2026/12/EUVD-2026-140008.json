@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-041\n",
-  "aliases": "CVE-2026-125167\n",
+  "aliases": "GHSA-rg28-494r-prp2\nCVE-2026-125167\n",
   "assigner": "TYPO3",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "694ee427-bc07-3e2a-889f-72ba4d81c4ad",

@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/5594fb17b332b570ad8a845bf451274621f45539\nhttps://git.kernel.org/stable/c/a431d4ec5d938893060f69a018a2c47651c282d9\n",
   "aliases": "GHSA-6j2h-pf29-x4x2\nCVE-2026-139339\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "22e4d29e-df85-33a4-be4b-3afb1ac068ca",

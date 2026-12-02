@@ -10,7 +10,7 @@
   "references": "https://www.ampedrftech.com/guides/BT-AP111_UserManual.pdf\n",
   "aliases": "GHSA-866h-762v-8qww\nCVE-2025-9994\n",
   "assigner": "certcc",
-  "epss": 0.87,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "2f42eec7-edb1-32db-be74-737b66ffabaa",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/445869\nhttps://vuldb.com/vuln/445869/cti\nhttps://vuldb.com/cve/CVE-2026-139893\nhttps://vuldb.com/submit/1082660\nhttps://github.com/0xERR0R/blocky/issues/2314\nhttps://github.com/0xERR0R/blocky/commit/b20f4bc7e38625be94ee43e7de7b30f674961776\nhttps://github.com/0xERR0R/blocky/releases/tag/v0.36.0\nhttps://github.com/0xERR0R/blocky/\n",
   "aliases": "CVE-2026-139893\nGHSA-8c7x-vpg6-g736\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "0f746fe9-e974-3c73-b88d-dda9e1b0e6dd",

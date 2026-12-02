@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/8f8ccd227fbbd31d3eb4c2e38fbea77b0e5715a7\nhttps://git.kernel.org/stable/c/ff71b66629d4c770d7d60f24482f29a6969a6688\nhttps://git.kernel.org/stable/c/2e4cd3d492510fe4108233ebbbbb3a46494d69ff\nhttps://git.kernel.org/stable/c/7d671f85cb844645d65f43283b019f4bbecdde46\nhttps://git.kernel.org/stable/c/7f050459206298020b028243ce3caef3ed9949b6\nhttps://git.kernel.org/stable/c/2061dcbb7750a00247eec17eccd6241365f99b7e\nhttps://git.kernel.org/stable/c/9c4ee79190c8c23a9fb5c07d3bc87eaac514b2bb\n",
   "aliases": "CVE-2026-100095\nGHSA-hmw9-fxgv-mv6q\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "072474e8-a376-30dd-b6ff-30c54a0efc1c",

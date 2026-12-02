@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/443782\nhttps://vuldb.com/vuln/443782/cti\nhttps://vuldb.com/cve/CVE-2026-136823\nhttps://vuldb.com/submit/1059269\nhttps://github.com/Zzzhangxxx/cve/blob/main/D-Link_R32_A1_1.10B02_flupl_self_fpath_OS_Command_Injection.md\nhttps://www.dlink.com/\n",
   "aliases": "GHSA-p9v2-4jmx-5wpw\nCVE-2026-136823\n",
   "assigner": "VulDB",
-  "epss": 2.47,
+  "epss": 3.55,
   "enisaIdProduct": [
     {
       "id": "3f56372a-41b0-3723-990d-adf771e63c50",

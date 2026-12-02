@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 1, 2026, 11:01:17 AM",
   "baseScore": 0.0,
   "references": "https://github.com/nxp-mcuxpresso/rpmsg-lite/blob/release/26.12.00-pvw2/CHANGELOG.md\n",
-  "aliases": "CVE-2026-118787\n",
+  "aliases": "GHSA-2ghw-9863-797j\nCVE-2026-118787\n",
   "assigner": "ENISA",
   "epss": 0.0,
   "enisaIdProduct": [

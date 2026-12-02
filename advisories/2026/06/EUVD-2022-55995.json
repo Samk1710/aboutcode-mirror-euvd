@@ -10,7 +10,7 @@
   "references": "https://www.kb.cert.org/vuls/id/730007\n",
   "aliases": "GHSA-5f9c-98g5-38r4\nCVE-2022-4991\n",
   "assigner": "certcc",
-  "epss": 0.39,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "a3807276-1130-381e-8816-5262aca71897",

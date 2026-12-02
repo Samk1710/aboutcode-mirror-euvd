@@ -10,7 +10,7 @@
   "references": "https://kb.cert.org/vuls/id/417980\nhttps://www.kb.cert.org/vuls/id/417980\n",
   "aliases": "CVE-2024-2169\nGHSA-324p-3f7r-2rf5\n",
   "assigner": "certcc",
-  "epss": 5.23,
+  "epss": 5.4,
   "enisaIdProduct": [
     {
       "id": "4f78aec0-0036-314f-a633-c8055c263014",

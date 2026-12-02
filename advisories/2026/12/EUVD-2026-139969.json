@@ -10,7 +10,7 @@
   "references": "https://movabletype.org/news/2026/12/mt-932-released.html\nhttps://www.sixapart.jp/movabletype/news/2026/12/01-1100.html\nhttps://jvn.jp/en/jp/JVN73624238/\n",
   "aliases": "GHSA-6w78-4xv6-7ccm\nCVE-2026-125615\n",
   "assigner": "jpcert",
-  "epss": 0.0,
+  "epss": 2.13,
   "enisaIdProduct": [
     {
       "id": "17d2e4dc-6d2a-3dd6-b85e-be8fd6a21041",

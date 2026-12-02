@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/fb3362324362432d0feec9c8e5129427ded8fc86\nhttps://git.kernel.org/stable/c/fa8d9844e40712fbc18d7d37c4d0faa4e2ade81c\nhttps://git.kernel.org/stable/c/5ec2ca44bf4925b48604aafa90ad153faf0ce45f\nhttps://git.kernel.org/stable/c/491d2212ea0f0f6a3abbd67729df0c6a3ec9c58a\n",
   "aliases": "GHSA-r384-c35x-xfvh\nCVE-2026-139374\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "0cd4d874-9cdc-3402-a050-8a05b4e5a666",

@@ -8,7 +8,7 @@
   "references": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG\nhttps://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/diff/HUCKFINN/Net-WoRMS-1.9\n",
   "aliases": "GHSA-3mp5-65q2-3mpp\nCVE-2026-137097\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

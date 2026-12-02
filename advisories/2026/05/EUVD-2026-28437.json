@@ -10,7 +10,7 @@
   "references": "https://kb.cert.org/vince\nhttps://github.com/CERTCC/VINCE\n",
   "aliases": "GHSA-v8g3-5j4v-2ghv\nCVE-2026-8142\n",
   "assigner": "certcc",
-  "epss": 0.15,
+  "epss": 0.12,
   "enisaIdProduct": [
     {
       "id": "9204ade0-5b1d-3e5c-a975-dc93dd970361",

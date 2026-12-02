@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/878dd63b28288fb36acc187e27b7d4f86ffdaac7\nhttps://git.kernel.org/stable/c/32d86e048d8efedb7aa6cbbd3c36c3c435401c92\n",
   "aliases": "CVE-2026-139082\nGHSA-4vvr-34vf-wcpp\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.58,
   "enisaIdProduct": [
     {
       "id": "1460deea-c347-3f42-8e75-fac959e27f75",

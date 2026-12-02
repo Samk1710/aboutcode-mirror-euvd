@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/3e385811176cd7968b0ad687a4118e90632018f4\nhttps://git.kernel.org/stable/c/78b8738d6656acec8a0d812bf826a9a412f16971\nhttps://git.kernel.org/stable/c/34bd3e5f44a327e15c1a6513bae8267bda19b43f\nhttps://git.kernel.org/stable/c/0007654a7bf13ef2a19afd398bbc6507087f19fd\n",
   "aliases": "CVE-2026-100027\nGHSA-xx6r-wv2q-r74c\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "1895c0ed-614b-3cf8-83d7-2ab4294f3957",

@@ -10,7 +10,7 @@
   "references": "https://www.tp-link.com/us/support/download/archer-c6/v2/#Firmware\nhttps://www.tp-link.com/us/support/faq/5356/\nhttps://www.tp-link.com/en/support/download/archer-c6/v2/#Firmware\n",
   "aliases": "GHSA-9cmp-4hhr-2px3\nCVE-2026-89052\n",
   "assigner": "TPLink",
-  "epss": 0.4,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "e185e52c-8a9a-3b00-b251-2d527592fce7",

@@ -3,14 +3,14 @@
   "enisaUuid": "6fd3f90a-2561-3956-ac22-8d4e6a4dfb56",
   "description": "Fraunhofer HHI VVdeC 3.3.0 contains a NULL pointer dereference vulnerability in DecLibParser::xDecodeSliceHead() that allows attackers to crash the decoder by supplying crafted VVC bitstreams. Attackers can leave a picture incomplete then start a new slice at CTU address 0 without a picture header, causing getPPSId() on a null pointer and denial of service.",
   "datePublished": "Nov 30, 2026, 7:18:14 PM",
-  "dateUpdated": "Nov 30, 2026, 7:18:14 PM",
+  "dateUpdated": "Dec 1, 2026, 7:28:58 PM",
   "baseScore": 6.8,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/fraunhoferhhi/vvdec/issues/481\nhttps://github.com/fraunhoferhhi/vvdec/commit/1c56fed87644fe93b52a5bc83c64c1c69ff82605\nhttps://github.com/fraunhoferhhi/vvdec/blob/v3.3.0/source/Lib/DecoderLib/DecLibParser.cpp#L437-L465\nhttps://github.com/sigdevel/pocs/blob/main/res/vvdec/vvdecapp/13/13_xDecodeSliceHead_DecoderLib_DecLibParser_cpp_465\nhttps://github.com/fraunhoferhhi/vvdec\nhttps://www.vulncheck.com/advisories/fraunhofer-hhi-vvdec-3.3.0-null-pointer-dereference-via-declibparser-xdecodeslicehead\n",
   "aliases": "GHSA-95qq-mx94-6r8c\nCVE-2026-140034\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "253c7fbd-bb85-30fb-8757-42cf62d1f8d7",

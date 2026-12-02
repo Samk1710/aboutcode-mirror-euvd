@@ -3,14 +3,14 @@
   "enisaUuid": "15bf66f5-fae5-349d-957b-bf23c95ffa8e",
   "description": "A vulnerability was identified in SGLang up to 0.5.23. Affected is the function NGRAMWorker of the file python/sglang/srt/speculative/ngram_worker.py of the component NGRAM Speculative Decoding. Such manipulation leads to observable behavioral discrepancy. The attack can be launched remotely. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.",
   "datePublished": "Dec 1, 2026, 8:45:13 AM",
-  "dateUpdated": "Dec 1, 2026, 8:45:13 AM",
+  "dateUpdated": "Dec 1, 2026, 9:49:03 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/446853\nhttps://vuldb.com/vuln/446853/cti\nhttps://vuldb.com/cve/CVE-2026-140260\nhttps://vuldb.com/submit/1088742\nhttps://github.com/sgl-project/sglang/issues/49626\nhttps://github.com/sgl-project/sglang/pull/49893\n",
   "aliases": "CVE-2026-140260\nGHSA-p8wj-937f-6rhx\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "10c3e578-0f8b-3e78-a8c8-8702af921127",

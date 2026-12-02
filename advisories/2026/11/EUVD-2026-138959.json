@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/479939aca455d0d14d618fb31668b49503e3dfeb\nhttps://git.kernel.org/stable/c/d0df668d184893e596c9ce9ec55fff339949c803\nhttps://git.kernel.org/stable/c/e4ab8ab27ab1c9f0cd1589bee471d93319e20c95\n",
   "aliases": "CVE-2026-139254\nGHSA-2x49-chvr-c23r\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "242cd949-0b92-38ac-9c3d-ea3f2f65ec68",

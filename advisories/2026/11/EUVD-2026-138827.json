@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/fba3e939ed5cb2f1cd255a6bc5b9c1fb921d8587\nhttps://git.kernel.org/stable/c/d45c83c41b2d7cf25dbd9ba44a35ee66aaa23c67\nhttps://git.kernel.org/stable/c/f688ffe4a23ae12d2947e68b10225b208c36022c\nhttps://git.kernel.org/stable/c/bf09cf3e05011b77d00c7dd4abca760dd8fff4f4\nhttps://git.kernel.org/stable/c/827eb9328eaed831d7cc426ac2705038a40835b6\n",
   "aliases": "GHSA-98cf-r724-xrvm\nCVE-2026-139075\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "03938f9f-ccfd-3457-ae19-4888b33c1799",

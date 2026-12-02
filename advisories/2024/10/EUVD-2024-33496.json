@@ -10,7 +10,7 @@
   "references": "https://github.com/CERTCC/VINCE/\n",
   "aliases": "CVE-2024-10469\nGHSA-59xx-g8cv-87qw\n",
   "assigner": "certcc",
-  "epss": 0.34,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "e8d8f981-3f3a-3569-97b1-40e69b5df7aa",

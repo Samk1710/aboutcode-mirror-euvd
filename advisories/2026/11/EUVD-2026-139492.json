@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/23f50b2fbf48f18fd1a6f2195a33c354619dedab\nhttps://git.kernel.org/stable/c/068a80b062757b208fa8af13554bd07608848203\nhttps://git.kernel.org/stable/c/59381aea52a464e882eb85a61728dc147c1b8b50\nhttps://git.kernel.org/stable/c/1a0b5660087189a322dd3b8f548701b887809d72\nhttps://git.kernel.org/stable/c/7135a05838e85845e1bbf6caa6596a7e3b791a40\n",
   "aliases": "GHSA-4j87-gmr4-jxpm\nCVE-2026-139786\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "15bf5642-6920-3f1a-9a00-f55af1974b41",

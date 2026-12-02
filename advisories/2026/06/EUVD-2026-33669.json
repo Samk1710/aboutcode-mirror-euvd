@@ -10,7 +10,7 @@
   "references": "https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/design/microsoft-recommended-driver-block-rules\nhttps://learn.microsoft.com/en-us/windows/win32/secauthz/security-descriptor-definition-language\nhttps://kb.cert.org/vuls/id/158530\n",
   "aliases": "GHSA-x42p-q354-px3c\nCVE-2026-8501\n",
   "assigner": "certcc",
-  "epss": 0.19,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "eb2181e1-c965-3405-a4d8-50095109e2e0",

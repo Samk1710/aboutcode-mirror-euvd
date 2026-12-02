@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:104803\nhttps://access.redhat.com/errata/RHSA-2026:64766\nhttps://access.redhat.com/errata/RHSA-2026:80664\nhttps://access.redhat.com/errata/RHSA-2026:82919\nhttps://access.redhat.com/errata/RHSA-2026:84594\nhttps://access.redhat.com/errata/RHSA-2026:98460\nhttps://access.redhat.com/errata/RHSA-2026:98565\nhttps://access.redhat.com/security/cve/CVE-2026-85013\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2465635\nhttps://github.com/envmodules/modules/security/advisories/GHSA-8hrw-p88g-qhmg\n",
   "aliases": "CVE-2026-85013\n",
   "assigner": "redhat",
-  "epss": 0.28,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "2ec73176-da84-3f65-bc17-4b7093bccf8f",

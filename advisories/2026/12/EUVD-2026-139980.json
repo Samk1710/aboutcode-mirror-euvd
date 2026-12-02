@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/446854\nhttps://vuldb.com/vuln/446854/cti\nhttps://vuldb.com/cve/CVE-2026-140261\nhttps://vuldb.com/submit/1090131\nhttps://github.com/qwer1230011107/vuldb-reports/blob/main/drug-recommender/02-XSS.md\nhttps://www.sourcecodester.com/\n",
-  "aliases": "CVE-2026-140261\n",
+  "aliases": "GHSA-x8mg-rjpf-5prf\nCVE-2026-140261\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "816d71e2-b387-3c15-af16-0510c3bb5fa2",

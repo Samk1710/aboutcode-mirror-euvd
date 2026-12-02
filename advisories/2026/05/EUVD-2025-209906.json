@@ -10,7 +10,7 @@
   "references": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-0262\n",
   "aliases": "GHSA-vxj4-gq73-gm2c\nCVE-2025-11954\n",
   "assigner": "TR-CERT",
-  "epss": 0.19,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "616ee16f-71ba-3f82-9bae-a754e206bb2d",

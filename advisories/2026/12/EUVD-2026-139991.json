@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043\n",
-  "aliases": "CVE-2026-138248\n",
+  "aliases": "GHSA-h482-hqfq-3qp5\nCVE-2026-138248\n",
   "assigner": "TYPO3",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "27a60390-229e-37f5-a8d2-c5efcfdf7108",

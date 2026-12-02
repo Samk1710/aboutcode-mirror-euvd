@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/718e48550419fa95b699cfa6fab7835220745600\nhttps://git.kernel.org/stable/c/b6211aa495a38145c9222a5a148abc8c3ff04a58\nhttps://git.kernel.org/stable/c/827cf4797be48722c06d25771d32a42e1cecfad2\nhttps://git.kernel.org/stable/c/9e47ad9c562e82cabfbb9afa6c2b0dcdf2702a39\n",
   "aliases": "GHSA-pf7j-965j-8xp4\nCVE-2026-138849\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "022be127-24fe-3a8a-b076-6dd9d83f4484",

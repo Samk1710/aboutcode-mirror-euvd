@@ -10,7 +10,7 @@
   "references": "https://github.com/iceburgcrm/iceburgcrm/issues/33\nhttps://github.com/iceburgcrm/iceburgcrm/blob/v5.0.0/routes/data.php#L118-L126\nhttps://github.com/iceburgcrm/iceburgcrm/blob/v5.0.0/app/Models/Module.php#L282-L340\nhttps://www.vulncheck.com/advisories/iceburg-crm-through-5.0.0-authorization-bypass-through-user-controlled-key-via-data-save\n",
   "aliases": "GHSA-q3j9-88ww-fmmf\nCVE-2026-137577\n",
   "assigner": "VulnCheck",
-  "epss": 0.44,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "0aad301f-de0e-3479-b622-1346a726582b",
