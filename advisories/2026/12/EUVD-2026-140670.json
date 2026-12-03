@@ -10,7 +10,7 @@
   "references": "https://source.android.com/docs/security/bulletin/android-17-qpr2\n",
   "aliases": "CVE-2026-58818\nGHSA-mw4g-954x-48xc\n",
   "assigner": "google_android",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "746f7fa4-7b70-3480-9ac6-028481dc1c72",

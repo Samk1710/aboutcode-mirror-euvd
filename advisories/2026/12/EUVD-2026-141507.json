@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-j38g-qjv7-8xr2\nhttps://github.com/Netatalk/netatalk/commit/7e03467a546a8801339e73f37440cfdd5823a150\nhttps://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1\nhttps://github.com/Netatalk/netatalk\n",
-  "aliases": "CVE-2026-142088\n",
+  "aliases": "GHSA-x8rx-x7x7-wcgq\nCVE-2026-142088\n",
   "assigner": "AISLE",
   "epss": 0.0,
   "enisaIdProduct": [

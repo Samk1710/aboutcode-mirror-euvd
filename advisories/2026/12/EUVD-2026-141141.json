@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f8a8f1bc-e272-4f11-bb9a-58ca4137b9a6?source=cve\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L845\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L893\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L894\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L899\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L123\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/inc/woocommerce-paytpv.php#L662\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/paytpv.php#L217\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/paytpv.php#L225\nhttps://plugins.trac.wordpress.org/browser/paytpv-for-woocommerce/tags/5.45/paytpv.php#L201\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3760000%40paytpv-for-woocommerce&new=3760000%40paytpv-for-woocommerce\n",
   "aliases": "GHSA-9mwf-f835-vq7c\nCVE-2026-111591\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "cb5c6d90-0a9e-33b2-9720-fbb4f6775674",

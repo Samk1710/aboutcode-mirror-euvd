@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
   "references": "https://github.com/datagouv/datagouv-mcp/pull/126\nhttps://github.com/datagouv/datagouv-mcp/commit/52d5157a08a068386151aeee2a0c8a3243a54047\nhttps://github.com/datagouv/datagouv-mcp/blob/v1.0.0/CHANGELOG.md\nhttps://github.com/datagouv/datagouv-mcp/blob/79ec83487b3b9557e341ead8e54fb957ae0aacd2/helpers/datagouv_api_client.py#L153-L173\nhttps://github.com/datagouv/datagouv-mcp/blob/79ec83487b3b9557e341ead8e54fb957ae0aacd2/tools/get_dataservice_openapi_spec.py#L94-L121\nhttps://www.vulncheck.com/advisories/datagouv-mcp-before-1.0.0-ssrf-via-get-dataservice-openapi-spec-machine-documentation-url\n",
-  "aliases": "CVE-2026-142159\n",
+  "aliases": "GHSA-x5pf-wq56-8xrr\nCVE-2026-142159\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

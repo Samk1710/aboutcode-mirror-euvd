@@ -10,7 +10,7 @@
   "references": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-hj27-mpw9-ff4c\nhttps://www.vulncheck.com/advisories/wasmtime-before-36.0.21-panic-in-caller-get-module-export-denial-of-service\n",
   "aliases": "CVE-2026-140417\nGHSA-3788-4w6p-p89m\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "1aa3be10-6f85-37d1-be10-71f24e57d9c5",

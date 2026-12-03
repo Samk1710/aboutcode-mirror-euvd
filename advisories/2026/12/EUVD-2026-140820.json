@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c636eee6-184c-4548-beae-5a2ccc4e88e9?source=cve\nhttps://plugins.trac.wordpress.org/browser/immersive-shopping-and-videos/tags/1.16/inc/isv_catalog_builder.php#L144\nhttps://plugins.trac.wordpress.org/browser/immersive-shopping-and-videos/tags/1.16/inc/isv_catalog_builder.php#L176\nhttps://plugins.trac.wordpress.org/browser/immersive-shopping-and-videos/tags/1.16/inc/isv_catalog_sync.php#L23\nhttps://plugins.trac.wordpress.org/browser/immersive-shopping-and-videos/tags/1.16/inc/isv_cron.php#L90\nhttps://plugins.trac.wordpress.org/browser/immersive-shopping-and-videos/tags/1.16/inc/isv_catalog_hook_handler.php#L19\n",
   "aliases": "GHSA-9w7g-gjc2-ghr6\nCVE-2026-120569\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.79,
   "enisaIdProduct": [
     {
       "id": "3a13cf66-360b-3aa9-bd8b-3171e8cd5049",

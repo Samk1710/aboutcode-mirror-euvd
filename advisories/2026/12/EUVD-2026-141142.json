@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f90ff012-2666-4337-a9f6-300842ba05dc?source=cve\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/DataStores/QuizStore.php#L568\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/Importers/ScormImporter.php#L2621\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/Importers/ScormImporter.php#L2602\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/FormHandler.php#L377\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/DataStores/QuestionStore.php#L266\nhttps://plugins.trac.wordpress.org/browser/creatorlms/tags/1.2.25/includes/Rest/V1/QuizController.php#L753\nhttps://plugins.trac.wordpress.org/changeset/3828988/creatorlms/trunk/includes/DataStores/QuizStore.php\n",
   "aliases": "GHSA-mj2w-83vh-w2f4\nCVE-2026-137279\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "dce3762c-1b5a-3a5c-8bd8-80be89c00933",

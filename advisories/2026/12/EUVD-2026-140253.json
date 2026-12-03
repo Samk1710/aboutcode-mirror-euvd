@@ -10,7 +10,7 @@
   "references": "https://github.com/Admidio/admidio/security/advisories/GHSA-qvgv-5mrh-h8wj\nhttps://www.vulncheck.com/advisories/admidio-4.1.0-through-5.0.8-cross-user-email-history-modification-via-msg-uuid\n",
   "aliases": "GHSA-567v-6mjr-57jm\nCVE-2026-140390\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "ccdf2e38-a6c0-3d8c-88f4-8ef168441577",

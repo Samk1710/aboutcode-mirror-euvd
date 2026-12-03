@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/packages/experimental/inspector/src/worker/bridge/endpoint.ts#L100-L150\nhttps://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/packages/experimental/inspector/src/worker/bridge/endpoint.ts#L219-L234\nhttps://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/packages/experimental/inspector/src/worker/realms/host/bridge.ts#L80-L90\nhttps://www.vulncheck.com/advisories/deepseek-harness-experimental-inspector-through-0.2.3-alpha.3-rce-via-unauthenticated-cdp-websocket\n",
-  "aliases": "CVE-2026-142226\n",
+  "aliases": "GHSA-57f4-hq9x-xg3f\nCVE-2026-142226\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

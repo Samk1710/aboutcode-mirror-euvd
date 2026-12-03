@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/claroline/Claroline/blob/15.0.15/src/plugin/exo/Serializer/Item/Type/GraphicQuestionSerializer.php#L97-L111\nhttps://github.com/claroline/Claroline/blob/15.0.15/src/main/core/Manager/FileManager.php#L151-L193\nhttps://www.vulncheck.com/advisories/claroline-through-15.0.15-unrestricted-file-upload-via-quiz-graphic-question-images\n",
-  "aliases": "CVE-2026-142271\n",
+  "aliases": "GHSA-5vhf-566m-693p\nCVE-2026-142271\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

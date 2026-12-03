@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-cvrx-j29f-c5q9\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-use-after-free-in-splay-tree\n",
   "aliases": "GHSA-vq9h-4wp9-r8vv\nCVE-2026-140354\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "8fb58c8a-b97b-33b8-b43b-93bc09c3ca92",

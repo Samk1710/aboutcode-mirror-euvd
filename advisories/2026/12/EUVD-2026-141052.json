@@ -10,7 +10,7 @@
   "references": "https://growi.co.jp/news/50/\nhttps://jvn.jp/en/jp/JVN78644665/\n",
   "aliases": "CVE-2026-135774\nGHSA-g9hh-26xh-pr3v\n",
   "assigner": "jpcert",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "909804e2-d774-3c5b-a2d2-41f2bee116d2",

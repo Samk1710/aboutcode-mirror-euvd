@@ -10,7 +10,7 @@
   "references": "https://spring.io/security/cve-2026-59415\n",
   "aliases": "CVE-2026-59415\nGHSA-hr93-6g2r-m7rp\n",
   "assigner": "vmware",
-  "epss": 1.01,
+  "epss": 0.81,
   "enisaIdProduct": [
     {
       "id": "9dadb585-fb2c-3ead-9d47-8ed63b8af711",

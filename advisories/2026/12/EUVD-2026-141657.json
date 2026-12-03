@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://psirt.watchguard.com/CVE-2026-138711\n",
-  "aliases": "CVE-2026-138711\n",
+  "aliases": "CVE-2026-138711\nGHSA-q76c-f4mc-mwf7\n",
   "assigner": "WatchGuard",
   "epss": 0.0,
   "enisaIdProduct": [

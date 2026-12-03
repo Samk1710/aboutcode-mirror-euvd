@@ -10,7 +10,7 @@
   "references": "https://github.com/fastify/busboy/security/advisories/GHSA-5mv5-vr5f-hmvr\nhttps://cna.openjsf.org/security-advisories.html\n",
   "aliases": "CVE-2026-135275\n",
   "assigner": "openjs",
-  "epss": 0.0,
+  "epss": 0.73,
   "enisaIdProduct": [
     {
       "id": "bea82961-473d-330c-956e-48724398dea5",

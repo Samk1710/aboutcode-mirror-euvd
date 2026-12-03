@@ -10,7 +10,7 @@
   "references": "https://github.com/libexpat/libexpat/pull/1535\nhttps://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4510-L4513\nhttps://www.vulncheck.com/advisories/libexpat-through-2.11.0-denial-of-service-via-storeatts-default-attributes\n",
   "aliases": "CVE-2026-141595\nGHSA-j54q-vp49-jm64\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "dc265b71-c64e-3ed6-9796-b0a069185f08",

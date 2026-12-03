@@ -10,7 +10,7 @@
   "references": "https://github.com/libexpat/libexpat/pull/1545\nhttps://github.com/libexpat/libexpat/issues/1419\nhttps://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L4203-L4208\nhttps://www.vulncheck.com/advisories/libexpat-through-2.11.0-null-pointer-dereference-via-entity-cdata-suspension\n",
   "aliases": "CVE-2026-141596\nGHSA-x686-hxrw-3g44\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "8cc382f1-056c-3890-b53f-da6a38a8020c",

@@ -10,7 +10,7 @@
   "references": "https://github.com/zephyrproject-rtos/zephyr/commit/c7bb91ec09ed58dac9b04e4fb03a8b767f17aed0\nhttps://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-r5vr-3m56-grq2\n",
   "aliases": "CVE-2026-105418\n",
   "assigner": "zephyr",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "73c8fb77-2cc8-355b-93d9-2aedc643b838",

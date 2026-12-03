@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/320427\nhttps://vuldb.com/vuln/320427/cti\nhttps://vuldb.com/cve/CVE-2025-9105\nhttps://vuldb.com/submit/627566\nhttps://github.com/marcelomulder/CVE/blob/main/i-diario/CVE-2025-9105.md\nhttps://github.com/marcelomulder/CVE/blob/main/i-diario/Stored%20XSS%20endpoint%20planos-de-ensino-por-areas-de-conhecimento.(ID)%20in%20multiples%20parameters.md#poc\nhttps://github.com/portabilis/i-diario/commit/821342cd8d952e8bd214cb16145da785a92f5681\nhttps://github.com/portabilis/i-diario/\n",
   "aliases": "CVE-2025-9105\nGHSA-pp8j-wp83-wcpm\n",
   "assigner": "VulDB",
-  "epss": 0.36,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "0bf6e6a1-a782-3705-9b81-1a6e1a960db1",

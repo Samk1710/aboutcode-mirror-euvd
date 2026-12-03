@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/s3-storage/routes.ts#L13-L112\nhttps://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/s3-storage/controller.ts#L131-L149\nhttps://github.com/kyantech/Palmr/issues/420\nhttps://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c\nhttps://www.vulncheck.com/advisories/palmr-through-3.3.2-beta-missing-authentication-on-s3-storage-routes\n",
-  "aliases": "CVE-2026-142320\n",
+  "aliases": "CVE-2026-142320\nGHSA-h8fq-4qxv-9p6v\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/twbs/bootstrap/security/advisories/GHSA-pj28-6c95-2682\nhttps://github.com/twbs/bootstrap/commit/9598cdc049926a161de7401d4ac05e091e6ed80d\nhttps://gist.github.com/superboy-zjc/a5fee7d574d970728defaa7aa21aa19b\nhttps://github.com/twbs/bootstrap/releases/tag/v6.0.0-alpha.2\n",
   "aliases": "CVE-2026-141468\nGHSA-pj28-6c95-2682\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "94d4f86c-9852-34b7-ba9f-ea19be5181ff",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-xq37-mggv-mf67\nhttps://github.com/Netatalk/netatalk/commit/2fc6ce6ea46b8fd878d75ade0d3da342d48cafa5\nhttps://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1\nhttps://github.com/Netatalk/netatalk\n",
-  "aliases": "CVE-2026-142083\n",
+  "aliases": "GHSA-w8hg-h4vg-f83j\nCVE-2026-142083\n",
   "assigner": "AISLE",
   "epss": 0.0,
   "enisaIdProduct": [

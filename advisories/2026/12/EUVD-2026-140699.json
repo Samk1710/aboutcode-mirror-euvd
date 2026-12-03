@@ -10,7 +10,7 @@
   "references": "https://www.facebook.com/security/advisories/cve-2026-139938\nhttps://github.com/meta/hhvm/commit/69cfc9f046a3ac4720e9790686c5cc6adc04a3d9\n",
   "aliases": "CVE-2026-139938\nGHSA-fqc9-mphh-72c6\n",
   "assigner": "Meta",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "1981510a-78d6-3871-baf6-ff808799bc34",

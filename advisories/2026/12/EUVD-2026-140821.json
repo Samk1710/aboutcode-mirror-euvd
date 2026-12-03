@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/fe60d4c3-a7ec-452b-b94d-4314ed8a2aad?source=cve\nhttps://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/wdm-second_layout_detail.php#L171\nhttps://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/js/wdm-gallery-script.js#L96\nhttps://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/wdm-second_layout_detail.php#L37\nhttps://plugins.trac.wordpress.org/browser/ultimate-auction/tags/4.3.5/auction-shortcode.php#L132\n",
   "aliases": "CVE-2026-109591\nGHSA-66jx-v8g8-v635\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "038786fc-f869-3a54-9211-ea17a1cd20a2",

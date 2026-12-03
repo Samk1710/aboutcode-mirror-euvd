@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b5718cfa-97e5-4f6a-9f27-622f1e31f52c?source=cve\nhttps://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L313\nhttps://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L200\nhttps://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L201\nhttps://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L27\nhttps://plugins.trac.wordpress.org/changeset/3827385/eu-withdrawal-button-for-woocommerce\nhttps://plugins.trac.wordpress.org/changeset/3827385/eu-withdrawal-button-for-woocommerce/trunk/includes/class-ra-euwb-withdrawal.php\n",
   "aliases": "CVE-2026-137042\nGHSA-qvc7-w86q-487q\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "ebbb16de-b50a-3e24-9563-9b287e73ed69",

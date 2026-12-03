@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6c718f88-7b76-4230-bded-cd6916ab2fdc?source=cve\nhttps://plugins.trac.wordpress.org/browser/import-eventbrite-events/tags/1.8.4/includes/class-import-eventbrite-events-admin.php#L828\nhttps://plugins.trac.wordpress.org/browser/import-eventbrite-events/tags/1.8.4/includes/class-import-eventbrite-events-admin.php#L826\nhttps://plugins.trac.wordpress.org/browser/import-eventbrite-events/tags/1.8.4/includes/class-import-eventbrite-events-admin.php#L55\nhttps://plugins.trac.wordpress.org/changeset/3828818/import-eventbrite-events\nhttps://plugins.trac.wordpress.org/changeset/3828818/import-eventbrite-events/trunk/includes/class-import-eventbrite-events-admin.php\n",
   "aliases": "CVE-2026-134064\nGHSA-5vf5-jp5c-fxq6\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "d23460dc-8589-31f7-896f-bea1b44e5ca5",

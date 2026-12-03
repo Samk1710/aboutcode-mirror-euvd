@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/S:P/AU:Y/R:U/V:C/RE:L/U:Green",
   "references": "https://lists.apache.org/thread.html/8t5s2ch7j6dpfsld00mvznmwt1kcjw2c\n",
-  "aliases": "CVE-2026-111725\n",
+  "aliases": "CVE-2026-111725\nGHSA-3qg3-xvqg-5rcc\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

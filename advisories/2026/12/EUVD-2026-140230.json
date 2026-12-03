@@ -10,7 +10,7 @@
   "references": "https://github.com/zitadel/zitadel/security/advisories/GHSA-gx82-3gqq-j4h5\nhttps://www.vulncheck.com/advisories/zitadel-4.0.0-before-4.20.3-login-policy-bypass-via-session-api-and-login-v2\n",
   "aliases": "GHSA-qw6p-g3j6-f7xh\nCVE-2026-140413\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "a67d22bb-7ad8-3bf8-8007-432399b2a61f",

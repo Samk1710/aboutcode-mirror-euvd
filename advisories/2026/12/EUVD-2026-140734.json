@@ -10,7 +10,7 @@
   "references": "https://github.com/sporkmonger/addressable/security/advisories/GHSA-q5vw-6v74-fg2g\nhttps://github.com/sporkmonger/addressable/commit/de9e4048f65b2fed2ed6a0b020f41dad77fe53f5\nhttps://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0\n",
   "aliases": "GHSA-q5vw-6v74-fg2g\nCVE-2026-141524\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "1f992518-1dbb-3091-a88b-6c4639c39585",

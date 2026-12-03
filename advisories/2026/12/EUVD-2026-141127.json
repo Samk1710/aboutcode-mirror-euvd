@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a28b36d3-02d9-45bf-932a-c3962642b22f?source=cve\nhttps://plugins.trac.wordpress.org/browser/ali2woo-lite/trunk/includes/classes/WooCommerceOrderItem.php#L217\nhttps://plugins.trac.wordpress.org/browser/ali2woo-lite/trunk/includes/libs/json_api/controllers/core.php#L231\nhttps://plugins.trac.wordpress.org/browser/ali2woo-lite/trunk/includes/classes/WooCommerceOrderItem.php#L332\nhttps://plugins.trac.wordpress.org/browser/ali2woo-lite/trunk/includes/classes/controller/WooCommerceOrderListController.php#L313\nhttps://plugins.trac.wordpress.org/browser/ali2woo-lite/trunk/includes/libs/json_api/controllers/core.php#L48\n",
   "aliases": "GHSA-p6x5-xq86-6hmf\nCVE-2026-135644\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "a0d2eb9b-3332-3e19-bef2-ff4c27566daa",

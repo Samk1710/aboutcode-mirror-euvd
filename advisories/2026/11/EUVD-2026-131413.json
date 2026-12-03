@@ -10,7 +10,7 @@
   "references": "https://www.ezviz.com/inter/trust-center/security/security-notice/Replay%20Attack\nhttps://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-cloud-function-modules-of-some-hikvision-products/\n",
   "aliases": "GHSA-w6vw-5hf2-xp2h\nCVE-2026-86586\n",
   "assigner": "hikvision",
-  "epss": 0.28,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "01b8190e-f858-38fc-b56d-4493c2b842ee",

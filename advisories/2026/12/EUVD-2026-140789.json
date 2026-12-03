@@ -10,7 +10,7 @@
   "references": "https://github.com/StingraySoftware/HENDRICS/issues/207\nhttps://github.com/StingraySoftware/HENDRICS/pull/208\nhttps://github.com/StingraySoftware/HENDRICS/commit/2c17a6360f8a06e00e59c565cb722062f50b2d1e\nhttps://github.com/StingraySoftware/HENDRICS/blob/49262b133217a9369ce8db8b2a63310e2fe61758/hendrics/io.py#L415-L417\nhttps://www.vulncheck.com/advisories/hendrics-6.0-through-8.5.1-code-execution-via-read-from-netcdf-eval-injection\n",
   "aliases": "CVE-2026-141593\nGHSA-9r7q-jc8h-jc83\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "9878526a-21f1-355a-bdc5-b9c18f1aa9fd",

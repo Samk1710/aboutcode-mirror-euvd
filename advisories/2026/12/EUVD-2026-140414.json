@@ -10,7 +10,7 @@
   "references": "https://www.joomla.org/\nhttps://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html\n",
   "aliases": "GHSA-hjpg-fmm5-vg55\nCVE-2026-133347\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "42e0e61d-2be6-3e3a-a6e9-9c9dd1c674bb",

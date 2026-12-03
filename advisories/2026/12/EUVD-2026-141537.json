@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/Jackett/Jackett/blob/v0.25.77/src/Jackett.Common/Content/custom.js#L979-L996\nhttps://github.com/Jackett/Jackett/blob/v0.25.77/src/Jackett.Common/Content/index.html#L630\nhttps://www.vulncheck.com/advisories/jackett-through-0.25.77-xss-via-release-description-in-search-results-tooltip\n",
-  "aliases": "CVE-2026-142293\n",
+  "aliases": "CVE-2026-142293\nGHSA-chmg-j99c-v52g\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

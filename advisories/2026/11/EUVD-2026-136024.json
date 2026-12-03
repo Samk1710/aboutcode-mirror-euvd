@@ -10,7 +10,7 @@
   "references": "https://gitlab.com/gitlab-org/gitlab/-/work_items/606817\nhttps://hackerone.com/reports/3875982\n",
   "aliases": "GHSA-m427-mcvq-q52f\nCVE-2026-17194\n",
   "assigner": "GitLab",
-  "epss": 0.26,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "69ea1d4b-a6b4-3ad2-befe-28825ecc7eb9",

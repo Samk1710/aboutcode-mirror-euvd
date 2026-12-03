@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/dbb4b1d59549a3000d4ba4aca0d0abd05066bd79\nhttps://git.kernel.org/stable/c/a43e0718a4abed7f859a67bd7b154acf213589fa\n",
   "aliases": "GHSA-rx97-gj53-x22w\nCVE-2026-139165\n",
   "assigner": "Linux",
-  "epss": 0.19,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "14ea62bf-2b7e-309d-a4dd-eefd63056288",

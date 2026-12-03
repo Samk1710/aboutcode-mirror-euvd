@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/regclient/regclient/blob/v0.11.7/scheme/reg/blob.go#L122-L150\nhttps://github.com/regclient/regclient/blob/v0.11.7/scheme/reg/blob.go#L86-L90\nhttps://github.com/regclient/regclient/blob/v0.11.7/image.go#L1362-L1368\nhttps://www.vulncheck.com/advisories/regclient-through-0.11.7-ssrf-via-blobhead-descriptor-urls\n",
-  "aliases": "CVE-2026-142208\n",
+  "aliases": "CVE-2026-142208\nGHSA-3j3h-r545-wv54\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

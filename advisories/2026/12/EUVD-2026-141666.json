@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2\nhttps://vbulletin2shell.com\nhttps://duartecsantos.github.io/posts/vbulletin2shell/\nhttps://www.vulncheck.com/advisories/vbulletin-before-6.2.2-patch-level-1-6.2.3-patch-level-1-and-6.2.4-patch-level-1-unauthenticated-rce-via-php-object-injection-vbulletin2shell\n",
-  "aliases": "CVE-2026-137330\n",
+  "aliases": "CVE-2026-137330\nGHSA-w5fx-8h8v-rw4r\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

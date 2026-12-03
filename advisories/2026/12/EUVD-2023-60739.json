@@ -10,7 +10,7 @@
   "references": "https://www.cirosec.de/sa/sa-2023-006\n",
   "aliases": "CVE-2023-7341\nGHSA-f2q8-wvrq-wwr8\n",
   "assigner": "cirosec",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "4de321ed-2e43-3426-841f-c312bfe86c04",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://psirt.watchguard.com/CVE-2026-137823\n",
-  "aliases": "CVE-2026-137823\n",
+  "aliases": "GHSA-mqq9-x9qx-7wv9\nCVE-2026-137823\n",
   "assigner": "WatchGuard",
   "epss": 0.0,
   "enisaIdProduct": [

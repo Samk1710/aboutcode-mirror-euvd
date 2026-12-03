@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/446856\nhttps://vuldb.com/vuln/446856/cti\nhttps://vuldb.com/cve/CVE-2026-140263\nhttps://vuldb.com/submit/1090157\nhttps://github.com/reinon-meing/TOTOlink\nhttps://www.totolink.net/\n",
   "aliases": "GHSA-ww3w-r3fh-h2f3\nCVE-2026-140263\n",
   "assigner": "VulDB",
-  "epss": 1.96,
+  "epss": 1.45,
   "enisaIdProduct": [
     {
       "id": "42aedf08-f26d-31ad-9068-e3a9f324720d",

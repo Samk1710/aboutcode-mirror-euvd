@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/69ede439-c9c5-4ebf-98f8-6d3c3cd6c04c?source=cve\nhttps://plugins.trac.wordpress.org/browser/customer-reviews-woocommerce/tags/5.129.0/includes/reviews/class-cr-reviews-list-table.php#L860\nhttps://plugins.trac.wordpress.org/browser/customer-reviews-woocommerce/tags/5.129.0/includes/reviews/class-cr-endpoint.php#L97\nhttps://plugins.trac.wordpress.org/browser/customer-reviews-woocommerce/tags/5.129.0/includes/reviews/class-cr-endpoint.php#L445\nhttps://plugins.trac.wordpress.org/browser/customer-reviews-woocommerce/tags/5.129.0/includes/reviews/class-cr-endpoint.php#L228\nhttps://plugins.trac.wordpress.org/changeset/3833950/customer-reviews-woocommerce\nhttps://plugins.trac.wordpress.org/changeset/3833950/customer-reviews-woocommerce/trunk/includes/reviews/class-cr-reviews-list-table.php\n",
   "aliases": "CVE-2026-137140\nGHSA-w2m8-f562-4rxg\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "1d488f5e-a65e-3e63-93bc-267fb57fa57d",

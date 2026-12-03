@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/03ac4da2-868a-49d4-9a0a-7c2a82ffab5c?source=cve\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/constants.php#L1076\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1013\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1035\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1058\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1111\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1147\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1044\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1106\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/ad-inserter.php#L1129\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/tags/2.8.20/constants.php#L1077\nhttps://plugins.trac.wordpress.org/browser/ad-inserter/\nhttps://plugins.trac.wordpress.org/changeset/3831070/ad-inserter/trunk/ad-inserter.php\n",
   "aliases": "GHSA-3whm-q76r-jh66\nCVE-2026-120080\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "77b5b926-b4ec-375a-8deb-f5848174b7d0",

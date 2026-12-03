@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e0cd1baa-18f9-4323-aec4-f6cee823ec75?source=cve\nhttps://plugins.trac.wordpress.org/browser/hippoo/tags/1.10.3/app/integrations.php#L66\nhttps://plugins.trac.wordpress.org/browser/hippoo/tags/1.10.3/app/integrations.php#L20\nhttps://plugins.trac.wordpress.org/browser/hippoo/tags/1.10.3/app/app.php#L22\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3731411%40hippoo&new=3731411%40hippoo\n",
   "aliases": "GHSA-q28r-2rpj-fgh9\nCVE-2026-75909\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "b90076a4-0fda-3504-8c40-f71912f5363b",

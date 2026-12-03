@@ -10,7 +10,7 @@
   "references": "https://github.com/LimeSurvey/LimeSurvey/pull/5531\nhttps://github.com/LimeSurvey/LimeSurvey/commit/4bf220e41b62754b595fdf15147f7115e3013c15\nhttps://github.com/LimeSurvey/LimeSurvey/blob/7.9.1%2B261102/application/controllers/admin/Tokens.php#L3085-L3089\nhttps://www.vulncheck.com/advisories/limesurvey-6.16.0-before-7.10.0-authorization-bypass-via-participant-table-restore-oldtable\n",
   "aliases": "GHSA-6w3p-rg4w-p5q9\nCVE-2026-141590\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "ada39194-6f34-35c8-9652-3403b42cc30b",

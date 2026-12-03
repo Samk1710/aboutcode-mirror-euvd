@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/pydantic/httpx2/blob/v2.17.0/src/httpx2/httpx2/_decoders.py#L387-L435\nhttps://github.com/pydantic/httpx2/blob/v2.17.0/src/httpx2/httpx2/_models.py#L934-L941\nhttps://www.vulncheck.com/advisories/httpx2-through-2.17.0-memory-exhaustion-via-iter-lines-and-aiter-lines\n",
-  "aliases": "CVE-2026-142230\n",
+  "aliases": "GHSA-w6q7-whg6-3hvv\nCVE-2026-142230\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

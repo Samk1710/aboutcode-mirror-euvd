@@ -10,7 +10,7 @@
   "references": "https://pmakino.jp/soft/easyctf/\nhttps://jvn.jp/en/jp/JVN88590921/\n",
   "aliases": "CVE-2026-129346\nGHSA-grch-2qx8-fmcv\n",
   "assigner": "jpcert",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "57ab522c-9981-373a-913d-4a99ef26878c",

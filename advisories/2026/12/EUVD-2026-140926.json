@@ -10,7 +10,7 @@
   "references": "https://wtw.support/wtw/wtw-neko-fw-update/\nhttps://jvn.jp/en/jp/JVN02532046/\n",
   "aliases": "GHSA-hrfw-7p86-wh8r\nCVE-2026-136666\n",
   "assigner": "jpcert",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "519c9043-9e89-387d-92a1-ddadbfffc5f7",

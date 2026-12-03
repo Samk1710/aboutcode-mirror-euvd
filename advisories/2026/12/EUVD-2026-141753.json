@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://lists.apache.org/thread.html/9dmd3xbsosnb28vfq5fnvk2tpw8sjz0x\n",
-  "aliases": "CVE-2026-97733\n",
+  "aliases": "CVE-2026-97733\nGHSA-gfgv-v78p-mhhg\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

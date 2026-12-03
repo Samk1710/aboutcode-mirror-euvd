@@ -10,7 +10,7 @@
   "references": "https://spring.io/security/cve-2026-59439\nhttps://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:H/PR:H/UI:R/S:U/C:L/I:L/A:N&version=3.1\n",
   "aliases": "GHSA-fx77-v4w3-pmxh\nCVE-2026-59439\n",
   "assigner": "vmware",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "427f5353-65c5-3e15-acc2-ebc940361cf1",

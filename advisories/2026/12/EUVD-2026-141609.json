@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/andrea9293/mcp-documentation-server/blob/v1.15.3/src/web-server.ts#L24-L30\nhttps://github.com/andrea9293/mcp-documentation-server/blob/v1.15.3/src/web-server.ts#L95-L108\nhttps://www.vulncheck.com/advisories/mcp-documentation-server-through-1.15.3-csrf-via-web-ui-document-api\n",
-  "aliases": "CVE-2026-142221\n",
+  "aliases": "GHSA-5xq7-85xw-262c\nCVE-2026-142221\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

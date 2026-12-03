@@ -10,7 +10,7 @@
   "references": "https://github.com/cesanta/mongoose/security/advisories/GHSA-78rj-2m2q-cgr3\nhttps://github.com/cesanta/mongoose/commit/07e580d9564d418c4a59cd221489df93cc8900b6\nhttps://github.com/cesanta/mongoose/releases/tag/7.24\n",
   "aliases": "CVE-2026-141510\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "a829de95-f343-3b6a-8867-b4df7f118b36",

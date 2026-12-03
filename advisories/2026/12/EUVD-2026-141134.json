@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/cfa666fe-652d-4416-85be-884d11d31bbb?source=cve\nhttps://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L288\nhttps://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L133\nhttps://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L20\nhttps://downloads.wordpress.org/plugin/cancel-order-request-woocommerce.1.3.4.44.zip\n",
   "aliases": "CVE-2026-136901\nGHSA-r223-3vr8-rg99\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "97752c94-e981-3d3a-926d-6199d6c3364f",

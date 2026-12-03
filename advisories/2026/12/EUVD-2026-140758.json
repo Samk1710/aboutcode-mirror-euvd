@@ -10,7 +10,7 @@
   "references": "https://github.com/sporkmonger/addressable/security/advisories/GHSA-c7j3-jq7p-v3pr\nhttps://github.com/sporkmonger/addressable/commit/b56b49d54f87887fa8f0e42216618eaa9af273de\nhttps://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0\n",
   "aliases": "CVE-2026-141535\nGHSA-c7j3-jq7p-v3pr\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "ad8ad005-361d-350a-913b-2b745fcdb874",

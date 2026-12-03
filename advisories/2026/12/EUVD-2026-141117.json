@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/40dd844b-7943-4ba5-8cb7-a579b2ec9f1e?source=cve\nhttps://plugins.trac.wordpress.org/browser/media-player-addons-for-elementor/tags/1.1.11/assets/js/art-player-main.js#L99\nhttps://plugins.trac.wordpress.org/browser/media-player-addons-for-elementor/tags/1.1.11/widgets/b-artplayer.php#L427\nhttps://plugins.trac.wordpress.org/browser/media-player-addons-for-elementor/tags/1.1.11/widgets/b-artplayer.php#L462\nhttps://plugins.trac.wordpress.org/browser/media-player-addons-for-elementor/tags/1.1.11/widgets/b-artplayer.php#L477\nhttps://plugins.trac.wordpress.org/changeset/3803502/media-player-addons-for-elementor/trunk/widgets/b-artplayer.php\nhttps://plugins.trac.wordpress.org/changeset/3825006/media-player-addons-for-elementor/trunk/widgets/b-artplayer.php\n",
   "aliases": "GHSA-vjc2-mrw7-2ppq\nCVE-2026-141534\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "e59ae22b-e830-3c20-ada9-9d5ee254d00f",

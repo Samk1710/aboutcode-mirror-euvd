@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c5494d42-6a70-4e69-a0f4-b3d6d0ce08f6?source=cve\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/asset/admin_common.js#L144\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/asset/admin_orders.js#L210\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/Infra/OrderMapper.php#L160\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/Domain/InputProcessor.php#L584\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/App/Front/OrderNew.php#L101\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/src/Shell/Dispatcher.php#L169\nhttps://plugins.trac.wordpress.org/browser/aforms-form-builder-for-price-calculator-cost-estimation/tags/2.2.8/aforms.php#L145\n",
   "aliases": "CVE-2026-111319\nGHSA-fg2f-pwx8-x5m8\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "f95fb3e7-d47e-3008-8c5e-b80b3d333019",

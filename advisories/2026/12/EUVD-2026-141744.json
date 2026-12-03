@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 2, 2026, 5:49:30 PM",
   "baseScore": 0.0,
   "references": "https://lists.apache.org/thread.html/82wcp3vtxtv8dw1z7g9xxstb7k96tgwg\n",
-  "aliases": "CVE-2026-141271\n",
+  "aliases": "CVE-2026-141271\nGHSA-j5rj-x88v-2w3f\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

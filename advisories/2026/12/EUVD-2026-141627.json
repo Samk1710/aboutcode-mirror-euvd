@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/PHPOffice/PHPWord/blob/1.4.0/src/PhpWord/Reader/Word2007/AbstractPart.php#L511-L522\nhttps://github.com/PHPOffice/PHPWord/blob/1.4.0/src/PhpWord/Element/Image.php#L466-L489\nhttps://www.vulncheck.com/advisories/phpoffice-phpword-through-1.4.0-ssrf-via-external-vml-image-references\n",
-  "aliases": "CVE-2026-142203\n",
+  "aliases": "GHSA-v698-m2mv-mq57\nCVE-2026-142203\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/facelessuser/wcmatch/security/advisories/GHSA-5fhc-4v76-7q52\nhttps://github.com/facelessuser/wcmatch/commit/fffd25336b52b19fa75dcea21f4b8c179c735e0e\nhttps://github.com/facelessuser/wcmatch/releases/tag/13.0\nhttps://github.com/facelessuser/wcmatch/blob/12.0.4/wcmatch/_wcparse.py#L245-L247\nhttps://www.vulncheck.com/advisories/wcmatch-before-13.0-redos-via-multiple-globstar-segments-in-handle-star\n",
   "aliases": "CVE-2026-141598\nGHSA-vvgr-fj3f-x236\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "9c34c290-4eb4-3a67-b8b7-d034f4c434af",

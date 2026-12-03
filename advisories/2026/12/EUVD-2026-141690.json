@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/sentriz/gonic/blob/v0.23.0/server/ctrladmin/handlers.go#L677-L696\nhttps://github.com/sentriz/gonic/pull/754\nhttps://github.com/sentriz/gonic/commit/3294de97e583ce3254120a68911684a095322911\nhttps://www.vulncheck.com/advisories/gonic-through-0.23.0-memory-exhaustion-via-avatar-upload-image-dimensions\n",
-  "aliases": "CVE-2026-142316\n",
+  "aliases": "GHSA-x8jv-p58f-6mqc\nCVE-2026-142316\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

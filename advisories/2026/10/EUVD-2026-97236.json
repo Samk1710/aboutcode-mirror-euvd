@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-107203\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2547470\n",
   "aliases": "CVE-2026-107203\nGHSA-j63r-4x8m-hxcf\n",
   "assigner": "redhat",
-  "epss": 0.15,
+  "epss": 0.2,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -3,7 +3,7 @@
   "enisaUuid": "0c023df2-5baa-3845-9a13-53795e2518d8",
   "description": "The Mail2000 developed by Openfind has a Reflected Cross-site Scripting vulnerability. Unauthenticated remote attackers can execute arbitrary JavaScript code in user's browser through phishing attacks.",
   "datePublished": "Nov 27, 2026, 2:33:10 AM",
-  "dateUpdated": "Nov 27, 2026, 2:33:10 AM",
+  "dateUpdated": "Dec 3, 2026, 4:49:48 PM",
   "baseScore": 5.1,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",

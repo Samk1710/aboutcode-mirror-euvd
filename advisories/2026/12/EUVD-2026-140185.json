@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-cf7p-m88c-h9jh\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-heap-buffer-overflow-when-encoding-12-bit-images\n",
   "aliases": "CVE-2026-140368\nGHSA-4cgw-v5hg-6x29\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "28c40c5c-08d2-3c75-9bb3-e66a10bb8a1c",

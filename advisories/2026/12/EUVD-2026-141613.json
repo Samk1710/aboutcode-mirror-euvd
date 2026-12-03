@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/IdentityPython/pysaml2/blob/v7.5.5/src/saml2/sigver.py#L913-L936\nhttps://www.vulncheck.com/advisories/pysaml2-through-7.5.5-xml-signature-wrapping-in-xmlsecurity-crypto-backend\n",
-  "aliases": "CVE-2026-142217\n",
+  "aliases": "GHSA-h27r-wm82-6j7c\nCVE-2026-142217\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

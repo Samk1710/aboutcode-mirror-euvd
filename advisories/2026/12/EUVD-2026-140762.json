@@ -10,7 +10,7 @@
   "references": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0051.md\n",
   "aliases": "GHSA-8gmg-q2pp-376j\nCVE-2026-141540\n",
   "assigner": "Mandiant",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "e5433de3-1b37-3369-a4cf-07ba5fa733c0",

@@ -10,7 +10,7 @@
   "references": "https://www.asus.com/security-advisory\n",
   "aliases": "CVE-2026-16688\nGHSA-278c-w7w7-4cx6\n",
   "assigner": "ASUS",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "541f84d6-0857-37ab-b073-0ff61badd812",

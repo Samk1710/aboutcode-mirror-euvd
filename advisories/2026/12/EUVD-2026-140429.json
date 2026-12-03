@@ -10,7 +10,7 @@
   "references": "https://github.com/CuriosidadesDeHackers/TheHackersLabs-Academy/commit/52e19779274678b95945517dc11b73dfc4436257\nhttps://secur0.com/en/cna/cve-list/cve-2026-141372-unlimited-leaderboard-point-inflation-thehackerslabs-academy\n",
   "aliases": "CVE-2026-141372\nGHSA-q739-f676-c6vm\n",
   "assigner": "Secur0",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "8ef4b132-0258-32c9-9731-4ba8dcc78b1b",

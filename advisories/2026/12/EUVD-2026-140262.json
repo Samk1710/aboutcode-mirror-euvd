@@ -10,7 +10,7 @@
   "references": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-jwj8-3ww9-3wm5\nhttps://github.com/siyuan-note/siyuan/commit/b3706cba222b3ca9cb61a878f029c2612f75ca58\nhttps://www.vulncheck.com/advisories/siyuan-before-3.8.11-information-disclosure-via-getglobalbacklinkcontexts\n",
   "aliases": "CVE-2026-140381\nGHSA-g28q-prfg-r9gv\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "40a771eb-0b6c-3e79-8cab-d9e55408d150",

@@ -10,7 +10,7 @@
   "references": "https://camel.apache.org/security/CVE-2026-105968.html\nhttps://issues.apache.org/jira/browse/CAMEL-25376\nhttps://github.com/apache/camel/pull/27432\nhttps://github.com/apache/camel/pull/27441\nhttps://github.com/apache/camel/pull/27481\n",
   "aliases": "GHSA-v8vq-j34g-cpvw\nCVE-2026-105968\n",
   "assigner": "apache",
-  "epss": 0.88,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "1ed98cc2-cc4a-3daa-8b0d-825b1380c8e7",

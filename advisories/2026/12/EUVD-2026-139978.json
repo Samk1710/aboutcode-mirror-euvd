@@ -10,7 +10,7 @@
   "references": "https://github.com/rancher/fleet/security/advisories/GHSA-v78r-6474-h7fm\n",
   "aliases": "CVE-2026-104616\n",
   "assigner": "suse",
-  "epss": 0.41,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "16b1adee-9b2f-3041-ade1-1c36a67e631f",

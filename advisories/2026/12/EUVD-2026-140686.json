@@ -10,7 +10,7 @@
   "references": "https://github.com/sporkmonger/addressable/security/advisories/GHSA-h78h-gj97-g737\nhttps://github.com/sporkmonger/addressable/commit/ebe911f8623bcc664d2e6df079c96c325ad181c8\nhttps://github.com/sporkmonger/addressable/releases/tag/addressable-2.10.0\n",
   "aliases": "GHSA-h78h-gj97-g737\nCVE-2026-141529\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "19cdde04-bec1-3bf0-821e-ce36cfebcc69",

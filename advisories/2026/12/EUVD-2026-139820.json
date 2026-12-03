@@ -10,7 +10,7 @@
   "references": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026\n",
   "aliases": "GHSA-w32w-34jh-77cq\nCVE-2026-109099\n",
   "assigner": "Zyxel",
-  "epss": 0.26,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "138a7b8b-3f6f-3911-9e03-31a417d06529",

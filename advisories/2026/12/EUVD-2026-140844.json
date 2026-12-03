@@ -10,7 +10,7 @@
   "references": "http://docs.velociraptor.app/announcements/advisories/cve-2026-123449\nhttps://github.com/Velocidex/velociraptor/commit/4040d81cbf4064b62847b931f824abe8f6659191\n",
   "aliases": "CVE-2026-123449\nGHSA-jv6h-7w35-9529\n",
   "assigner": "rapid7",
-  "epss": 0.0,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "6adaf62c-c436-3b0b-a36a-ac30e0981b56",

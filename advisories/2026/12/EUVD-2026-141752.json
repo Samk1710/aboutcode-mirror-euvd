@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/S:N/AU:Y/R:U/V:C/RE:L/U:Clear",
   "references": "https://lists.apache.org/thread.html/sv20mkwzgv3fnhlhgmv8n1kzwyc6t1dn\n",
-  "aliases": "CVE-2026-97734\n",
+  "aliases": "CVE-2026-97734\nGHSA-xhm6-j4rm-wc9w\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:100498\nhttps://access.redhat.com/errata/RHSA-2026:100515\nhttps://access.redhat.com/errata/RHSA-2026:100697\nhttps://access.redhat.com/errata/RHSA-2026:106001\nhttps://access.redhat.com/errata/RHSA-2026:106002\nhttps://access.redhat.com/errata/RHSA-2026:106003\nhttps://access.redhat.com/errata/RHSA-2026:106004\nhttps://access.redhat.com/errata/RHSA-2026:106098\nhttps://access.redhat.com/errata/RHSA-2026:106101\nhttps://access.redhat.com/errata/RHSA-2026:98622\nhttps://access.redhat.com/errata/RHSA-2026:99125\nhttps://access.redhat.com/errata/RHSA-2026:99136\nhttps://access.redhat.com/security/cve/CVE-2026-96541\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2539385\nhttps://gitlab.gnome.org/GNOME/gnome-remote-desktop/-/issues/356\n",
   "aliases": "CVE-2026-96541\nGHSA-gv4j-r8qw-8qpc\n",
   "assigner": "redhat",
-  "epss": 1.11,
+  "epss": 1.24,
   "enisaIdProduct": [
     {
       "id": "023fd168-b8ef-35bc-8b84-c6d4e07af615",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/nette/latte/blob/v3.1.10/src/Latte/Sandbox/RuntimeChecker.php#L77-L90\nhttps://github.com/nette/latte/blob/v3.1.10/src/Latte/Essential/Filters.php#L665-L688\nhttps://www.vulncheck.com/advisories/latte-through-3.1.10-sandbox-bypass-via-map-and-filter-filters\n",
-  "aliases": "CVE-2026-142194\n",
+  "aliases": "CVE-2026-142194\nGHSA-mwcx-f3mq-4h73\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

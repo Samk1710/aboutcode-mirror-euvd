@@ -10,7 +10,7 @@
   "references": "https://xenforo.com/community/threads/security-updates-for-xenforo-resource-manager-and-media-gallery-2-2-2-3.241610/\nhttps://xenforo.com/community/threads/xenforo-2-3-14-and-add-ons-released-includes-security-fixes.241611/\nhttps://www.vulncheck.com/advisories/xenforo-before-2.3.14-payment-verification-bypass-via-unsigned-stripe-callback\n",
   "aliases": "CVE-2026-135491\nGHSA-v6fw-3jxm-fxvc\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "4d511a9c-7b7a-3733-8b8c-37aa845efd2b",

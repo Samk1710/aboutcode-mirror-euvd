@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/ncarlier/webhookd/blob/v1.22.1/pkg/middleware/signature/ed25519-signature.go#L38-L69\nhttps://github.com/ncarlier/webhookd/blob/v1.22.1/pkg/middleware/signature/http-signature.go#L12-L27\nhttps://github.com/ncarlier/webhookd/blob/v1.22.1/pkg/api/index.go#L134-L137\nhttps://www.vulncheck.com/advisories/ncarlier-webhookd-through-1.22.1-signature-replay-authentication-bypass-across-hooks\n",
-  "aliases": "CVE-2026-142244\n",
+  "aliases": "GHSA-7vfq-r76m-2hpq\nCVE-2026-142244\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

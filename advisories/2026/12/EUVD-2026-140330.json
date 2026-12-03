@@ -10,7 +10,7 @@
   "references": "https://github.com/cita-777/metapi/issues/631\nhttps://github.com/cita-777/metapi/commit/14eadaff6113ba380cc35f807de64e412670c540\nhttps://github.com/cita-777/metapi/releases/tag/v1.3.1\nhttps://github.com/cita-777/metapi/blob/v1.3.0/src/server/middleware/auth.ts#L83-L93\nhttps://www.vulncheck.com/advisories/metapi-before-1.3.1-admin-ip-allowlist-bypass-via-spoofed-x-forwarded-for-header\n",
   "aliases": "GHSA-w2pf-gfp8-jq6m\nCVE-2026-141320\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "c55c29bf-6d77-32be-abdf-40e4e325d71c",

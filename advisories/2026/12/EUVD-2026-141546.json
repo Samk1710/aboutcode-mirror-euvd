@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/writefreely/writefreely/blob/v0.17.3/routes.go#L159-L164\nhttps://github.com/writefreely/writefreely/blob/v0.17.3/posts.go#L565-L590\nhttps://github.com/writefreely/writefreely/blob/v0.17.3/session.go#L42-L51\nhttps://www.vulncheck.com/advisories/writefreely-through-0.17.3-cross-site-request-forgery-via-post-api\n",
-  "aliases": "CVE-2026-142284\n",
+  "aliases": "CVE-2026-142284\nGHSA-9ppf-f66j-8w7r\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

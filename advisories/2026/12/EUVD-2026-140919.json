@@ -10,7 +10,7 @@
   "references": "https://spring.io/security/cve-2026-59437\nhttps://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N&version=3.1\n",
   "aliases": "GHSA-wv98-9f3c-mfvq\nCVE-2026-59437\n",
   "assigner": "vmware",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "1b9771ca-d915-3d62-a141-2796438d6d1c",

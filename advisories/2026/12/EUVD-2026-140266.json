@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-w85x-jcrh-64rr\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-use-after-free-in-image-registry\n",
   "aliases": "CVE-2026-140377\nGHSA-pfcm-qmwv-3j33\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "24c48814-6b6c-3ed0-bec7-fe1106465cb1",

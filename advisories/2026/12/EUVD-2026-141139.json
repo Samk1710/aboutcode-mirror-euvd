@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ef50a6ee-181f-4e08-bd63-b66f3b62dc98?source=cve\nhttps://plugins.trac.wordpress.org/browser/buddypress-group-email-subscription/tags/4.2.4/screen-admin.php#L175\nhttps://plugins.trac.wordpress.org/browser/buddypress-group-email-subscription/tags/4.2.4/screen-admin.php#L243\nhttps://plugins.trac.wordpress.org/browser/buddypress-group-email-subscription/tags/4.2.4/bp-activity-subscription-functions.php#L1574\nhttps://github.com/boonebgorges/buddypress-group-email-subscription/commit/1508fa82bc558a6fd1ce3ad052b0e0ac4733e195\nhttps://plugins.trac.wordpress.org/changeset/3836247/buddypress-group-email-subscription/trunk/bp-activity-subscription-functions.php\n",
   "aliases": "CVE-2026-137145\nGHSA-x8hc-37v5-438x\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "d458a69b-901d-30ec-81fe-469e680d15b9",

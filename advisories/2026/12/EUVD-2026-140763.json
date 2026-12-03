@@ -10,7 +10,7 @@
   "references": "https://youtu.be/M9hT5lB-Wlc\nhttps://docs.stackit.cloud/products/data-and-ai/workflows/\nhttps://www.vulncheck.com/advisories/stackit-workflows-server-side-request-forgery-via-dag-repository-validation\n",
   "aliases": "GHSA-r6pc-fcgg-wpgx\nCVE-2026-76629\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "f9d55255-942f-3d28-a615-3d82d56318e0",

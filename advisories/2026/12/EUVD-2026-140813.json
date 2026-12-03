@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0f8f5785-ecff-476d-bcb6-044cc5f665f4?source=cve\nhttps://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L387\nhttps://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L366\nhttps://plugins.trac.wordpress.org/browser/wp-russian-typograph/tags/2.3.5/wp-russian-typograph.php#L74\n",
   "aliases": "CVE-2026-116529\nGHSA-rvmr-8g6w-xwm5\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "3a5e0675-1865-3663-86a3-4afe825abb7d",

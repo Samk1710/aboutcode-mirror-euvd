@@ -10,7 +10,7 @@
   "references": "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027\nhttps://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.exe\n",
   "aliases": "GHSA-mm47-wxqg-6554\nCVE-2026-88913\n",
   "assigner": "autodesk",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "c09d738e-82ab-3363-9014-fa3323be2574",

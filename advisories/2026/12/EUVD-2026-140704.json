@@ -10,7 +10,7 @@
   "references": "https://github.com/cesanta/mongoose/security/advisories/GHSA-5pqr-x9r9-jx3h\nhttps://github.com/cesanta/mongoose/commit/22a94c09060c5b95dfc95eab2d1e4556a72f62a2\nhttps://github.com/cesanta/mongoose/releases/tag/7.24\n",
   "aliases": "CVE-2026-141472\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "9e629d3e-9bd1-3593-91f1-79be159e4aa6",

@@ -10,7 +10,7 @@
   "references": "https://source.android.com/docs/security/bulletin/android-17-qpr2\n",
   "aliases": "GHSA-jmcf-82ch-x9c8\nCVE-2026-28601\n",
   "assigner": "google_android",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "2817ba9c-5775-32da-996d-ce5a70335e26",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-7pvc-jpr7-9wxq\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-heap-buffer-overflow-in-exr-decoder\n",
   "aliases": "GHSA-9c9w-c3qf-hvcg\nCVE-2026-140363\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "aff51c63-c586-3aaa-99e8-e3706dacae6d",

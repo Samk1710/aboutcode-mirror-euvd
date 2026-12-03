@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:100498\nhttps://access.redhat.com/errata/RHSA-2026:100697\nhttps://access.redhat.com/errata/RHSA-2026:102169\nhttps://access.redhat.com/errata/RHSA-2026:106001\nhttps://access.redhat.com/errata/RHSA-2026:106002\nhttps://access.redhat.com/errata/RHSA-2026:106003\nhttps://access.redhat.com/errata/RHSA-2026:106004\nhttps://access.redhat.com/errata/RHSA-2026:106098\nhttps://access.redhat.com/errata/RHSA-2026:106101\nhttps://access.redhat.com/errata/RHSA-2026:98510\nhttps://access.redhat.com/errata/RHSA-2026:99136\nhttps://access.redhat.com/security/cve/CVE-2026-109832\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2550352\n",
   "aliases": "CVE-2026-109832\nGHSA-426g-qgmm-69jx\n",
   "assigner": "redhat",
-  "epss": 0.72,
+  "epss": 0.91,
   "enisaIdProduct": [
     {
       "id": "173b1510-ed7f-3d7f-9435-8cc6330f3399",

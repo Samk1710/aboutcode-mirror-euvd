@@ -10,7 +10,7 @@
   "references": "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-6pv9-3hf6-ch84\nhttps://www.vulncheck.com/advisories/phpmyfaq-before-4.2.0-rc.2-information-disclosure-via-frontend-faq-page-notes\n",
   "aliases": "GHSA-v545-ph4p-7xw2\nCVE-2026-140386\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.39,
   "enisaIdProduct": [
     {
       "id": "4f605773-1e16-3b13-9059-9e5850fa9a77",
