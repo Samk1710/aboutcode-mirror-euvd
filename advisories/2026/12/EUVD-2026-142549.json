@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-mx8v-6fmg-g599\nCVE-2026-92353\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "1bb28b28-8869-35ea-92b6-489a78dd0d5a",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-hg4m-9gg5-r5hj\nhttps://cna.erlef.org/cves/CVE-2026-137159.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-137159\nhttps://github.com/ash-project/ash/commit/fe2156a9ac9e49cae44132552ce6e52aee14104c\nhttps://github.com/ash-project/ash/commit/83ba111e7bb2c1f346bc098dcf8c4051ca8a96c1\n",
   "aliases": "CVE-2026-137159\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "a13213ec-e624-3168-9795-463a3bb74735",

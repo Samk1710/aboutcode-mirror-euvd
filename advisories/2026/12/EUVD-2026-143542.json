@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/448614\nhttps://vuldb.com/vuln/448614/cti\nhttps://vuldb.com/cve/CVE-2026-143861\nhttps://vuldb.com/submit/1082237\nhttps://github.com/dihe123/Enables-Service-Registry-Poisoning-and-Service-Parameter-Injection\n",
-  "aliases": "CVE-2026-143861\n",
+  "aliases": "GHSA-697c-g36j-g2h6\nCVE-2026-143861\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

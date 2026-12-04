@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/448617\nhttps://vuldb.com/vuln/448617/cti\nhttps://vuldb.com/cve/CVE-2026-143864\nhttps://vuldb.com/submit/1082255\nhttps://gist.github.com/DReazer/79f87e0f829cadfafa21bbca34745495\n",
-  "aliases": "CVE-2026-143864\n",
+  "aliases": "CVE-2026-143864\nGHSA-3g49-9qjf-633f\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

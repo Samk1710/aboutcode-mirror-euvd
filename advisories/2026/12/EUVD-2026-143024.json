@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/f09f86c83d1d2678dd143b42c7119297eaf0eb0f\nhttps://git.kernel.org/stable/c/0c465f41ccb158e7afe52df37256488071b997cb\nhttps://git.kernel.org/stable/c/adf81653ab2407769c49490c58d9ebec84e4a279\nhttps://git.kernel.org/stable/c/1e8b0d578dacb89064394b842894580d6eff470a\nhttps://git.kernel.org/stable/c/3dea778260e3dddf30651a6913d87a42861346a2\n",
   "aliases": "CVE-2026-143374\nGHSA-p2vv-77vm-hmcp\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "0973c68f-44c5-37a8-b55b-2ef033bf1150",

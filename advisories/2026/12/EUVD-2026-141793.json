@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-142440\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2588732\nhttps://github.com/netty/netty/security/advisories/GHSA-3h79-3wcf-5whr\n",
   "aliases": "CVE-2026-142440\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 1.14,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

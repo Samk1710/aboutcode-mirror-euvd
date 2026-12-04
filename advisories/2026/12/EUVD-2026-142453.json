@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448235\nhttps://vuldb.com/vuln/448235/cti\nhttps://vuldb.com/cve/CVE-2026-142708\nhttps://vuldb.com/submit/1074222\nhttps://github.com/yegeg/TEW-821DAP-cves/tree/main/03-icp-filename-command-injection\n",
   "aliases": "GHSA-746w-hqgv-6qrp\nCVE-2026-142708\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 3.28,
   "enisaIdProduct": [
     {
       "id": "08fa058e-5a16-3f28-a2eb-2c4c073aa1ce",

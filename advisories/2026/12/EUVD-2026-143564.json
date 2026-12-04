@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:L/SC:H/SI:H/SA:L",
   "references": "https://www.veeam.com/kb4948\n",
-  "aliases": "CVE-2026-93025\n",
+  "aliases": "GHSA-6jcw-2fjh-mp5p\nCVE-2026-93025\n",
   "assigner": "hackerone",
   "epss": 0.0,
   "enisaIdProduct": [

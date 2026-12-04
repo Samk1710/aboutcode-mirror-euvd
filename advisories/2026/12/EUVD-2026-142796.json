@@ -10,7 +10,7 @@
   "references": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135029\n",
   "aliases": "CVE-2026-108016\nGHSA-26rx-h326-3hxm\n",
   "assigner": "HCL",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "5f2dd222-ef39-3fff-ad85-4cd7c2ddc563",

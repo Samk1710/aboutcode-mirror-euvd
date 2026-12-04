@@ -10,7 +10,7 @@
   "references": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2\n",
   "aliases": "GHSA-fx93-7hvm-frxm\nCVE-2026-81108\n",
   "assigner": "dell",
-  "epss": 0.26,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "638b9082-3216-37f9-b216-777011fe9962",

@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
   "references": "https://github.com/Automattic/mongoose/security/advisories/GHSA-xfcm-rmv3-crmq\nhttps://github.com/Automattic/mongoose/commit/c369da407ee8bea907bb5af7bb94ce5deeb3e0e4\nhttps://github.com/Automattic/mongoose/commit/c5483b71438ececde3a272feef65e14666614093\nhttps://github.com/Automattic/mongoose/releases/tag/8.24.10\nhttps://github.com/Automattic/mongoose/releases/tag/9.12.2\n",
-  "aliases": "CVE-2026-142596\n",
+  "aliases": "CVE-2026-142596\nGHSA-xfcm-rmv3-crmq\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "5d124c55-bd8f-3f20-ba22-f8b8e1df096a",

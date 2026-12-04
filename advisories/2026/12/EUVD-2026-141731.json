@@ -10,7 +10,7 @@
   "references": "https://github.com/strukturag/libheif/security/advisories/GHSA-rhgw-q5g8-xjh2\nhttps://github.com/strukturag/libheif/commit/fb8d945732b0c58600cfb1101cfe595c74a6322b\nhttps://github.com/strukturag/libheif/releases/tag/v1.23.4\nhttps://github.com/strukturag/libheif/blob/v1.23.3/libheif/plugins/decoder_webcodecs.cc#L767-L773\nhttps://www.vulncheck.com/advisories/libheif-1.21.0-before-1.23.4-out-of-bounds-read-via-webcodecs-decoder-plugin\n",
   "aliases": "GHSA-74mf-m9jf-f962\nCVE-2026-142493\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "33b13641-c512-3086-b1ed-811d4c4b4ce2",

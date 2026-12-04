@@ -10,7 +10,7 @@
   "references": "https://advcloudfiles.advantech.com/cms/71864ba6-3c80-4747-baae-c3120b666f7b/Security%20Advisory%20PDF%20File/SECURITY_ADVISORY_WISE-6610_v126.pdf\nhttps://www.advantech.com/en/security-advisory\nhttps://www.advantech.com/en-us/support/details/firmware?id=1-2K7AXRI\nhttps://www.vulncheck.com/advisories/advantech-wise-6610-before-1.2.6-lorawan-network-server-start-spectral-stack-overflow\n",
   "aliases": "GHSA-jrx8-w6wq-fpp7\nCVE-2026-109418\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "9d508e7d-6f42-3a68-b428-a31d2a3fc2e6",

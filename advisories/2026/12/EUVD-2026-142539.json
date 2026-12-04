@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448236\nhttps://vuldb.com/vuln/448236/cti\nhttps://vuldb.com/cve/CVE-2026-142709\nhttps://vuldb.com/submit/1074223\nhttps://github.com/yegeg/TEW-821DAP-cves/tree/main/04-config-encrypt-pass-injection\n",
   "aliases": "CVE-2026-142709\nGHSA-9p86-vwch-5jff\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 3.28,
   "enisaIdProduct": [
     {
       "id": "e7128bab-02c3-3e6d-858b-f7554f6ec16f",

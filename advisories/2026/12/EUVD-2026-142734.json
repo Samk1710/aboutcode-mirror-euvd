@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/7b24edc4296a0e0d26405b1bdafeb0ed8c566d2f\nhttps://git.kernel.org/stable/c/ddca901b47d020e8cfa0029c841708d3ad8ebaab\nhttps://git.kernel.org/stable/c/d51357affc3cfd485c14eb7f03cbe68366a51226\nhttps://git.kernel.org/stable/c/acec9637e03ca54bd3c3a0c1a6ad5c6dfa07c0df\n",
   "aliases": "GHSA-xmwq-q7jc-q537\nCVE-2026-143117\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "14b7e992-5d57-309b-af3a-fe03b0c26b29",

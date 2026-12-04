@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/448618\nhttps://vuldb.com/vuln/448618/cti\nhttps://vuldb.com/cve/CVE-2026-143865\nhttps://vuldb.com/submit/1082382\nhttps://github.com/jac40577-art/YAdmin/blob/main/YAdmin%20Unauthenticated%20Access%20via%20Hardcoded%20Credentials%20in%20Druid%20Monitor%20Console.md\n",
-  "aliases": "CVE-2026-143865\n",
+  "aliases": "CVE-2026-143865\nGHSA-qmg4-qr2g-pr84\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-142456\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2588748\nhttps://github.com/netty/netty/security/advisories/GHSA-frq3-7pw6-36cg\n",
   "aliases": "CVE-2026-142456\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.93,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

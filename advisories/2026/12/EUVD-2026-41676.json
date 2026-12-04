@@ -10,7 +10,7 @@
   "references": "https://github.com/trailofbits/fickling/security/advisories/GHSA-cffv-grgg-g429\nhttps://github.com/trailofbits/fickling/pull/278\nhttps://github.com/trailofbits/fickling/commit/41ce7cb01edd97072994039574a2301ebb3f463d\nhttps://github.com/trailofbits/fickling/releases/tag/v0.1.12\nhttps://github.com/pypa/advisory-database/tree/main/vulns/fickling/PYSEC-2026-2150.yaml\nhttps://nvd.nist.gov/vuln/detail/cve-2026-14535\n",
   "aliases": "GHSA-mgx3-9w7v-8674\nPYSEC-2026-2150\nGHSA-cffv-grgg-g429\nCVE-2026-14535\n",
   "assigner": "BombadilSystems",
-  "epss": 0.33,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "265675d3-b95c-356a-944d-509399ad7522",

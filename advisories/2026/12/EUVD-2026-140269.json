@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-c8x7-2x5c-m4gv\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-denial-of-service-via-msvg-decoder\n",
   "aliases": "CVE-2026-140374\nGHSA-fwrm-q677-946j\n",
   "assigner": "VulnCheck",
-  "epss": 0.48,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "b5b73235-3a63-35de-99af-b9536f8671fe",

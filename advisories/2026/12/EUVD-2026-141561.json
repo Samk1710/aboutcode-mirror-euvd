@@ -10,7 +10,7 @@
   "references": "https://github.com/omeka/omeka-s/blob/v4.2.1/application/src/Api/Adapter/MediaAdapter.php#L147-L149\nhttps://github.com/omeka/omeka-s/blob/v4.2.1/application/src/Media/Ingester/Html.php#L44-L53\nhttps://github.com/omeka/omeka-s/blob/v4.2.1/application/src/Media/Renderer/Html.php#L9-L14\nhttps://github.com/omeka/omeka-s/commit/434e0945c9263af32168fed5f8b97f3f4b4abf1c\nhttps://www.vulncheck.com/advisories/omeka-s-through-4.2.1-stored-xss-via-html-media-data\n",
   "aliases": "GHSA-6qvj-qr3v-qv9p\nCVE-2026-142269\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "9242afe5-3944-390e-87cf-98358171c817",

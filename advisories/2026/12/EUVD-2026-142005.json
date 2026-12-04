@@ -10,7 +10,7 @@
   "references": "https://github.com/mzkeep/ModStartCMS/releases/tag/10.2.0\nhttps://ms-cdn.modstart.com/doc/change-log.html\nhttps://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce\nhttps://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Admin/Controller/UtilController.php#L20-L27\nhttps://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Admin/Middleware/AuthMiddleware.php#L29-L32\nhttps://www.vulncheck.com/advisories/modstartcms-before-10.2.0-unauthenticated-open-redirect-via-admin-util-switch-lang\n",
   "aliases": "CVE-2026-142700\nGHSA-c27g-29qw-985c\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "ab5ef826-c274-3dcd-bc66-61d72c54c020",

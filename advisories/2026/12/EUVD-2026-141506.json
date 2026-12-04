@@ -10,7 +10,7 @@
   "references": "https://github.com/Netatalk/netatalk/security/advisories/GHSA-9wf7-p999-rq2f\nhttps://github.com/Netatalk/netatalk/commit/f884106093544e2b98a38d3476397f67ffeb62cf\nhttps://github.com/Netatalk/netatalk/releases/tag/netatalk-4-6-1\nhttps://github.com/Netatalk/netatalk\n",
   "aliases": "CVE-2026-142087\nGHSA-44ch-48f5-wp7v\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "1e2bca82-98d1-3fa2-886d-8869ca805ff7",

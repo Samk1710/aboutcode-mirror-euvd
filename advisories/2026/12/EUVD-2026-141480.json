@@ -10,7 +10,7 @@
   "references": "https://github.com/awcodes/filament-curator/security/advisories/GHSA-828w-6qgx-3rcf\nhttps://github.com/awcodes/filament-curator/commit/17615a20924b7cd373595f6ec56abb79f23cdf7f\nhttps://github.com/awcodes/filament-curator/commit/c129a3692d7ef1c9923a2be7402704b20ed4f243\nhttps://github.com/awcodes/filament-curator/releases/tag/v3.7.8\nhttps://github.com/awcodes/filament-curator/releases/tag/v4.1.1\nhttps://github.com/awcodes/filament-curator/releases/tag/v5.1.1\n",
   "aliases": "CVE-2026-63389\nGHSA-828w-6qgx-3rcf\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "56fa6b05-5218-3547-9e3a-9d3a16a6c13c",

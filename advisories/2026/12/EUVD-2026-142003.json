@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447923\nhttps://vuldb.com/vuln/447923/cti\nhttps://vuldb.com/cve/CVE-2026-142475\nhttps://vuldb.com/submit/1076038\nhttps://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md\n",
   "aliases": "GHSA-897g-h7p7-mgrq\nCVE-2026-142475\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "c8ca6b03-d26c-363c-8a12-df7e136b0944",

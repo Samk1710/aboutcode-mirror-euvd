@@ -10,7 +10,7 @@
   "references": "https://www.acymailing.com/\n",
   "aliases": "GHSA-xpcr-vmwf-xp66\nCVE-2026-136335\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "f55baffe-d239-3c0c-976b-224628e9c325",

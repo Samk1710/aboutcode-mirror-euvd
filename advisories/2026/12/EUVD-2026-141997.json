@@ -10,7 +10,7 @@
   "references": "https://github.com/kurtmckee/feedparser/issues/619\nhttps://github.com/kurtmckee/feedparser/pull/620\nhttps://gist.github.com/jacopotediosi/4026a2509d04559e17852169fd04c9eb\nhttps://github.com/kurtmckee/feedparser/blob/14425f6851790184fbf7bbd8076de237d5f444f9/feedparser/sanitizer.py#L803-L807\nhttps://github.com/kurtmckee/feedparser/blob/14425f6851790184fbf7bbd8076de237d5f444f9/feedparser/urls.py#L146-L149\nhttps://www.vulncheck.com/advisories/feedparser-through-6.0.14-xss-via-svg-xlink-href-and-form-action\n",
   "aliases": "GHSA-q48p-4mr2-xwmc\nCVE-2026-142694\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "d23a55b6-bcf1-3fe0-8170-8ac14bcbc922",

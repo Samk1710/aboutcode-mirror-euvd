@@ -10,7 +10,7 @@
   "references": "https://github.com/walt-id/waltid-identity/security/advisories/GHSA-pq2g-f62f-4j99\nhttps://github.com/walt-id/waltid-identity/commit/cd8b527616c1dc433df637d794bd10391f77beed\nhttps://github.com/walt-id/waltid-identity/commit/ca480e38a0e0165c89b82cf0fb9d9e7535eed7b0\nhttps://github.com/walt-id/waltid-identity/releases/tag/v1.2.1\nhttps://github.com/walt-id/waltid-identity/blob/ef516ecec4c79fd9fba6f1e8b226b52a4e8cf790/waltid-libraries/protocols/waltid-openid4vc-wallet-server/src/main/kotlin/id/walt/wallet2/server/handlers/Wallet2RouteHandler.kt#L819-L833\nhttps://www.vulncheck.com/advisories/walt-id-wallet-api-v2-before-1.2.1-unauthenticated-ssrf-via-resolve-offer-endpoint\n",
   "aliases": "GHSA-hfr7-pxmj-7g7j\nCVE-2026-142693\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "e4f9738e-4bef-3dfa-bf24-da5a3f4df1eb",

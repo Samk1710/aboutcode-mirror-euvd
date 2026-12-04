@@ -10,7 +10,7 @@
   "references": "https://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/reverse-share/service.ts#L206-L246\nhttps://github.com/kyantech/Palmr/blob/v3.3.2-beta/apps/server/src/modules/reverse-share/dto.ts#L113-L115\nhttps://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c\nhttps://www.vulncheck.com/advisories/palmr-through-3.3.2-beta-arbitrary-file-overwrite-via-reverse-share-presigned-url\n",
   "aliases": "GHSA-ffj7-h9rg-vgv2\nCVE-2026-142332\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "05fbf764-3f70-3ad1-9053-4fee06bd52e1",

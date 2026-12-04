@@ -10,7 +10,7 @@
   "references": "https://github.com/gpac/gpac/pull/4101\nhttps://github.com/gpac/gpac/commit/798d9d5c738c39e327b7144b48a97b82a3b9985d\nhttps://github.com/gpac/gpac/blob/v26.07.0/src/media_tools/vobsub.c#L501-L536\nhttps://github.com/gpac/gpac/issues/4097\nhttps://github.com/gpac/gpac\nhttps://www.vulncheck.com/advisories/gpac-through-26.07.0-out-of-bounds-read-in-vobsub-get-subpic-duration-command-loop\n",
   "aliases": "CVE-2026-142781\nGHSA-pcp8-4p8w-85rw\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "250ffc1a-f739-3a5f-982f-d3bdcdee02da",

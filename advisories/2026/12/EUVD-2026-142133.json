@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/ac4c149cc0732a33e9d211d5ee9a49aac7878c57\nhttps://git.kernel.org/stable/c/bfd0c1c711660dd5c090a57f1aced2af262a679c\nhttps://git.kernel.org/stable/c/466d6844c8f19fba16b668b49861bdb8d7ded282\n",
   "aliases": "GHSA-8c92-vprh-hp62\nCVE-2026-142877\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "13270083-e8bd-3890-b6b3-0607b97c0a3e",

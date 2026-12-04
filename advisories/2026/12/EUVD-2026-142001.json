@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447921\nhttps://vuldb.com/vuln/447921/cti\nhttps://vuldb.com/cve/CVE-2026-142473\nhttps://vuldb.com/submit/1076036\nhttps://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md\n",
   "aliases": "GHSA-ccqf-prf6-x6hg\nCVE-2026-142473\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "817bee74-d561-30e4-a9a5-4154cf5f53b7",

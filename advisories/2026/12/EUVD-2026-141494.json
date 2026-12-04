@@ -10,7 +10,7 @@
   "references": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-g879-4j4f-6vj7\nhttps://github.com/docker/mcp-gateway/pull/508\nhttps://github.com/docker/mcp-gateway/commit/4c6a7ac786bef21502d6081582ab3737a4bf7527\nhttp://github.com/docker/mcp-gateway/releases/tag/v0.43.1\n",
   "aliases": "CVE-2026-76092\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.65,
   "enisaIdProduct": [
     {
       "id": "148beef2-3a5e-34a8-955f-835c4ba984f4",

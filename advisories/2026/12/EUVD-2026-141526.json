@@ -10,7 +10,7 @@
   "references": "https://github.com/crate/crate/blob/6.5.2/server/src/main/java/io/crate/protocols/http/HttpBlobHandler.java#L206-L227\nhttps://github.com/crate/crate/blob/6.5.2/server/src/main/java/io/crate/protocols/http/HttpBlobHandler.java#L118-L138\nhttps://github.com/crate/crate/blob/6.5.2/server/src/main/java/io/crate/blob/BlobService.java#L95-L123\nhttps://www.vulncheck.com/advisories/cratedb-through-6.5.2-information-disclosure-via-blob-http-redirect\n",
   "aliases": "GHSA-8gfc-wj8c-grvc\nCVE-2026-142178\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "08666f0c-73a0-324a-84d2-6663c96540f6",

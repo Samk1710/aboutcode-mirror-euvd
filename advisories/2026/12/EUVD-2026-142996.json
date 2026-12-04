@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/f28cacf31e8a344b2f451a48bb1d21be94c435bd\nhttps://git.kernel.org/stable/c/e0abe47f4db994354d5b8d54fc20540cdd13258c\nhttps://git.kernel.org/stable/c/26219e9402c22181f021034f127a8e278d40545f\n",
   "aliases": "GHSA-h5gr-xhqc-5php\nCVE-2026-143346\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "0663af7d-e3d9-3fd4-9887-fd4e7d6655ee",

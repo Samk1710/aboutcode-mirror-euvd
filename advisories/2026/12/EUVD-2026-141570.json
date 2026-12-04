@@ -10,7 +10,7 @@
   "references": "https://github.com/janeczku/calibre-web/blob/0.6.27/cps/opds.py#L447-L458\nhttps://github.com/janeczku/calibre-web/commit/e3f6c501f3d7e41bc3042771b90ba5b1dcd09198\nhttps://www.vulncheck.com/advisories/calibre-web-through-0.6.27-book-restriction-bypass-via-ajax-book-uuid\n",
   "aliases": "GHSA-wppr-rq5v-jm59\nCVE-2026-142260\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "f5647145-5548-379a-a8d1-775b4e89fa8e",

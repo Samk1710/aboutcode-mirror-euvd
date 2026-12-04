@@ -10,7 +10,7 @@
   "references": "https://github.com/osTicket/osTicket/blob/v1.18.4/include/ajax.forms.php#L17-L29\nhttps://github.com/osTicket/osTicket/blob/v1.18.4/include/class.ticket.php#L4453-L4498\nhttps://www.vulncheck.com/advisories/osticket-through-1.18.4-authorization-bypass-via-session-planted-ticketid-in-ajax-forms-php\n",
   "aliases": "CVE-2026-142255\nGHSA-5j6v-v7fr-83r5\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "17948543-9003-30b2-962f-b4bb6930de73",

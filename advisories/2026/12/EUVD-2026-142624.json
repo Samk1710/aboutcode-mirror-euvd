@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/311fb211ab60d64d2474457d1ee0fac719597776\nhttps://git.kernel.org/stable/c/d432e5d3dbd98589029905e898bfe7005be69b68\n",
   "aliases": "CVE-2026-143008\nGHSA-cx6g-25jp-fmmc\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "1faec7a2-983d-364b-8fb3-7a9d65f1075f",

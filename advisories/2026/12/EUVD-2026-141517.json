@@ -10,7 +10,7 @@
   "references": "https://github.com/ezyang/htmlpurifier/blob/v4.19.1/library/HTMLPurifier/URIFilter/HostBlacklist.php#L35-L43\nhttps://github.com/ezyang/htmlpurifier/blob/v4.19.1/library/HTMLPurifier/AttrDef/URI/Host.php#L84-L89\nhttps://www.vulncheck.com/advisories/html-purifier-through-4.19.1-uri-hostblacklist-bypass-via-mixed-case-host-names\n",
   "aliases": "CVE-2026-142188\nGHSA-24jr-wwcr-xcgm\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "086ed8e4-cb69-36e2-89a2-9735a15b1ee4",

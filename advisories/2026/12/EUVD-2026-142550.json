@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "CVE-2026-88253\nGHSA-v72v-c98j-cxgj\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "06f3e4c4-734f-39cc-85fc-833ac013693d",

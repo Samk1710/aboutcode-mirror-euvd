@@ -10,7 +10,7 @@
   "references": "https://github.com/isso-comments/isso/blob/0.14.0/isso/templates/admin.html#L100\nhttps://github.com/isso-comments/isso/blob/0.14.0/isso/views/comments.py#L363-L376\nhttps://www.vulncheck.com/advisories/isso-through-0.14.0-stored-xss-via-javascript-thread-uri-in-admin-interface\n",
   "aliases": "GHSA-6pxf-j3fp-33wq\nCVE-2026-142318\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "b99cb213-e8a7-3f3e-a878-6fc640c6c235",

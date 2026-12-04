@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:U",
   "references": "https://www.stryker.com/us/en/about/governance/cyber-security/product-security/lifenet-care-app-for-android-vulnerabilities.html\n",
-  "aliases": "CVE-2026-126833\n",
+  "aliases": "CVE-2026-126833\nGHSA-fq2q-9j2g-g7q6\n",
   "assigner": "Stryker",
   "epss": 0.0,
   "enisaIdProduct": [

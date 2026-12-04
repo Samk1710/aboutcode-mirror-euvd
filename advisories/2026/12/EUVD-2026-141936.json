@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
   "references": "https://github.com/laravel/framework/security/advisories/GHSA-c25c-x5r7-2v5m\nhttps://github.com/laravel/framework/pull/62589\nhttps://github.com/laravel/framework/pull/62590\nhttps://github.com/laravel/framework/commit/bfb21ce13956c4ed4e38c3011d98bc96c509223d\nhttps://github.com/laravel/framework/commit/d3dfc8cfa8e6966febddfb7c8914fa6d8f39d1f5\nhttps://github.com/laravel/framework/releases/tag/v12.74.0\nhttps://github.com/laravel/framework/releases/tag/v13.44.1\n",
-  "aliases": "CVE-2026-142610\n",
+  "aliases": "GHSA-c25c-x5r7-2v5m\nCVE-2026-142610\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.68,
   "enisaIdProduct": [
     {
       "id": "0172430c-d16b-3f4d-852d-4eb4615640cc",

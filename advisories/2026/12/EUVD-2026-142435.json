@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448234\nhttps://vuldb.com/vuln/448234/cti\nhttps://vuldb.com/cve/CVE-2026-142707\nhttps://vuldb.com/submit/1074221\nhttps://github.com/yegeg/TEW-821DAP-cves/tree/main/02-eap-wlan-profile-uninit-bssid\n",
   "aliases": "CVE-2026-142707\nGHSA-p6mj-fgq6-wr88\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "5f7cf627-90f6-383c-a59c-f5996a260b6a",

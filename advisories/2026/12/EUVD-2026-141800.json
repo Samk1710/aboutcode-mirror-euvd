@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-142442\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2588734\nhttps://github.com/netty/netty/security/advisories/GHSA-c7hc-m259-xhcr\n",
   "aliases": "CVE-2026-142442\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.94,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

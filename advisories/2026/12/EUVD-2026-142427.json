@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24\n",
   "aliases": "GHSA-8v88-47xg-xqp6\nCVE-2026-19689\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 0.92,
   "enisaIdProduct": [
     {
       "id": "157cd14a-7c9f-30d8-845c-0a6e38e620d6",

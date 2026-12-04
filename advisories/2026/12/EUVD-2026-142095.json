@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/83584cc1f14d9102b612529fd26182f050f2cfad\nhttps://git.kernel.org/stable/c/6a100811c7c5fa39d452ff2e380bd14efbc0208e\n",
   "aliases": "GHSA-xp23-237q-8v2c\nCVE-2026-142845\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "2babf128-0740-3127-acf8-7d4609c2dcc0",

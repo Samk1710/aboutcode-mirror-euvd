@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/2cdaf4f2b12be9801ab29d2002e227db13f9cc44\nhttps://git.kernel.org/stable/c/22d32eff150b45dbf46913967209f45fd64378ea\nhttps://git.kernel.org/stable/c/ee8323fdc827c580425644db605a4be776cace57\n",
   "aliases": "GHSA-hp32-7p24-mx55\nCVE-2026-143175\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "23f2e83a-e94d-317f-a38c-ff881977d8c6",

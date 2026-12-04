@@ -10,7 +10,7 @@
   "references": "https://github.com/postalserver/postal/blob/3.5.0/app/models/domain.rb#L250-L260\nhttps://github.com/postalserver/postal/blob/3.5.0/app/controllers/domains_controller.rb#L71-L81\nhttps://www.vulncheck.com/advisories/postal-through-3.5.0-domain-verification-bypass-via-brute-forceable-email-code\n",
   "aliases": "CVE-2026-142286\nGHSA-w69r-j957-8947\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "5d60e0ab-f89e-3b41-80db-3a995828d603",

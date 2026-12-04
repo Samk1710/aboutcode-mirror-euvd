@@ -10,7 +10,7 @@
   "references": "https://www.manageengine.com/products/ad-manager/admanager-kb/cve-2026-125682.html\n",
   "aliases": "CVE-2026-125682\nGHSA-9qjx-5c38-665x\n",
   "assigner": "Zohocorp",
-  "epss": 0.0,
+  "epss": 23.53,
   "enisaIdProduct": [
     {
       "id": "f0518060-e37b-3efe-abf2-b0286f3002b1",

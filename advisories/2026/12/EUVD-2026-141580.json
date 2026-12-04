@@ -10,7 +10,7 @@
   "references": "https://github.com/portainer/portainer/blob/2.45.4/api/http/proxy/factory/docker/transport.go#L524-L534\nhttps://github.com/portainer/portainer/blob/2.45.4/api/http/proxy/factory/docker/transport.go#L99-L113\nhttps://www.vulncheck.com/advisories/portainer-through-2.45.4-authorization-bypass-via-swarm-task-inspect-and-logs\n",
   "aliases": "GHSA-x49j-pgxh-74gw\nCVE-2026-142250\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "d9fb55c3-b90c-3247-b13b-72eedbf23eaf",

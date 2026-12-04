@@ -10,7 +10,7 @@
   "references": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015/\n",
   "aliases": "GHSA-fr8r-cc4h-grvf\nCVE-2026-125688\n",
   "assigner": "TV",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "81dff2d6-bae4-3c99-9220-96badc280bab",

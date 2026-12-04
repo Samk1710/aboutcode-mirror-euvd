@@ -10,7 +10,7 @@
   "references": "https://github.com/laravel/framework/security/advisories/GHSA-hxc4-wvjf-r59p\nhttps://github.com/laravel/framework/pull/62504\nhttps://github.com/laravel/framework/pull/62521\nhttps://github.com/laravel/framework/commit/24f23f0ed72c31404f4f09cd5e36cb503012c8f2\nhttps://github.com/laravel/framework/commit/4fbcd3b124f525906391f8a1b8ae51822f6913be\nhttps://github.com/laravel/framework/releases/tag/v12.73.0\nhttps://github.com/laravel/framework/releases/tag/v13.43.0\n",
   "aliases": "GHSA-hxc4-wvjf-r59p\nCVE-2026-142641\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "7feda3bc-b997-39f1-afce-961db36fde21",

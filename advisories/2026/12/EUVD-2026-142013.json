@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447939\nhttps://vuldb.com/vuln/447939/cti\nhttps://vuldb.com/cve/CVE-2026-142476\nhttps://vuldb.com/submit/1076937\nhttps://gist.github.com/k4z01/322c12b116eb348ad7631a8284290926\nhttps://github.com/bagisto/bagisto/releases/tag/v2.4.11\n",
   "aliases": "GHSA-28cc-xg23-pjvg\nCVE-2026-142476\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "391f9175-780b-3442-9cd6-b8e5edab970b",

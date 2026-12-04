@@ -10,7 +10,7 @@
   "references": "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-poweriso-poweriso-computing\n",
   "aliases": "GHSA-6c7x-73ch-xxx3\nCVE-2026-129729\n",
   "assigner": "INCIBE",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "75439d5d-52d6-3b5c-9729-a36f500e9e68",

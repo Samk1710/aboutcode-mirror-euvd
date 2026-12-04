@@ -10,7 +10,7 @@
   "references": "https://github.com/HiEventsDev/Hi.Events/blob/v2.2.0/backend/app/Services/Infrastructure/Webhook/WebhookUrlValidator.php#L124-L155\nhttps://github.com/HiEventsDev/Hi.Events/blob/v2.2.0/backend/app/Jobs/Webhook/SecureCallWebhookJob.php#L24-L63\nhttps://github.com/HiEventsDev/Hi.Events/commit/60852d124c1f0b3cfa9d992b73aeed44054b773c\nhttps://www.vulncheck.com/advisories/hi-events-through-2.2.0-ssrf-via-webhook-url-validation-bypass\n",
   "aliases": "GHSA-3mhj-85w5-wrv7\nCVE-2026-142268\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "b69c7a14-bc8c-3cb7-90bd-a57ad6bfdb9b",

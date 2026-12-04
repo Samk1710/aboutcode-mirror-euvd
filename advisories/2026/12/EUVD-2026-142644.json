@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-137818\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2585385\n",
   "aliases": "GHSA-6p97-v4f5-hwpr\nCVE-2026-137818\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.7,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

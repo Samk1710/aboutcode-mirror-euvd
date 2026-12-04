@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b4c41b62-15af-410d-a253-6eb5cad1b205?source=cve\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/includes/admin/pages/dashboard.php#L538\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/includes/admin/pages/dashboard.php#L511\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/includes/events.php#L1366\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/includes/events.php#L1370\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/integrations/contact-form-7/includes/functions.php#L119\nhttps://plugins.trac.wordpress.org/browser/automatorwp/tags/6.1.2/integrations/contact-form-7/includes/triggers/anonymous-submit-form.php#L97\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3839917%40automatorwp&new=3839917%40automatorwp\n",
   "aliases": "GHSA-w4rp-8p64-c6w9\nCVE-2026-137138\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "4f94d796-549b-367c-b9d9-7395070b5c73",

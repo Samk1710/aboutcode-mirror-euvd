@@ -10,7 +10,7 @@
   "references": "https://github.com/vapor/jwt-kit/security/advisories/GHSA-hfm2-66rr-3mcf\nhttps://github.com/vapor/jwt-kit/commit/a87b6f52efa0bf47f4925d52380e4f2d8346c003\nhttps://github.com/vapor/jwt-kit/releases/tag/5.8.0\n",
   "aliases": "GHSA-hfm2-66rr-3mcf\nCVE-2026-142550\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 1.19,
   "enisaIdProduct": [
     {
       "id": "9d6dd8fe-d1ee-3713-b2a4-8f57821efcea",

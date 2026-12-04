@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://www.veeam.com/kb4948\n",
-  "aliases": "CVE-2026-108139\n",
+  "aliases": "GHSA-7439-pg8m-fcvp\nCVE-2026-108139\n",
   "assigner": "hackerone",
   "epss": 0.0,
   "enisaIdProduct": [

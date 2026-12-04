@@ -10,7 +10,7 @@
   "references": "https://github.com/questdb/questdb/blob/10.2.0/core/src/main/java/io/questdb/cutlass/http/processors/ExportQueryProcessor.java#L1118-L1122\nhttps://github.com/questdb/questdb/blob/10.2.0/core/src/main/java/io/questdb/cutlass/http/processors/ExportQueryProcessor.java#L1393-L1395\nhttps://github.com/questdb/questdb/pull/8390\nhttps://github.com/questdb/questdb/commit/e28cef35f65a3eb85262ad151f4293232cbd82c9\nhttps://www.vulncheck.com/advisories/questdb-through-10.2.0-http-response-header-injection-via-exp-filename-parameter\n",
   "aliases": "CVE-2026-142336\nGHSA-xhhr-jhw5-2455\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "3d508b31-5288-300f-ad03-66a384186e11",

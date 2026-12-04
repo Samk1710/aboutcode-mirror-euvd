@@ -10,7 +10,7 @@
   "references": "https://grafana.com/security/security-advisories/cve-2026-13438\n",
   "aliases": "GHSA-vqvj-6q5q-g5jm\nCVE-2026-13438\n",
   "assigner": "GRAFANA",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "8b41a782-5873-3b0c-a0d1-bbfe62ea7367",

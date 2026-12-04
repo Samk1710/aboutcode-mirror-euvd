@@ -10,7 +10,7 @@
   "references": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135029\n",
   "aliases": "GHSA-xfjm-vw85-jwvf\nCVE-2026-108017\n",
   "assigner": "HCL",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "d3141dae-ebfc-3862-9a26-44267b49ad46",

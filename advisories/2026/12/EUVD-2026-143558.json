@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://www.veeam.com/kb4948\n",
-  "aliases": "CVE-2026-108556\n",
+  "aliases": "GHSA-8c25-wvfp-28xj\nCVE-2026-108556\n",
   "assigner": "hackerone",
   "epss": 0.0,
   "enisaIdProduct": [

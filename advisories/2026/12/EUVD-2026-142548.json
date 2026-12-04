@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "CVE-2026-92352\nGHSA-x9fv-w3w7-r25q\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "3548b6f9-71f0-361b-991a-612757a4503d",

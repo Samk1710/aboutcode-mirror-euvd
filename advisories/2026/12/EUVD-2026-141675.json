@@ -10,7 +10,7 @@
   "references": "https://github.com/streetwriters/notesnook-sync-server/blob/v1.0-beta.52/Notesnook.API/Controllers/AnnouncementController.cs#L43-L80\nhttps://www.vulncheck.com/advisories/notesnook-sync-server-1.0-beta.6-through-1.0-beta.52-email-disclosure-via-announcements-active\n",
   "aliases": "CVE-2026-142331\nGHSA-fvmg-hxjw-38ww\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.39,
   "enisaIdProduct": [
     {
       "id": "c75a77ed-4194-3314-9647-6185b4884296",

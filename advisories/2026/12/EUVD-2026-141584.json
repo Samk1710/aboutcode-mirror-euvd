@@ -10,7 +10,7 @@
   "references": "https://github.com/kedacore/keda/blob/v2.21.1/pkg/util/tls_config.go#L174-L180\nhttps://github.com/kedacore/keda/blob/v2.21.1/pkg/scaling/cache/scalers_cache.go#L319-L333\nhttps://www.vulncheck.com/advisories/keda-through-2.21.1-denial-of-service-via-decryptclientkey-nil-pointer-dereference\n",
   "aliases": "GHSA-pvfx-gfm4-rc5m\nCVE-2026-142246\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "51e08f4e-9ed9-3240-a8d9-65fbd0667c99",

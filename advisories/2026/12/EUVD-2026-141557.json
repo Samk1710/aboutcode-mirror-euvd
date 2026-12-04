@@ -10,7 +10,7 @@
   "references": "https://github.com/haiwen/seahub/blob/v14.0.11-server/seahub/api2/endpoints/ocm.py#L307-L397\nhttps://github.com/haiwen/seahub/commit/01b79c77a645d59112a557dedb2310eb5723ba35\nhttps://github.com/haiwen/seahub/pull/9776\nhttps://www.vulncheck.com/advisories/seahub-before-13.0.31-and-14.0.0-through-14.0.11-ssrf-via-ocm-to-server-url\n",
   "aliases": "CVE-2026-142273\nGHSA-8jvw-9w9w-2646\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "81952a36-a4b2-36b2-b88d-627d2c2cf47c",

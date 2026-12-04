@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447706\nhttps://vuldb.com/vuln/447706/cti\nhttps://vuldb.com/cve/CVE-2026-142029\nhttps://vuldb.com/submit/1075181\nhttps://github.com/ohackercego/tcl-uniontv-hardcoded-mtls/\n",
   "aliases": "GHSA-h3w8-wrmg-6q3r\nCVE-2026-142029\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.68,
   "enisaIdProduct": [
     {
       "id": "d4d74ab2-0c25-3e0e-a0ba-a2a124d6641f",

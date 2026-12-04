@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4ef99c58-8856-4720-9562-d5c63cf26937?source=cve\nhttps://plugins.trac.wordpress.org/browser/customer-email-verification-for-woocommerce/tags/2.8.6/includes/class-wc-customer-email-verification-email.php#L308\nhttps://plugins.trac.wordpress.org/browser/customer-email-verification-for-woocommerce/tags/2.8.6/includes/class-wc-customer-email-verification-email.php#L270\nhttps://plugins.trac.wordpress.org/browser/customer-email-verification-for-woocommerce/tags/2.8.6/includes/class-wc-customer-email-verification-email.php#L306\nhttps://plugins.trac.wordpress.org/browser/customer-email-verification-for-woocommerce/tags/2.8.6/includes/class-wc-customer-email-verification-email-common.php#L44\nhttps://plugins.trac.wordpress.org/browser/customer-email-verification-for-woocommerce/tags/2.8.6/includes/class-wc-customer-email-verification-email.php#L60\nhttps://plugins.trac.wordpress.org/changeset/3819783/customer-email-verification-for-woocommerce/trunk/includes/class-wc-customer-email-verification-email.php\n",
   "aliases": "CVE-2026-133924\nGHSA-48gv-vjgp-297j\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "ee5ad2ac-674c-379b-b8c7-8a458c48c6db",

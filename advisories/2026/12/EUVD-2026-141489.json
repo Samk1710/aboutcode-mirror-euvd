@@ -10,7 +10,7 @@
   "references": "https://github.com/SylphxAI/anymd/security/advisories/GHSA-34gp-w56h-r2mv\nhttps://github.com/SylphxAI/anymd/pull/280\nhttps://github.com/SylphxAI/anymd/commit/b77f9f57b8cd68d600f92382f738d30e4439244b\nhttps://github.com/SylphxAI/anymd/releases/tag/v2.4.1\n",
   "aliases": "CVE-2026-75519\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "511d46e7-3876-3626-81dc-4cec120f1845",

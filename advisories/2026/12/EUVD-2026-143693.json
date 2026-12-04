@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 3, 2026, 7:41:18 PM",
   "baseScore": 0.0,
   "references": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98\n",
-  "aliases": "CVE-2026-134928\n",
+  "aliases": "GHSA-9gq8-cf3x-36p9\nCVE-2026-134928\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135029\n",
   "aliases": "CVE-2026-67170\nGHSA-3xpm-c4x4-hp4f\n",
   "assigner": "HCL",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "fd8ec3c3-f7be-3c07-a750-352947dd5d5f",

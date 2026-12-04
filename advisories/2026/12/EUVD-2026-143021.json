@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/d5ab0ec59d4bd9c1265d4977b332d40968aa4bf9\nhttps://git.kernel.org/stable/c/e756faaa266cb22cbe7cf8d9b42eb8c8a77e54be\nhttps://git.kernel.org/stable/c/3e8c7e6ac840c2e7fc7ae97f2492e0ea1ba8958e\nhttps://git.kernel.org/stable/c/cb284914e749388eef402938bdb3115fe1f6d337\n",
   "aliases": "GHSA-wfx2-w2jv-mjc6\nCVE-2026-143371\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "1e4de9ba-c611-358e-b264-c92d0260ddff",

@@ -10,7 +10,7 @@
   "references": "https://github.com/mzkeep/ModStartCMS/releases/tag/10.2.0\nhttps://ms-cdn.modstart.com/doc/change-log.html\nhttps://github.com/mzkeep/ModStartCMS/commit/893d363488ac1e7af0558bf959ac7b0bb7ba37ce\nhttps://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/vendor/modstart/modstart/src/Data/UeditorManager.php#L221-L245\nhttps://github.com/mzkeep/ModStartCMS/blob/75f3d1b4583a81291a2411d96a1c0fdb1c0d7f74/module/Member/Web/Controller/MemberDataController.php#L16-L18\nhttps://www.vulncheck.com/advisories/modstartcms-before-10.2.0-unauthenticated-ssrf-via-ueditor-guest-catch-action\n",
   "aliases": "GHSA-2jjc-mjhh-8834\nCVE-2026-142698\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "ddc70bad-2397-3d6a-82b0-e3aaf0d42077",

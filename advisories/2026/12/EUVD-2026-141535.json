@@ -10,7 +10,7 @@
   "references": "https://github.com/mathesar-foundation/mathesar/blob/0.12.0/mathesar/auth.py#L109-L138\nhttps://github.com/mathesar-foundation/mathesar/blob/0.12.0/mathesar/views/download_link.py#L18-L66\nhttps://www.vulncheck.com/advisories/mathesar-0.7.0-through-0.12.0-unauthenticated-memory-exhaustion-via-functools-cache\n",
   "aliases": "GHSA-w94q-53g3-jgw5\nCVE-2026-142295\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "37894c96-2511-3c9f-a90d-e4975879d375",

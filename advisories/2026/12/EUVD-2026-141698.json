@@ -10,7 +10,7 @@
   "references": "https://github.com/alexjustesen/speedtest-tracker/blob/v1.15.3/app/Helpers/Network.php#L10-L21\nhttps://github.com/alexjustesen/speedtest-tracker/blob/v1.15.3/app/Http/Middleware/PrometheusAllowedIpMiddleware.php#L22-L42\nhttps://www.vulncheck.com/advisories/speedtest-tracker-1.11.0-through-1.15.3-prometheus-ip-allowlist-bypass-via-ipv6-cidr\n",
   "aliases": "GHSA-567x-m7pp-xwmr\nCVE-2026-142308\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "c07b18b0-06b0-3d92-9555-56e77b698ea4",

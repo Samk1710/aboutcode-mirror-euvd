@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-76gj-q59m-rgxw\nCVE-2026-92350\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "01c294be-87f6-3515-a233-4959b43764e2",

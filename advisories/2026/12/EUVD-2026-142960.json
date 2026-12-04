@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/08ffd6579dea0c2f182a06b228dac87f49705771\nhttps://git.kernel.org/stable/c/ce34273031603fb755fb352c134ce9c0a621b3f1\nhttps://git.kernel.org/stable/c/3107440d0fd075c6a12292421cd970454ab95dd7\nhttps://git.kernel.org/stable/c/9ff737119177a6c1ce6083ef8c0fc06355f11869\n",
   "aliases": "GHSA-65vc-57cp-xpjg\nCVE-2026-143310\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "0ca7b311-ba7c-3e34-a75a-b69a25411435",

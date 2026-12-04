@@ -10,7 +10,7 @@
   "references": "https://github.com/isaacs/node-tar/security/advisories/GHSA-xm6h-2993-3ch9\nhttps://github.com/isaacs/node-tar/commit/73b352e0010d6c99794ea7374800816a46d3bdb2\nhttps://github.com/isaacs/node-tar/releases/tag/v8.0.0\n",
   "aliases": "CVE-2026-140230\nGHSA-xm6h-2993-3ch9\n",
   "assigner": "GitHub_M",
-  "epss": 0.55,
+  "epss": 0.81,
   "enisaIdProduct": [
     {
       "id": "5648cd31-5022-3cae-9beb-d85abcf762db",

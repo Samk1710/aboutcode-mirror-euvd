@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448101\nhttps://vuldb.com/vuln/448101/cti\nhttps://vuldb.com/cve/CVE-2026-142527\nhttps://vuldb.com/submit/1077289\nhttps://github.com/13531282223/CVE/issues/4\n",
   "aliases": "CVE-2026-142527\nGHSA-pm38-x6qf-4j56\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "1a3581ac-d66c-3534-b44e-049890aa4c14",

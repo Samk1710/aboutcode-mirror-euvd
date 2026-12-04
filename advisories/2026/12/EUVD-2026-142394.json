@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448230\nhttps://vuldb.com/vuln/448230/cti\nhttps://vuldb.com/cve/CVE-2026-142697\nhttps://vuldb.com/submit/1071148\nhttps://drive.google.com/file/d/1u0qoKRzOsVTRVR3fOUsObopVtahQACRX/view?usp=sharing\nhttps://github.com/textpattern/textpattern/releases/tag/4.9.2\n",
   "aliases": "CVE-2026-142697\nGHSA-3qwf-59p8-2725\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "442d737e-622f-32e2-8850-a6b5d9b9c1ae",

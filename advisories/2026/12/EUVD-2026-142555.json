@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-prv6-mf77-5cpm\nCVE-2026-88768\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "0d1e06bd-90a0-3101-9a8e-02fe74905109",

@@ -10,7 +10,7 @@
   "references": "https://github.com/AngleSharp/AngleSharp/blob/v1.8.5/src/AngleSharp/Html/HtmlMarkupFormatter.cs#L130-L144\nhttps://github.com/AngleSharp/AngleSharp/commit/86d09cdc7fa45f8739fc5892bbca4c1a04be6dae\nhttps://github.com/AngleSharp/AngleSharp/releases/tag/v1.8.6\nhttps://www.vulncheck.com/advisories/anglesharp-before-1.8.6-mutation-xss-via-htmlmarkupformatter-attribute-serialization\n",
   "aliases": "GHSA-wr8p-99xp-p48r\nCVE-2026-142223\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "0c4d283b-1c55-32bc-a800-f8486fb79ee4",

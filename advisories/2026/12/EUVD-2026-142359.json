@@ -10,7 +10,7 @@
   "references": "https://www.ibm.com/support/pages/node/7298663\n",
   "aliases": "GHSA-38mh-mpqj-hm39\nCVE-2026-84874\n",
   "assigner": "ibm",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "b518c47a-3472-35ce-97ea-94c1a89576c0",

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-142120\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2589109\n",
   "aliases": "CVE-2026-142120\nGHSA-mwp9-vmf5-wp7m\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

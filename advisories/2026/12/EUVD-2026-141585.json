@@ -10,7 +10,7 @@
   "references": "https://github.com/getkin/kin-openapi/blob/v0.153.0/openapi3filter/validation_handler.go#L118-L143\nhttps://github.com/getkin/kin-openapi/blob/v0.153.0/openapi3filter/middleware.go#L119-L138\nhttps://github.com/getkin/kin-openapi/blob/v0.153.0/routers/legacy/router.go#L110-L123\nhttps://www.vulncheck.com/advisories/kin-openapi-through-0.153.0-security-requirement-bypass-via-encoded-request-paths\n",
   "aliases": "CVE-2026-142245\nGHSA-x45w-3qcq-682f\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.83,
   "enisaIdProduct": [
     {
       "id": "8de81b52-4e77-3a87-9756-5eb31182676b",

@@ -10,7 +10,7 @@
   "references": "https://github.com/EnisAksu/Argonis/blob/main/CVEs/Free%20Download%20Manager/CVE-2025-XXXX%20-%20Free%20Download%20Manager.md\nhttps://www.freedownloadmanager.org/\nhttps://www.vulncheck.com/advisories/free-download-manager-for-windows-through-6.26.2.6190-mark-of-the-web-bypass\n",
   "aliases": "CVE-2026-142777\nGHSA-qrq7-q3hc-3qv3\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "cbbf9d58-8944-30f6-a29a-9ee4cf4d18d3",

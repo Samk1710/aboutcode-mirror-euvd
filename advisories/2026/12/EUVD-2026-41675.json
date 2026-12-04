@@ -10,7 +10,7 @@
   "references": "https://github.com/trailofbits/fickling/security/advisories/GHSA-m6fh-58r7-x697\nhttps://github.com/trailofbits/fickling/pull/272\nhttps://github.com/trailofbits/fickling/commit/e8408615b63adf034f891f653692ab9b51f0f5af\nhttps://github.com/trailofbits/fickling/releases/tag/v0.1.11\nhttps://github.com/pypa/advisory-database/blob/main/vulns/fickling/PYSEC-2026-2149.yaml\nhttps://nvd.nist.gov/vuln/detail/cve-2026-14534\n",
   "aliases": "PYSEC-2026-2149\nGHSA-m6fh-58r7-x697\nGHSA-v8cr-9jrc-fwf9\nCVE-2026-14534\n",
   "assigner": "BombadilSystems",
-  "epss": 0.37,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "88e8dcb1-3351-32a5-9cfa-b286bc8d58c6",

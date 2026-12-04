@@ -10,7 +10,7 @@
   "references": "https://github.com/postalserver/postal/blob/3.5.0/app/views/shared/_message_db_pagination.html.haml#L1-L10\nhttps://www.vulncheck.com/advisories/postal-through-3.5.0-open-redirect-via-host-parameter-in-pagination-links\n",
   "aliases": "GHSA-g3xp-45gh-vcm7\nCVE-2026-142287\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "eb58afe7-4132-3896-bbda-9391e4209423",

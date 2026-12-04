@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-mjh9-26gx-9jrq\nCVE-2026-88767\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "2cfe3701-65be-31b6-bc56-b56a5f28b82a",

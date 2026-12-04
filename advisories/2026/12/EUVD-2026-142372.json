@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/71512077-480d-41b1-9616-0800f80a31d8?source=cve\nhttps://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.19/classes/shortcodes.php#L403\nhttps://plugins.trac.wordpress.org/browser/serbian-transliteration/tags/2.5.19/classes/shortcodes.php#L395\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3838375%40serbian-transliteration&new=3838375%40serbian-transliteration\n",
   "aliases": "GHSA-w6m7-rxhp-cph3\nCVE-2026-141270\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "7409496d-1985-33bd-87f7-2c1b096d0219",

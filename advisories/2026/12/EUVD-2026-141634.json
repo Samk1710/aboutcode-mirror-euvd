@@ -10,7 +10,7 @@
   "references": "https://github.com/Lightning-AI/pytorch-lightning/blob/2.6.6/src/lightning/fabric/utilities/load.py#L179-L213\nhttps://github.com/Lightning-AI/pytorch-lightning/blob/2.6.6/src/lightning/fabric/strategies/fsdp.py#L601-L602\nhttps://www.vulncheck.com/advisories/pytorch-lightning-through-2.6.6-insecure-deserialization-via-fsdp-checkpoint-loading\n",
   "aliases": "GHSA-j3hm-4hr9-7mw9\nCVE-2026-142196\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "af5b0775-518d-37d4-96f1-681c5bc3f8ad",

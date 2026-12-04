@@ -10,7 +10,7 @@
   "references": "https://github.com/lobehub/lobehub/blob/v2.3.6/src/app/(backend)/api/auth/resolve-username/route.ts#L18-L46\nhttps://github.com/lobehub/lobehub/blob/v2.3.6/src/libs/next/proxy/define-config.ts#L211-L216\nhttps://www.vulncheck.com/advisories/lobehub-through-2.3.6-email-disclosure-via-api-auth-resolve-username\n",
   "aliases": "GHSA-mc79-5rhg-2fmr\nCVE-2026-142313\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "18d5a74e-6355-38eb-8ead-8e169160b05a",

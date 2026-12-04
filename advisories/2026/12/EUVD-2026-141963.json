@@ -10,7 +10,7 @@
   "references": "https://github.com/laravel/framework/security/advisories/GHSA-6pxv-c29g-cc5h\nhttps://github.com/laravel/framework/pull/62499\nhttps://github.com/laravel/framework/commit/4b27e94a6b6e3ebf693796f406430f16020d2d79\nhttps://github.com/laravel/framework/releases/tag/v12.73.0\nhttps://github.com/laravel/framework/releases/tag/v13.43.0\n",
   "aliases": "GHSA-6pxv-c29g-cc5h\nCVE-2026-142634\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "82bcfefd-2d4e-33f4-afb1-de19ad0e4101",

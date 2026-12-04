@@ -10,7 +10,7 @@
   "references": "https://github.com/mpdf/mpdf/blob/v8.3.2/src/Http/CurlHttpClient.php#L25-L67\nhttps://github.com/mpdf/mpdf/blob/v8.3.2/src/File/StreamWrapperChecker.php#L22-L44\nhttps://github.com/mpdf/mpdf/blob/v8.3.2/src/Utils/Path.php#L32-L37\nhttps://www.vulncheck.com/advisories/mpdf-through-8.3.2-ssrf-via-gopher-and-dict-urls-in-curlhttpclient\n",
   "aliases": "GHSA-f2h6-w2m7-r78f\nCVE-2026-142219\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "53c5bc9a-f32a-3f20-8320-21535fe569aa",

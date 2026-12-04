@@ -10,7 +10,7 @@
   "references": "https://github.com/causefx/Organizr/blob/6b27515ff3bc6f4998ed83aca8c08be0998fd118/api/functions/organizr-functions.php#L463-L550\nhttps://github.com/causefx/Organizr/blob/6b27515ff3bc6f4998ed83aca8c08be0998fd118/api/v2/routes/homepage.php#L2-L10\nhttps://www.vulncheck.com/advisories/organizr-through-2.1.5000-unauthenticated-path-traversal-via-api-v2-homepage-image\n",
   "aliases": "GHSA-h9mf-c34j-x677\nCVE-2026-142299\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.68,
   "enisaIdProduct": [
     {
       "id": "f6491e57-e15d-3747-830f-d0f4b0e0fa20",

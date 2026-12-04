@@ -10,7 +10,7 @@
   "references": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2\n",
   "aliases": "CVE-2026-81084\nGHSA-63g6-rpx6-92vx\n",
   "assigner": "dell",
-  "epss": 0.25,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "25cfeafc-df33-313b-9188-0a39d3f53e5a",

@@ -10,7 +10,7 @@
   "references": "https://github.com/sabre-io/dav/blob/4.7.1/lib/DAV/Server.php#L559-L578\nhttps://github.com/sabre-io/dav/blob/4.7.1/lib/DAV/FS/Directory.php#L74-L85\nhttps://www.vulncheck.com/advisories/sabre-dav-through-4.7.1-path-traversal-via-percent-encoded-dot-segments\n",
   "aliases": "GHSA-8vv9-w42m-gh2j\nCVE-2026-142209\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "240579ec-ac91-3974-9d5f-dad25604e503",

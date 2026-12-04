@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/230db52ccd19c86a17548cdc826dbf5341b125c1\nhttps://git.kernel.org/stable/c/0c6a8aab5d69b330bcbdcaf670a93afcc185b0da\nhttps://git.kernel.org/stable/c/84da8238f7bd3025fc16da32c4cd9992c95a783b\n",
   "aliases": "CVE-2026-142999\nGHSA-jfrx-pxfw-w878\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "0bf67213-b38f-3c07-9d58-2e2544e750cd",

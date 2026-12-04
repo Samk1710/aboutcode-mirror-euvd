@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/ef4d7c299e7c4d1e93df929a880d89f1e4e48db1\nhttps://git.kernel.org/stable/c/a9e44abc08f97c8239aa7145928954f4876353b8\nhttps://git.kernel.org/stable/c/d60e92dbea2b4b963e3c4a889eb4352a2679ecd5\nhttps://git.kernel.org/stable/c/2f2fe3201029ffc215b46ac40a0a9587715bc43a\n",
   "aliases": "CVE-2026-142988\nGHSA-mpg2-9w2v-mxw6\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "0e968d18-af46-30eb-9b61-25d3608949bc",

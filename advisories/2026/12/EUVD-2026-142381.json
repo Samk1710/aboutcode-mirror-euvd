@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b969b84e-b2d5-4555-b1a0-63d3a9c9bf71?source=cve\nhttps://plugins.trac.wordpress.org/browser/flexible-quantity-measurement-price-calculator-for-woocommerce/tags/2.4.3/vendor_prefixed/wpdesk/flexible-quantity-core/src/Hookable/Settings/TemplatePageSaver.php#L18\nhttps://plugins.trac.wordpress.org/browser/flexible-quantity-measurement-price-calculator-for-woocommerce/tags/2.4.3/vendor_prefixed/wpdesk/flexible-quantity-core/src/Hookable/PostType/FQTemplateType.php#L18\nhttps://plugins.trac.wordpress.org/browser/flexible-quantity-measurement-price-calculator-for-woocommerce/tags/2.4.3/vendor_prefixed/wpdesk/flexible-quantity-core/src/Hookable/Settings/TemplatePageDisplayer.php#L40\nhttps://plugins.trac.wordpress.org/browser/flexible-quantity-measurement-price-calculator-for-woocommerce/tags/2.4.3/vendor_prefixed/wpdesk/flexible-quantity-core/templates/settings/selection-section.php#L30\nhttps://plugins.trac.wordpress.org/changeset/3840005/flexible-quantity-measurement-price-calculator-for-woocommerce\nhttps://plugins.trac.wordpress.org/changeset/3840005/flexible-quantity-measurement-price-calculator-for-woocommerce/trunk/vendor_prefixed/wpdesk/flexible-quantity-core/src/Hookable/Settings/TemplatePageSaver.php\n",
   "aliases": "GHSA-8485-jm37-68qr\nCVE-2026-140020\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "b1da70b5-7cfb-3ecc-8f79-e79a51965d12",

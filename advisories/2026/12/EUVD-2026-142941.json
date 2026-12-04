@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/6a64bb3dc5284db14a5603156a919a48c732c3f9\nhttps://git.kernel.org/stable/c/f5128a76726105f398d7ee70ee523dd4f68d62f4\n",
   "aliases": "GHSA-rh28-w8rx-4xm2\nCVE-2026-143291\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "0b9bf1d6-cf7d-3dbe-aa59-15a18ee3cc00",

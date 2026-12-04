@@ -10,7 +10,7 @@
   "references": "https://github.com/HabitRPG/habitica/blob/v5.53.1/website/server/middlewares/rateLimiter.js#L91-L112\nhttps://www.vulncheck.com/advisories/habitica-through-5.53.1-rate-limiter-bypass-via-x-api-user-header\n",
   "aliases": "CVE-2026-142317\nGHSA-f345-62f6-cx37\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "3dc03fcf-d4fe-3c30-9e7b-180ed35fa757",

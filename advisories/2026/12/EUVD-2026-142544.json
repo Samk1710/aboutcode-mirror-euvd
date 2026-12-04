@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-7vwq-7m6c-h6xm\nCVE-2026-90883\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "1551fb49-4727-36e3-a63a-43d1af4cc06a",

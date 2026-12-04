@@ -10,7 +10,7 @@
   "references": "https://www.joomshaper.com/easystore\nhttps://www.joomshaper.com/release/easystore/v3.1.2\nhttps://mysites.guru/blog/easystore-3-1-2-security-release/\n",
   "aliases": "CVE-2026-136352\nGHSA-787f-jw76-j2mw\n",
   "assigner": "Joomla",
-  "epss": 0.49,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "f040e2d5-8709-3a51-bc2c-e3204a1624f4",

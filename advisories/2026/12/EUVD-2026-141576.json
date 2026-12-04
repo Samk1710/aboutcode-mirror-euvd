@@ -10,7 +10,7 @@
   "references": "https://github.com/LimeSurvey/LimeSurvey/blob/d6f65177d776eef351725f558dce2a4d52c8076f/application/controllers/admin/Authentication.php#L400-L411\nhttps://github.com/LimeSurvey/LimeSurvey/blob/d6f65177d776eef351725f558dce2a4d52c8076f/application/models/User.php#L1100-L1108\nhttps://www.vulncheck.com/advisories/limesurvey-through-7.12.1-261125-expired-reset-key-acceptance-via-newpassword\n",
   "aliases": "CVE-2026-142254\nGHSA-g5ph-w9fj-j9jw\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "5190ac15-0a18-312e-85ba-cbbeaa5ac498",

@@ -10,7 +10,7 @@
   "references": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1016/\n",
   "aliases": "GHSA-3454-hmq3-734w\nCVE-2026-92373\n",
   "assigner": "TV",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "32685abe-5bf9-3f1a-9935-93536ca6a5b0",

@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/e92aeeb4c3704f036ad1563630882b39f4c6c801\nhttps://git.kernel.org/stable/c/590f48b5644319437ad2bb8d64d5cfd4f5a5ed7b\nhttps://git.kernel.org/stable/c/93c839762ea9fa7339722ec815b9e32597858ed5\nhttps://git.kernel.org/stable/c/088bfdc0d7947d623f4899b9011c866e4445074d\n",
   "aliases": "CVE-2026-142796\nGHSA-cr2v-8gpm-fmjh\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "0179554b-5565-3fab-b978-5a7838fcca04",

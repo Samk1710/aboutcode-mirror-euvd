@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-pv78-h8g3-8m42\nCVE-2026-89181\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "1409c04a-d082-37f4-803a-80d47669b226",

@@ -10,7 +10,7 @@
   "references": "https://www.ibm.com/support/pages/node/7297616\n",
   "aliases": "GHSA-xj43-wrf7-m3cv\nCVE-2026-120077\n",
   "assigner": "ibm",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "49fde5c6-6c85-392d-89ff-f9585a5da775",

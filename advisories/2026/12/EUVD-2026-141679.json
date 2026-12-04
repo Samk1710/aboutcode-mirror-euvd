@@ -10,7 +10,7 @@
   "references": "https://github.com/ArtalkJS/Artalk/blob/v2.10.1/internal/auth/social_register.go#L12-L48\nhttps://github.com/ArtalkJS/Artalk/blob/v2.10.1/server/handler/auth_merge_apply.go#L60-L82\nhttps://github.com/ArtalkJS/Artalk/blob/v2.10.1/server/handler/auth_social_login.go#L66-L114\nhttps://www.vulncheck.com/advisories/artalk-through-2.10.1-admin-account-takeover-via-social-login-and-auth-merge\n",
   "aliases": "GHSA-49fr-33c5-rprj\nCVE-2026-142327\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "a564ff33-ce3d-3ced-9d2a-7e1047eed128",

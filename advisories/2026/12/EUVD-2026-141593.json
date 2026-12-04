@@ -10,7 +10,7 @@
   "references": "https://github.com/nextflow-io/nextflow/blob/v26.10.7/modules/nextflow/src/main/groovy/nextflow/secret/LocalSecretsProvider.groovy#L228-L249\nhttps://github.com/nextflow-io/nextflow/security/advisories/GHSA-4cmm-q94h-8g5j\nhttps://www.vulncheck.com/advisories/nextflow-through-26.10.7-race-condition-exposes-secrets-via-temporary-secrets-file\n",
   "aliases": "GHSA-xw4m-rp49-qx29\nCVE-2026-142237\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "07f6f75c-93bd-3945-892e-8e0f331c2724",

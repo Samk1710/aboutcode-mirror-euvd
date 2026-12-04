@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/09dfaacbb50f4d11a547ea49c49e934bfe90de5c\nhttps://git.kernel.org/stable/c/6e7d7afe3bed503f92d6f0ed87ce1fe0ae63a38b\nhttps://git.kernel.org/stable/c/5b310ae1eff7531030b123bfcb192b0176d73075\n",
   "aliases": "GHSA-j393-vgw9-jpf3\nCVE-2026-143208\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "0a55a3c4-8261-3e07-9d32-9ee1c405bd57",

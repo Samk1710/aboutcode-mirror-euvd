@@ -10,7 +10,7 @@
   "references": "https://github.com/knex/knex/blob/3.3.0/lib/dialects/oracle/schema/oracle-compiler.js#L107-L113\nhttps://www.vulncheck.com/advisories/knex-through-3.3.0-sql-injection-via-oracle-refreshmaterializedview-view-name\n",
   "aliases": "GHSA-2r8w-m64v-76m4\nCVE-2026-142192\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "67eb49da-d638-3a8c-a5e3-434236ce2e3b",

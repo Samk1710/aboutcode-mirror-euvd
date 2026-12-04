@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24\n",
   "aliases": "GHSA-gg7c-m59w-27r5\nCVE-2026-16549\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "31ea7830-cc6d-3354-8be8-aa6c7b84bc25",

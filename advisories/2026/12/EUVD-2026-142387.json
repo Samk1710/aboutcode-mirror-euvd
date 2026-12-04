@@ -10,7 +10,7 @@
   "references": "https://wpscan.com/vulnerability/7c75cd11-b5df-4568-95a8-a2b12816764c/\n",
   "aliases": "CVE-2026-103516\nGHSA-gxg3-f6h7-9prh\n",
   "assigner": "WPScan",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "f2ccdf2b-a53c-3ed5-b06c-07e62ac062b3",

@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "CVE-2026-85519\nGHSA-5vgq-66gm-98hg\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "028e55b5-13c3-3be7-bd85-08fc77edfa96",

@@ -10,7 +10,7 @@
   "references": "http://docs.velociraptor.app/announcements/advisories/cve-2026-130319\nhttps://github.com/Velocidex/velociraptor/commit/4040d81cbf4064b62847b931f824abe8f6659191\n",
   "aliases": "GHSA-mv8v-jpvm-j26r\nCVE-2026-130319\n",
   "assigner": "rapid7",
-  "epss": 0.67,
+  "epss": 0.85,
   "enisaIdProduct": [
     {
       "id": "e5159ff2-1447-3c1f-bce9-007f0357c89a",

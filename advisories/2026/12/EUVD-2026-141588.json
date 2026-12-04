@@ -10,7 +10,7 @@
   "references": "https://github.com/jwtk/jjwt/blob/0.13.0/impl/src/main/java/io/jsonwebtoken/impl/compression/AbstractCompressionAlgorithm.java#L153-L168\nhttps://github.com/jwtk/jjwt/blob/0.13.0/impl/src/main/java/io/jsonwebtoken/impl/DefaultJwtParser.java#L567-L591\nhttps://www.vulncheck.com/advisories/jjwt-through-0.13.0-memory-exhaustion-via-unbounded-jwe-payload-decompression\n",
   "aliases": "CVE-2026-142242\nGHSA-j78m-9g88-c867\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.89,
   "enisaIdProduct": [
     {
       "id": "0cd80c12-e5d7-3046-a4b9-428c9134edf0",

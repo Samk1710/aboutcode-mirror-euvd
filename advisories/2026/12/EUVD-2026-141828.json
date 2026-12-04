@@ -10,7 +10,7 @@
   "references": "https://pypi.org/project/awslabs.aws-healthomics-mcp-server/0.1.10/\nhttps://aws.amazon.com/security/security-bulletins/2026-208-aws/\nhttps://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp\n",
   "aliases": "CVE-2026-142134\nGHSA-vwq6-4j3w-7rgx\n",
   "assigner": "AMZN",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "b9833358-2de5-3b36-948b-26bb3cc27aab",

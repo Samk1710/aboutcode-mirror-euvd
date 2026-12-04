@@ -10,7 +10,7 @@
   "references": "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1669\n",
   "aliases": "CVE-2026-104695\nGHSA-7p9q-rcgg-4rc9\n",
   "assigner": "TR-CERT",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "848c593d-f6ae-38d2-9a34-83a4500dc49e",

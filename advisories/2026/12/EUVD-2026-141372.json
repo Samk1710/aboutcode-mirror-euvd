@@ -10,7 +10,7 @@
   "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
   "aliases": "CVE-2026-135282\nGHSA-2hhf-c29c-q6wm\n",
   "assigner": "JetBrains",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "37721348-1687-3c62-ab49-9af27c3388a1",

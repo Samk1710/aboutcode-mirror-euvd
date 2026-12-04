@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-jjmp-jprg-45p5\nCVE-2026-89149\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "071bdce1-4ad8-3851-95f4-db4accdb972d",

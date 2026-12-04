@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/9b5291de9a872cc68666a51caa89a6df541bd2c3\nhttps://git.kernel.org/stable/c/f89c137a5dc0e5eca910f045c3d1d0c40b7d6c00\nhttps://git.kernel.org/stable/c/64607e57eb66ec37ffa69d28ec3463e5ab4a0050\nhttps://git.kernel.org/stable/c/1f8824fe7f6eaaf2355404db08d3cd05a28aa576\n",
   "aliases": "CVE-2026-143332\nGHSA-jmxv-25g2-5m8c\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "31bb0272-6d48-391e-90f2-71690cd2fde2",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/michaelrsweet/pappl/security/advisories/GHSA-hhfj-7q47-59jw\nhttps://github.com/michaelrsweet/pappl/blob/33e5c2fd340d4b65631e60df235ae744551df8d5/pappl/job-filter.c#L381\nhttps://github.com/michaelrsweet/pappl/commit/5363b6bb5c55d705d2e37188edd04cbce9dada5d\nhttps://github.com/michaelrsweet/pappl/commit/3f647f7cadb59083d714d122182ca52da4165d18\nhttps://www.vulncheck.com/advisories/pappl-1.2.0-through-1.4.13-integer-overflow-via-pappljobfilterimage\n",
-  "aliases": "CVE-2026-144438\n",
+  "aliases": "GHSA-q6jx-53jx-f884\nCVE-2026-144438\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

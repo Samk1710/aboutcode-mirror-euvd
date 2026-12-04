@@ -10,7 +10,7 @@
   "references": "https://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/ws-server.js#L253-L266\nhttps://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/ws-server.js#L332-L348\nhttps://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/ws-server.js#L398-L414\nhttps://www.vulncheck.com/advisories/pairdrop-through-1.11.3-prototype-pollution-via-proto-public-room-id\n",
   "aliases": "CVE-2026-142300\nGHSA-wwcp-p8gf-332j\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "d170ce37-3b10-39c5-8727-161e3581bad8",

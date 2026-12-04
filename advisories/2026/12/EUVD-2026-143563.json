@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://www.veeam.com/kb4948\n",
-  "aliases": "CVE-2026-108143\n",
+  "aliases": "GHSA-r5w7-2v8j-rpjr\nCVE-2026-108143\n",
   "assigner": "hackerone",
   "epss": 0.0,
   "enisaIdProduct": [

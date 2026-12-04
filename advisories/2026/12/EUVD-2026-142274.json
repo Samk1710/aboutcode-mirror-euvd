@@ -10,7 +10,7 @@
   "references": "https://plugins.trac.wordpress.org/changeset/3826348/chatbot\nhttps://plugins.trac.wordpress.org/browser/chatbot/tags/9.3/includes/chat-sessions/reports/view/partials/view-single-chat.php#L90\nhttps://wordpress.org/plugins/chatbot/#developers\nhttps://www.vulncheck.com/advisories/ai-chatbot-wpbot-9.2-before-9.4-stored-xss-via-chat-sessions-detail-view\n",
   "aliases": "CVE-2026-142784\nGHSA-rjjx-r4g6-x2rv\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "e4a22407-51e2-3ed9-ae47-01090700cdb0",

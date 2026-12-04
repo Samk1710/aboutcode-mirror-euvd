@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/simple-donation-for-woo-lite/#developers\nhttps://www.vulncheck.com/advisories/simple-donation-for-woo-lite-before-1.0.1-payment-bypass-via-negative-donation-amount\n",
   "aliases": "GHSA-85v9-38jw-qhmv\nCVE-2026-142780\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "0da2844c-f90e-3162-a357-b7a0efbb9206",

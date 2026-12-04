@@ -8,7 +8,7 @@
   "references": "https://github.com/Automattic/mongoose/security/advisories/GHSA-rxm2-55pg-68q6\nhttps://github.com/Automattic/mongoose/commit/61d7d7829716d4728d250aa0f0c712f318cf2aad\n",
   "aliases": "CVE-2026-142608\nGHSA-rxm2-55pg-68q6\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.57,
   "enisaIdProduct": [
     {
       "id": "d464e50a-de7f-3130-870f-fba7f99175e6",

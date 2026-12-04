@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447951\nhttps://vuldb.com/vuln/447951/cti\nhttps://vuldb.com/cve/CVE-2026-142485\nhttps://vuldb.com/submit/1077285\n",
   "aliases": "GHSA-v735-g2r5-rr85\nCVE-2026-142485\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "00706952-5fcc-327d-9704-240f31ac5262",

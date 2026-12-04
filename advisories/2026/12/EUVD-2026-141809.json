@@ -10,7 +10,7 @@
   "references": "https://github.com/Capminal/capminal-contracts/security/advisories/GHSA-2qg4-mp8w-wr59\nhttps://github.com/Capminal/capminal-contracts/pull/4\nhttps://github.com/Capminal/capminal-contracts/commit/3e2612984ef0ca07ffbdb174ef1dcef115152ec5\nhttps://github.com/Capminal/capminal-contracts/commit/fa0c01a91d0dfa09f9627db9ee4ad3585bc67b87\n",
   "aliases": "CVE-2026-141545\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "d59ec977-77f2-3833-843f-0cc284171571",

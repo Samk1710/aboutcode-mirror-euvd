@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-82c8-2w33-xggc\nhttps://cna.erlef.org/cves/CVE-2026-126333.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-126333\nhttps://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3\nhttps://github.com/ash-project/ash/commit/dd175966a12551997b4c091f59a00312b2b0562b\n",
   "aliases": "CVE-2026-126333\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "5c9ada21-336f-370f-85db-ee178fb6c316",

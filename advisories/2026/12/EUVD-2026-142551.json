@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "GHSA-5vgp-j4ph-m4c9\nCVE-2026-88254\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "3c4cfa7b-d84b-3179-b6d0-487fe66b47d9",

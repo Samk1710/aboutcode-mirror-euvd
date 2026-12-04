@@ -10,7 +10,7 @@
   "references": "https://github.com/ImageMagick/ImageMagick/security/advisories/GHSA-8c8r-vjh3-j578\nhttps://www.vulncheck.com/advisories/imagemagick-before-7.1.2-36-heap-buffer-overflow-in-mac-decoder\n",
   "aliases": "GHSA-hh9x-73pv-c56w\nCVE-2026-140370\n",
   "assigner": "VulnCheck",
-  "epss": 0.46,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "1eb637ee-f3c7-368e-98e7-a06e128b259c",

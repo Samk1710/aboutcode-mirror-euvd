@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/7344d4b1-7bc5-46a7-8a5f-0ad8538d43f3?source=cve\nhttps://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.5/includes/plugins/wp-hotel-booking-extra/inc/class-wphb-extra-cart.php#L489\nhttps://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.5/includes/products/class-wphb-product-room.php#L117\nhttps://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.5/includes/class-wphb-sessions.php#L134\nhttps://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.5/includes/cart/class-wphb-cart.php#L820\nhttps://plugins.trac.wordpress.org/browser/wp-hotel-booking/tags/2.3.5/includes/booking/class-wphb-booking.php#L383\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3839018%40wp-hotel-booking&new=3839018%40wp-hotel-booking\n",
   "aliases": "GHSA-2hcg-4wwm-q872\nCVE-2026-132623\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "6a7ae12a-d9c8-3f8a-943f-04f5ef36985c",

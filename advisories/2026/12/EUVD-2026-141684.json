@@ -10,7 +10,7 @@
   "references": "https://github.com/sismics/docs/blob/v1.12/docs-web/src/main/java/com/sismics/docs/rest/resource/BaseResource.java#L115-L124\nhttps://github.com/sismics/docs/blob/v1.12/docs-core/src/main/java/com/sismics/docs/core/util/SecurityUtil.java#L49-L51\nhttps://github.com/sismics/docs/blob/v1.12/docs-web/src/main/java/com/sismics/docs/rest/resource/DocumentResource.java#L175-L186\nhttps://www.vulncheck.com/advisories/teedy-through-1.12-authorization-bypass-via-share-admin-query-parameter\n",
   "aliases": "CVE-2026-142322\nGHSA-jqqp-6g22-rq36\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "7576b886-a233-3b73-81bd-1bfab261aec8",

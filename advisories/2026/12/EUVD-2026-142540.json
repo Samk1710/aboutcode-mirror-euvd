@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448237\nhttps://vuldb.com/vuln/448237/cti\nhttps://vuldb.com/cve/CVE-2026-142710\nhttps://vuldb.com/submit/1074224\nhttps://github.com/yegeg/TEW-821DAP-cves/tree/main/05-secmark1524-preauth-null-deref\n",
   "aliases": "CVE-2026-142710\nGHSA-6cq7-432v-8ghv\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "29153e85-b85a-3edc-8dbf-87f97b574fb6",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448232\nhttps://vuldb.com/vuln/448232/cti\nhttps://vuldb.com/cve/CVE-2026-142703\nhttps://vuldb.com/submit/1073631\n",
   "aliases": "GHSA-rh3w-97wp-cxqv\nCVE-2026-142703\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "9c8666ac-0854-34fd-b52c-c5c7e47f72b5",

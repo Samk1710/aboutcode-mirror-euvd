@@ -10,7 +10,7 @@
   "references": "https://github.com/Dolibarr/dolibarr/commit/c65014dbeb63a369acaac70347a116afc60ee825\nhttps://github.com/Dolibarr/dolibarr/commit/efe4807f8277e21ed1812f3526a08785c57fbb52\nhttps://github.com/Dolibarr/dolibarr/pull/43743\nhttps://github.com/Dolibarr/dolibarr/blob/4865620345dcca93e42bad34479d19c850bceea2/htdocs/dav/fileserver.php#L246-L252\nhttps://www.vulncheck.com/advisories/dolibarr-erp-crm-8.0.0-through-24.0.4-unauthenticated-file-write-via-webdav-move-copy\n",
   "aliases": "GHSA-fqx6-jq77-56f6\nCVE-2026-142691\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 1.37,
   "enisaIdProduct": [
     {
       "id": "c1d2bc68-3a9d-355b-bb53-35890f40a455",

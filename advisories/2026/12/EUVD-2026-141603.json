@@ -10,7 +10,7 @@
   "references": "https://github.com/HKUDS/DeepTutor/blob/v1.7.4/deeptutor/runtime/providers/authorize.py#L44-L56\nhttps://github.com/HKUDS/DeepTutor/blob/v1.7.4/deeptutor/api/routers/partners.py#L481-L503\nhttps://www.vulncheck.com/advisories/hkuds-deeptutor-through-1.7.4-authorization-bypass-via-partner-mcp-tool-whitelist\n",
   "aliases": "GHSA-2m89-jg66-57h6\nCVE-2026-142227\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.39,
   "enisaIdProduct": [
     {
       "id": "1f22d95e-4794-3e0e-92b5-e469814e9e47",

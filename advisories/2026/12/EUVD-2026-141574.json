@@ -10,7 +10,7 @@
   "references": "https://github.com/osTicket/osTicket/blob/v1.18.4/include/ajax.tickets.php#L466-L477\nhttps://www.vulncheck.com/advisories/osticket-through-1.18.4-missing-authorization-via-ticket-merge-handler\nhttps://github.com/osTicket/osTicket/commit/85fd774c9e316085177620dd0a6cb08688b7be7b\nhttps://github.com/osTicket/osTicket/pull/7034\nhttps://github.com/osTicket/osTicket/releases/tag/v1.17.9\nhttps://github.com/osTicket/osTicket/releases/tag/v1.18.5\n",
   "aliases": "GHSA-mcpc-7vcx-j2pf\nCVE-2026-142256\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "3ba44aee-2782-3441-8c0d-9fa854154210",

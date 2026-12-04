@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/f08480cad352f560781dfd26194150deec3d6039\nhttps://git.kernel.org/stable/c/d2c150bd9460f0df9359174fe89f68f36692f8c7\nhttps://git.kernel.org/stable/c/f18a5502805a29ce6a0d314031a83a4d3869483d\nhttps://git.kernel.org/stable/c/674006912777747170ad70d7727804ad4f2d047f\n",
   "aliases": "GHSA-prcf-g7rf-9546\nCVE-2026-143315\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "0562e910-678b-3c98-9ce7-cd8413dfe4f4",

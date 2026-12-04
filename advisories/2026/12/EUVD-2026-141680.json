@@ -10,7 +10,7 @@
   "references": "https://github.com/FuzzyGrim/Yamtrack/blob/v0.26.3/src/users/views.py#L321-L334\nhttps://github.com/FuzzyGrim/Yamtrack/blob/v0.26.3/src/integrations/imports/helpers.py#L245-L276\nhttps://www.vulncheck.com/advisories/yamtrack-through-0.26.3-improper-authorization-via-delete-import-schedule\n",
   "aliases": "GHSA-fj9r-hm2j-xcp9\nCVE-2026-142326\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "04aa533b-fed0-3354-a8ff-567c1a22c65a",

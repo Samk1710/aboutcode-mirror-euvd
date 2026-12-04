@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/a468be14ecee522eec351c24039718ed5280953a\nhttps://git.kernel.org/stable/c/9bee8b729f1b28bc9d66e216d7d95546c3cee5ed\nhttps://git.kernel.org/stable/c/8a832fb632da303cdf0704e0d56722ec47799f19\n",
   "aliases": "GHSA-pg32-mc7p-fv86\nCVE-2026-143386\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "1f4b08eb-7b29-36a9-97d8-8f714483530a",

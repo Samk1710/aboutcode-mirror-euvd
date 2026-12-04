@@ -10,7 +10,7 @@
   "references": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6\n",
   "aliases": "GHSA-6wpj-f9vc-pm9r\nCVE-2026-41865\n",
   "assigner": "vmware",
-  "epss": 0.0,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "4fcd9f70-f1aa-3e34-96de-7d94e6bf0a6f",

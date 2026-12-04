@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-143801\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2589430\n",
   "aliases": "CVE-2026-143801\nGHSA-xgvc-vg3h-q4hw\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

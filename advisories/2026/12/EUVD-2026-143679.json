@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 3, 2026, 7:37:32 PM",
   "baseScore": 0.0,
   "references": "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98\n",
-  "aliases": "CVE-2026-129819\n",
+  "aliases": "GHSA-65ww-32w7-v6gm\nCVE-2026-129819\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

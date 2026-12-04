@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/6c3c09d54a4316ea9f3340cf960f962882d0bfa2\nhttps://git.kernel.org/stable/c/532caaa2f445b22b74b88b4023a810426772db54\n",
   "aliases": "GHSA-388v-hhmm-r3ch\nCVE-2026-142793\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "40dad5bf-97a9-3466-ace8-5e1f0c6547af",

@@ -10,7 +10,7 @@
   "references": "https://github.com/taigaio/taiga-back/blob/6.10.2/taiga/base/utils/urls.py#L49-L64\nhttps://github.com/taigaio/taiga-back/blob/6.10.2/taiga/webhooks/tasks.py#L67-L99\nhttps://www.vulncheck.com/advisories/taiga-taiga-back-through-6.10.2-ssrf-via-webhook-private-address-check-bypass\n",
   "aliases": "CVE-2026-142263\nGHSA-xvp4-xmq5-267p\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "0004c0e0-5824-3cb0-8408-10b6a9453e6d",

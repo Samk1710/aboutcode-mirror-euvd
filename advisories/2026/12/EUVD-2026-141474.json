@@ -10,7 +10,7 @@
   "references": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-v7c9-gjc9-fv7g\nhttps://github.com/tastyigniter/TastyIgniter/releases/tag/v4.3.1\n",
   "aliases": "GHSA-v7c9-gjc9-fv7g\nCVE-2026-69180\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "a99efea6-91ab-35b0-b471-9381b8208a9b",

@@ -10,7 +10,7 @@
   "references": "https://github.com/libp2p/js-libp2p/blob/gossipsub-v17.2.3/packages/gossipsub/src/metrics.ts#L709-L711\nhttps://github.com/libp2p/js-libp2p/blob/gossipsub-v17.2.3/packages/gossipsub/src/metrics.ts#L875-L878\nhttps://github.com/libp2p/js-libp2p/blob/gossipsub-v17.2.3/packages/gossipsub/src/gossipsub.ts#L1103-L1108\nhttps://www.vulncheck.com/advisories/libp2p-gossipsub-through-17.2.3-memory-exhaustion-via-unbounded-metric-label-cardinality\n",
   "aliases": "CVE-2026-142215\nGHSA-jrqr-9qgh-3w5p\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "02d44690-6803-3069-a235-e122ab5eaffb",

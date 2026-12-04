@@ -10,7 +10,7 @@
   "references": "https://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/peer.js#L34-L42\nhttps://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/ws-server.js#L202-L227\nhttps://github.com/schlagmichdoch/PairDrop/blob/v1.11.3/server/ws-server.js#L290-L302\nhttps://www.vulncheck.com/advisories/pairdrop-through-1.11.3-pairing-key-brute-force-via-per-connection-rate-limiting\n",
   "aliases": "GHSA-2r6w-459p-5v9g\nCVE-2026-142304\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "15de96e6-18b8-30c1-8be9-b5559ac576b9",

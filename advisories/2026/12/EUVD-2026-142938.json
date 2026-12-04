@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/632b266fed6f3075aeb3d12758aaac6e89dcafa1\nhttps://git.kernel.org/stable/c/5a58596dddf0872e66646c0f8be95f0e6ea283a9\nhttps://git.kernel.org/stable/c/bc2170d365861d29dce20f982093873baad09804\n",
   "aliases": "GHSA-pphc-7jc4-hgvw\nCVE-2026-143288\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "0881955b-270f-391e-8c85-ca845bcebcd3",

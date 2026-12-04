@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/ff2c27583cf9f4e009e30ca27b04f69bbc9b9674\nhttps://git.kernel.org/stable/c/02b63c0227a3694b89133e3f17342a4ed083a348\nhttps://git.kernel.org/stable/c/55d8406dfa2fa8ad8ac2f053c2a53a97d8b0ce48\n",
   "aliases": "CVE-2026-142802\nGHSA-x64w-fp95-mjvr\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "148abe10-a81c-38b4-82e7-30ba83e93c7f",

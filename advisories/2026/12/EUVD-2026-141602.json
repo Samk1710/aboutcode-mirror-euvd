@@ -10,7 +10,7 @@
   "references": "https://github.com/encode/httpx/blob/0.29.0/httpx/_decoders.py#L56-L105\nhttps://github.com/encode/httpx/blob/0.29.0/httpx/_models.py#L883-L903\nhttps://www.vulncheck.com/advisories/encode-httpx-through-0.29.0-memory-exhaustion-via-unbounded-response-decompression\n",
   "aliases": "CVE-2026-142228\nGHSA-f8mw-528c-5fc8\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.75,
   "enisaIdProduct": [
     {
       "id": "5b445c11-cf8a-383f-997f-698f02667c84",

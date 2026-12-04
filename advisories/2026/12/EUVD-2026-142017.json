@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_11\n",
   "aliases": "GHSA-46qc-jmvh-qp28\nCVE-2026-13136\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 1.64,
   "enisaIdProduct": [
     {
       "id": "3bc99b23-f5ca-3a8f-8363-e5ba6242b925",

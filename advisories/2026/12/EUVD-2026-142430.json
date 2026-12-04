@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24\n",
   "aliases": "GHSA-wm24-pjq9-v8q7\nCVE-2026-19214\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 0.89,
   "enisaIdProduct": [
     {
       "id": "09a99061-9424-381e-b615-d83e6f870068",

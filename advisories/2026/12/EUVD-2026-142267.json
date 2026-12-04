@@ -10,7 +10,7 @@
   "references": "https://www.ibm.com/support/pages/node/7297616\n",
   "aliases": "GHSA-qqjm-rxcw-6mp4\nCVE-2026-128866\n",
   "assigner": "ibm",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "9cb9f5f1-d924-3ac5-a55d-4de7cbc31566",

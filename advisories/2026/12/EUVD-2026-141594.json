@@ -10,7 +10,7 @@
   "references": "https://github.com/nextflow-io/nextflow/blob/v26.10.7/plugins/nf-tower/src/main/io/seqera/tower/plugin/auth/AuthCommandImpl.groovy#L1089-L1092\nhttps://www.vulncheck.com/advisories/nextflow-25.10.6-through-25.10.9-and-26.04.3-through-26.10.7-auth-login-token-race\n",
   "aliases": "CVE-2026-142236\nGHSA-h23w-829v-mx27\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "9c203981-5e74-3fd9-9f59-e23ed341421d",

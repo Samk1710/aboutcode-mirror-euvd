@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447690\nhttps://vuldb.com/vuln/447690/cti\nhttps://vuldb.com/cve/CVE-2026-142014\nhttps://vuldb.com/submit/1074574\nhttps://github.com/usememos/memos/pull/6507\nhttps://github.com/usememos/memos/commit/e216c28863cdbf31603349d75c904253666e0cc4\nhttps://github.com/usememos/memos/releases/tag/26.10.0\nhttps://github.com/usememos/memos/\n",
   "aliases": "GHSA-72ch-phc2-jg29\nCVE-2026-142014\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "0407432e-7787-32db-9e44-53ca46a19411",

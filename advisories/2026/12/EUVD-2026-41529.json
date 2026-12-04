@@ -10,7 +10,7 @@
   "references": "https://github.com/eclipse-theia/theia/security/advisories/GHSA-78g8-vm3p-97c6\nhttps://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/376\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-10054\nhttps://github.com/eclipse-theia/theia/commit/1635004f996d7a50fa7fb758563c29a63b900f2d\nhttps://github.com/eclipse-theia/theia/releases/tag/v1.73.0\n",
   "aliases": "CVE-2026-10054\nGHSA-78g8-vm3p-97c6\n",
   "assigner": "eclipse",
-  "epss": 0.16,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "27f99d03-539c-38db-a690-b30b2cc51fde",

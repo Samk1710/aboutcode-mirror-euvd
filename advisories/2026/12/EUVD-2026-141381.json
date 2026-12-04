@@ -10,7 +10,7 @@
   "references": "https://docs.djangoproject.com/en/dev/releases/security/\nhttps://groups.google.com/g/django-announce\nhttps://github.com/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5\nhttps://github.com/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336\nhttps://github.com/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789\nhttps://github.com/django/django/commit/02d09443c441ffc8064206dc4a8bdc6496fa49b0\nhttps://www.djangoproject.com/weblog/2026/dec/02/security-releases/\n",
   "aliases": "GHSA-fh3p-824r-m74q\nCVE-2026-124827\n",
   "assigner": "DSF",
-  "epss": 0.0,
+  "epss": 2.89,
   "enisaIdProduct": [
     {
       "id": "64082c33-4dd8-324f-a8d5-b2e6f42f2f15",

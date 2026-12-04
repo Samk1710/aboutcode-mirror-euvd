@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_11\n",
   "aliases": "GHSA-h25q-6rxf-5cfg\nCVE-2025-15660\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 0.81,
   "enisaIdProduct": [
     {
       "id": "18b2c0d0-bf50-39fa-9f17-5b80646146d5",

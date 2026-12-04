@@ -10,7 +10,7 @@
   "references": "https://github.com/uvwt/agentdock/issues/271\nhttps://github.com/uvwt/agentdock/commit/79214697fd81a1fe2aba3be1e39e64136bee8c32\nhttps://github.com/uvwt/agentdock\nhttps://github.com/uvwt/agentdock/blob/767b09dfbec7b22d89e1ac7727cb3f1799fbe082/internal/httpx/mcp_endpoint.go#L20-L43\nhttps://www.vulncheck.com/advisories/uvwt-agentdock-through-1.2.0-missing-authentication-via-context-endpoint\n",
   "aliases": "GHSA-hqjc-chhx-x736\nCVE-2026-138443\n",
   "assigner": "VulnCheck",
-  "epss": 0.37,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "6a2de0d1-e56c-31d2-8c71-af00ae8237a1",

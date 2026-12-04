@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://www.veeam.com/kb4948\n",
-  "aliases": "CVE-2026-87906\n",
+  "aliases": "GHSA-vp8r-rg37-4vj2\nCVE-2026-87906\n",
   "assigner": "hackerone",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447919\nhttps://vuldb.com/vuln/447919/cti\nhttps://vuldb.com/cve/CVE-2026-142472\nhttps://vuldb.com/submit/1076035\nhttps://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md\n",
   "aliases": "GHSA-6w58-8h5w-wh2q\nCVE-2026-142472\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "dcea869c-1436-31fd-9d72-9aeb699d5854",

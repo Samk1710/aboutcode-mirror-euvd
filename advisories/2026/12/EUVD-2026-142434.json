@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448233\nhttps://vuldb.com/vuln/448233/cti\nhttps://vuldb.com/cve/CVE-2026-142706\nhttps://vuldb.com/submit/1074219\nhttps://github.com/yegeg/TEW-821DAP-cves/tree/main/01-eap-preauth-psk-disclosure\n",
   "aliases": "GHSA-73c5-pf6m-gxjm\nCVE-2026-142706\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "273c769a-541b-362c-8319-d19160587983",

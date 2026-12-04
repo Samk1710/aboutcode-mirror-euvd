@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/447623\nhttps://vuldb.com/vuln/447623/cti\nhttps://vuldb.com/cve/CVE-2026-141984\nhttps://vuldb.com/submit/1066985\n",
   "aliases": "GHSA-9w2h-jhq4-w525\nCVE-2026-141984\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "17f63747-4944-3a44-b584-bff59df9281a",

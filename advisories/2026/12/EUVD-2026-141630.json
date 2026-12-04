@@ -10,7 +10,7 @@
   "references": "https://github.com/muxinc/next-video/blob/v2.8.3/src/assets.ts#L71-L72\nhttps://github.com/muxinc/next-video/blob/v2.8.3/src/request-handler.ts#L77-L93\nhttps://github.com/muxinc/next-video/blob/v2.8.3/src/providers/amazon-s3/provider.ts#L145-L171\nhttps://www.vulncheck.com/advisories/next-video-through-2.8.3-unauthenticated-ssrf-via-api-video-handler\n",
   "aliases": "GHSA-jjqc-7rfw-qqq9\nCVE-2026-142200\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "32a4569c-3fd8-3c55-a3d9-bcde2f776fd3",

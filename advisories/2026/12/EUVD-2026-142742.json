@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/6186ed82a82036a592b2f4415ed9d6445cfbbca1\nhttps://git.kernel.org/stable/c/0ea30dd6eeabc09235d5c2cdb98ca4e0d593963f\n",
   "aliases": "GHSA-hpmw-w639-wrh5\nCVE-2026-143125\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "04f6c101-7887-3cc3-8f7b-885a6e92ef61",

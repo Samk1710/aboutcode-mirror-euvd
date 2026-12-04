@@ -10,7 +10,7 @@
   "references": "https://github.com/strukturag/libheif/security/advisories/GHSA-q7mw-2fmm-5q94\nhttps://github.com/strukturag/libheif/commit/8dc32399dea3e6e9e6b4a3acf270feb80008649c\nhttps://github.com/strukturag/libheif/releases/tag/v1.23.6\nhttps://github.com/strukturag/libheif/blob/v1.23.5/libheif/color-conversion/rgb2yuv_sharp.cc#L251-L255\nhttps://www.vulncheck.com/advisories/libheif-1.16.0-before-1.23.6-out-of-bounds-read-via-sharp-yuv-conversion\n",
   "aliases": "CVE-2026-142502\nGHSA-mrg9-2mmf-3q5w\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "f3d65318-8683-3b75-ac0a-1d8d8fe865c2",

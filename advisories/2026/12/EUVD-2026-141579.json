@@ -10,7 +10,7 @@
   "references": "https://github.com/sanic-org/sanic/blob/v25.12.1/sanic/http/http1.py#L222-L234\nhttps://www.vulncheck.com/advisories/sanic-through-25.12.1-http-request-smuggling-via-whitespace-in-header-names\n",
   "aliases": "GHSA-r6j3-3r4v-jg9w\nCVE-2026-142251\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "b2ed0f63-2d78-3637-b569-da5d083394b7",

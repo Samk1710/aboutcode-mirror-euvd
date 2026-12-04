@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448231\nhttps://vuldb.com/vuln/448231/cti\nhttps://vuldb.com/cve/CVE-2026-142702\nhttps://vuldb.com/submit/1071531\n",
   "aliases": "CVE-2026-142702\nGHSA-w5rq-xjqx-282j\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "43b23046-197e-3e8c-9588-8ba948c8819b",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-85xv-49qm-66hh\nhttps://cna.erlef.org/cves/CVE-2026-135701.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-135701\nhttps://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3\nhttps://github.com/ash-project/ash/commit/58e4243ad474272a6ebb11be3bf8956dcda439ba\n",
   "aliases": "CVE-2026-135701\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "3e2344a0-b41e-372b-8ce8-e0f68433daa8",

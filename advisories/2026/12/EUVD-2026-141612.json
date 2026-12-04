@@ -10,7 +10,7 @@
   "references": "https://github.com/IdentityPython/pysaml2/blob/v7.5.5/src/saml2/entity.py#L1024-L1038\nhttps://www.vulncheck.com/advisories/pysaml2-through-7.5.5-unsigned-saml-logoutrequest-acceptance-via-parse-request\n",
   "aliases": "CVE-2026-142218\nGHSA-466p-j5mm-jmqr\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "1bb3eb36-0c92-3b3e-ae9d-2a8deaf4736b",

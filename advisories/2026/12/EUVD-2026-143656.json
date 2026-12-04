@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L/E:P",
   "references": "https://vuldb.com/vuln/448615\nhttps://vuldb.com/vuln/448615/cti\nhttps://vuldb.com/cve/CVE-2026-143862\nhttps://vuldb.com/submit/1082239\nhttps://everydaysparkling.com/p/97c96846-1778-4402-8bd2-63246aa98e53/?member_status=free\nhttps://poc.singto.io/proftpd-pf2-poc.tar.gz\nhttps://github.com/proftpd/proftpd/commit/04f1ac85bef8ee0cae4cdbe915c7278b451f11c8\nhttps://github.com/proftpd/proftpd/releases/tag/v1.3.10rc6\nhttps://github.com/proftpd/proftpd/\n",
-  "aliases": "CVE-2026-143862\n",
+  "aliases": "CVE-2026-143862\nGHSA-32j3-7xv9-mj78\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://bugs.launchpad.net/ossa/+bug/2163017\nhttps://www.openwall.com/lists/oss-security/2026/12/02/13\n",
   "aliases": "GHSA-5j9p-9q2x-wxjm\nCVE-2026-74250\n",
   "assigner": "mitre",
-  "epss": 0.25,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "9a10b57f-6888-3e97-9fd2-87fe262223da",

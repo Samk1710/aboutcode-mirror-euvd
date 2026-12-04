@@ -10,7 +10,7 @@
   "references": "https://www.rsjoomla.com/joomla-extensions/joomla-form.html\nhttps://www.rsjoomla.com/support/documentation/rsform-pro/changelog/rsform-pro-changelog.html\n",
   "aliases": "GHSA-mm6h-h58c-vjj5\nCVE-2026-35224\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "1dd5ad57-8d51-3174-a782-9d6cf89c8081",

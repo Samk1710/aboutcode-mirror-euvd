@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/87ef531152846149fc869a271fe57ff67de42ecd\nhttps://git.kernel.org/stable/c/f71ca96adc16bedb27f110291edbf2dc75bcf848\nhttps://git.kernel.org/stable/c/400485e80568b395bcf4ec94e6d85aad9aa7d162\nhttps://git.kernel.org/stable/c/19b4e5701712f74d005cc66a36374559e8dfd281\n",
   "aliases": "GHSA-vchp-h7rc-8883\nCVE-2026-143318\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "4225a3a7-d2d3-3b94-a5ce-acfbf822164b",

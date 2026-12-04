@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/54c7ac6c3e5dfe6b774a960953bb5c006d2ebca2\nhttps://git.kernel.org/stable/c/199e3e4d5bb523f0c17a7fc8866e5633ab2b3edd\nhttps://git.kernel.org/stable/c/c8aafd2351a834df9f371219895505d9e7a20952\nhttps://git.kernel.org/stable/c/7c9bc134e5b3315e0456cda9e8e59c752309ea78\n",
   "aliases": "GHSA-ppjg-fpj7-635m\nCVE-2026-142981\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "2c3d27b9-f15d-328c-9ae1-ea99965e7263",

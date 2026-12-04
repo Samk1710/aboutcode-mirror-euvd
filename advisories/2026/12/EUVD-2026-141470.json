@@ -10,7 +10,7 @@
   "references": "https://www.synology.com/en-global/security/advisory/Synology_SA_26_23\n",
   "aliases": "CVE-2026-13637\nGHSA-vhgg-xj6q-4wph\n",
   "assigner": "synology",
-  "epss": 0.0,
+  "epss": 0.65,
   "enisaIdProduct": [
     {
       "id": "af159832-78cc-3eca-8262-e52547f35be6",

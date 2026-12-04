@@ -10,7 +10,7 @@
   "references": "https://github.com/kayak/pypika/blob/v0.51.1/pypika/clickhouse/search_string.py#L20-L33\nhttps://github.com/kayak/pypika/blob/v0.51.1/pypika/clickhouse/search_string.py#L64-L78\nhttps://github.com/kayak/pypika/blob/v0.51.1/pypika/clickhouse/type_conversion.py#L24-L30\nhttps://www.vulncheck.com/advisories/pypika-through-0.51.1-sql-injection-via-clickhouse-search-and-tofixedstring-functions\n",
   "aliases": "CVE-2026-142206\nGHSA-j8qq-4g86-g64h\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "6a12d927-697a-3791-87a8-296e0d35cdf9",

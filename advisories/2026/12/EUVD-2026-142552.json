@@ -10,7 +10,7 @@
   "references": "https://www.unisoc.com/en/support/product-security-bulletin/2128398695324090369\n",
   "aliases": "CVE-2026-89233\nGHSA-cphw-2gjf-mm4h\n",
   "assigner": "Unisoc",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "17c7c114-b172-3229-a440-7aa5705e97f7",

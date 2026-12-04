@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/448871\nhttps://vuldb.com/vuln/448871/cti\nhttps://vuldb.com/cve/CVE-2026-143882\nhttps://vuldb.com/submit/1082756\nhttps://github.com/Zhaoyang-haha/BR-6208AC-cves/tree/main/01-webs-401-preauth-dos\n",
-  "aliases": "CVE-2026-143882\n",
+  "aliases": "CVE-2026-143882\nGHSA-48mv-vgr2-pfxx\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

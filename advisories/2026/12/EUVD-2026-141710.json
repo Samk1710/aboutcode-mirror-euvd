@@ -10,7 +10,7 @@
   "references": "https://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/gateway.go#L203-L266\nhttps://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/users.go#L471-L489\nhttps://github.com/tobychui/zoraxy/blob/v3.3.5/src/mod/auth/sso/zorxauth/routers.go#L108-L135\nhttps://www.vulncheck.com/advisories/zoraxy-through-3.3.5-session-takeover-via-zorxauth-sso-gateway-redirect\n",
   "aliases": "CVE-2026-142296\nGHSA-8r7w-vr59-fxvw\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "ae1cb8d2-1146-3384-ad7e-18dfe80c5511",

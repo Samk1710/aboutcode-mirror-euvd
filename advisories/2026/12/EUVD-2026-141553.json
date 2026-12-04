@@ -10,7 +10,7 @@
   "references": "https://github.com/papermerge/papermerge-core/blob/3.6.0a16/papermerge/core/features/tags/router.py#L158-L170\nhttps://github.com/papermerge/papermerge-core/blob/3.6.0a16/papermerge/core/features/document_types/router.py#L146-L163\nhttps://github.com/papermerge/papermerge-core/blob/3.6.0a16/papermerge/core/features/nodes/db/api.py#L374-L385\nhttps://www.vulncheck.com/advisories/papermerge-core-through-3.6-0a16-missing-authorization-via-body-supplied-owner-and-parent-ids\n",
   "aliases": "CVE-2026-142277\nGHSA-w5c3-cxrp-hg8m\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "1e936b0d-38d8-3287-bdf9-cc966abd453f",

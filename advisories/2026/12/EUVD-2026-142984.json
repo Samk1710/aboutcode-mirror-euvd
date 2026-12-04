@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/c4e66c4c89e6a780cb568c0a324fa2b2cba8ab24\nhttps://git.kernel.org/stable/c/e336baab22c956dcd53c038481d1ae47e6b9262c\nhttps://git.kernel.org/stable/c/890a41575b8f51096ca096f495f3273002b9b309\nhttps://git.kernel.org/stable/c/a016d03a9cfe29aeeba438f32f8e8f63291e3275\n",
   "aliases": "GHSA-rxcv-px2g-2fm5\nCVE-2026-143334\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "09c9813a-0afd-38fc-896a-0f5159f93be6",

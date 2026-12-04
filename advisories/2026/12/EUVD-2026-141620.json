@@ -10,7 +10,7 @@
   "references": "https://github.com/tecnickcom/TCPDF/blob/7.0.19/tcpdf.php#L7525-L7539\nhttps://github.com/tecnickcom/TCPDF/commit/c8834161b905b21bd8dcc0df6284e0132c5efa05\nhttps://github.com/tecnickcom/TCPDF/releases/tag/7.0.20\nhttps://www.vulncheck.com/advisories/tcpdf-7.0.0-before-7.0.20-local-file-allowlist-bypass-via-writehtml-css-url\n",
   "aliases": "GHSA-9cw8-wcwq-x458\nCVE-2026-142210\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.67,
   "enisaIdProduct": [
     {
       "id": "bb944dd4-e3bd-3d15-ab3e-1b57f5cf7121",

@@ -10,7 +10,7 @@
   "references": "https://github.com/bgub/squirrelly/security/advisories/GHSA-wx7c-246h-xv63\nhttps://github.com/bgub/squirrelly/commit/6b9f1f5804a45e0d07e3b083fdb42d65f32ec1f4\nhttps://github.com/bgub/squirrelly/releases/tag/v10.0.0\nhttps://github.com/bgub/squirrelly/blob/e67c27ca3f4bc76421c63459ffed23c932103be4/src/file-handlers.ts#L109-L117\nhttps://github.com/bgub/squirrelly/blob/e67c27ca3f4bc76421c63459ffed23c932103be4/src/config.ts#L101-L118\nhttps://www.vulncheck.com/advisories/squirrelly-before-10.0.0-xss-via-autoescape-override-in-renderfile\n",
   "aliases": "CVE-2026-142701\nGHSA-5wr5-mx62-vpcc\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "489d7795-643c-31c5-a022-50deeb3e6b8a",

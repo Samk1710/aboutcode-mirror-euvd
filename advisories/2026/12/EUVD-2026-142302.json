@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/0c94c0a9ee19a3a1ca46e5c9a2e9a4900278c0ff\nhttps://git.kernel.org/stable/c/a2f2f3b32dca430bffc033ac06cc97cba551c171\nhttps://git.kernel.org/stable/c/5dd99faf54c2b874b72f6c452c4da8e462b4f9f6\nhttps://git.kernel.org/stable/c/e6583935e3bf07e2a75af622d675afc20e3ddb59\nhttps://git.kernel.org/stable/c/2752532f5f9a292457a31090a62334f5ef40e0b4\nhttps://git.kernel.org/stable/c/edf4ae4ba4e7fabc1003c66aacaad2529769573f\nhttps://git.kernel.org/stable/c/6c476d2b73056ed151c3f8b884c627c75999ed7c\n",
   "aliases": "GHSA-c6mx-535v-9336\nCVE-2026-142893\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "06a41ed4-f3e8-3d17-b892-e4d82c10c688",

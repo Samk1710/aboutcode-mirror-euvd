@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/448620\nhttps://vuldb.com/vuln/448620/cti\nhttps://vuldb.com/cve/CVE-2026-143870\nhttps://vuldb.com/submit/1082757\nhttps://github.com/OpenBMB/IoA/issues/25\n",
-  "aliases": "CVE-2026-143870\n",
+  "aliases": "GHSA-7hvr-hvgf-pxmg\nCVE-2026-143870\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

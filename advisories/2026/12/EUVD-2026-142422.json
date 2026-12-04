@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d25148b8-0b0a-4bff-b4c8-66997ec3b769?source=cve\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/back/Helpers/global/chart.php#L534\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/front/FrontControllers/FrontstatsController.php#L70\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/back/Libraries/Browser/BrowserDetection.php#L1571\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/back/Core/wordpress/security.php#L122\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/back/Classes/UserStatClass.php#L73\nhttps://plugins.trac.wordpress.org/browser/acymailing/trunk/back/Controllers/Stats/GlobalStats.php#L595\nhttps://plugins.trac.wordpress.org/changeset/3839698/acymailing/trunk/back/Helpers/global/chart.php\n",
   "aliases": "CVE-2026-128098\nGHSA-xf47-pww3-6jgq\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "36b9f3ee-9d22-3881-99b3-1dd5f30a3a50",

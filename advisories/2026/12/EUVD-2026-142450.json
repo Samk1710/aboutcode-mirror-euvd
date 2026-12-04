@@ -10,7 +10,7 @@
   "references": "https://www.certvde.com/en/advisories/VDE-2026-080/\nhttps://www.certvde.com/en/advisories/VDE-2026-142/\n",
   "aliases": "GHSA-fxxx-5wwh-98x4\nCVE-2026-60052\n",
   "assigner": "CERTVDE",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "01e9dac6-8d9d-377f-9c37-b08f020335fc",

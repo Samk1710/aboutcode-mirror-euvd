@@ -10,7 +10,7 @@
   "references": "https://www.ibm.com/support/pages/node/7297616\n",
   "aliases": "GHSA-24g9-9mwp-xw9q\nCVE-2026-127066\n",
   "assigner": "ibm",
-  "epss": 0.0,
+  "epss": 0.39,
   "enisaIdProduct": [
     {
       "id": "8e6931d7-6c7c-3052-ab11-7f65b4543155",

@@ -8,7 +8,7 @@
   "references": "https://docs.saltstack.com/en/latest/topics/releases/index.html\nhttps://www.saltstack.com/blog/on-november-3-2020-saltstack-publicly-disclosed-three-new-cves/\nhttps://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/TPOGB2F6XUAIGFDTOCQDNB2VIXFXHWMA/\nhttp://lists.opensuse.org/opensuse-security-announce/2020-11/msg00029.html\nhttps://security.gentoo.org/glsa/202011-13\nhttp://packetstormsecurity.com/files/160039/SaltStack-Salt-REST-API-Arbitrary-Command-Execution.html\nhttps://lists.debian.org/debian-lts-announce/2020/12/msg00007.html\nhttps://www.debian.org/security/2021/dsa-4837\n",
   "aliases": "CVE-2020-25592\nGHSA-29j3-2446-5j4w\nPYSEC-2020-106\n",
   "assigner": "mitre",
-  "epss": 57.73,
+  "epss": 57.45,
   "enisaIdProduct": [
     {
       "id": "ad1fecd8-ea85-30a4-b6c9-8c0a2901ba9b",

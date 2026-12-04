@@ -10,7 +10,7 @@
   "references": "https://github.com/dgtlmoon/changedetection.io/blob/0.71.1/changedetectionio/notification/apprise_plugin/custom_handlers.py#L209-L232\nhttps://github.com/dgtlmoon/changedetection.io/blob/0.71.1/changedetectionio/content_fetchers/requests.py#L125-L140\nhttps://www.vulncheck.com/advisories/changedetection-io-through-0.71.1-blind-ssrf-via-notification-url-redirects\n",
   "aliases": "GHSA-g9gv-7f9w-jrw7\nCVE-2026-142281\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "d8f16f53-99a0-30f5-843c-dae158c8034e",

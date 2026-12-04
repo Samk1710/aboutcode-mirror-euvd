@@ -10,7 +10,7 @@
   "references": "https://github.com/vapor/jwt-kit/security/advisories/GHSA-pfgx-7g34-46fm\nhttps://github.com/vapor/jwt-kit/commit/8229a0aff8e60ab89f40839db4ea3e847a79bfa5\nhttps://github.com/vapor/jwt-kit/releases/tag/5.8.0\n",
   "aliases": "CVE-2026-142549\nGHSA-pfgx-7g34-46fm\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "3f1e91fe-2aa0-3671-a3d5-4f3668831a85",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/448100\nhttps://vuldb.com/vuln/448100/cti\nhttps://vuldb.com/cve/CVE-2026-142526\nhttps://vuldb.com/submit/1077288\nhttps://github.com/13531282223/CVE/issues/3\n",
   "aliases": "GHSA-x62p-8xcg-9fmg\nCVE-2026-142526\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "58aec169-05aa-3477-8947-199a5ff1eeac",

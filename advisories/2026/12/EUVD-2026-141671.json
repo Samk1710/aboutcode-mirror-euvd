@@ -10,7 +10,7 @@
   "references": "https://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/index-scheduler/src/queue/tasks.rs#L576-L612\nhttps://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/index-scheduler/src/queue/batches.rs#L580-L642\nhttps://github.com/meilisearch/meilisearch/blob/v1.59.0/crates/meilisearch/src/routes/tasks.rs#L573-L595\nhttps://www.vulncheck.com/advisories/meilisearch-through-1.59.0-information-disclosure-via-get-tasks-and-get-batches\n",
   "aliases": "CVE-2026-142335\nGHSA-pr6x-335f-2cc2\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "d0436659-d4f1-3bfd-bbe6-a2b940006af4",

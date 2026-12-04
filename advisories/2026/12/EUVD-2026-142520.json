@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/82f94e75-d6ab-4694-8be7-2c9e85a2dfcd?source=cve\nhttps://plugins.trac.wordpress.org/browser/unlimited-elements-for-elementor/tags/2.0.28/inc_php/unitecreator_params_processor.class.php#L484\nhttps://plugins.trac.wordpress.org/browser/unlimited-elements-for-elementor/tags/2.0.28/inc_php/framework/functions.class.php#L659\nhttps://plugins.trac.wordpress.org/browser/unlimited-elements-for-elementor/tags/2.0.28/inc_php/unitecreator_params_processor.class.php#L427\nhttps://plugins.trac.wordpress.org/browser/unlimited-elements-for-elementor/tags/2.0.28/provider/core/unlimited_elements/elementor/elementor_widget.class.php#L3784\nhttps://plugins.trac.wordpress.org/browser/unlimited-elements-for-elementor/tags/2.0.28/provider/core/unlimited_elements/elementor/elementor_widget.class.php#L4102\nhttps://wordpress.org/plugins/unlimited-elements-for-elementor/\nhttps://plugins.trac.wordpress.org/changeset/3835150/unlimited-elements-for-elementor/trunk/inc_php/unitecreator_params_processor.class.php\n",
   "aliases": "GHSA-p79w-fh3g-g9f6\nCVE-2026-133407\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "344a61b3-6ced-3ba5-b576-63f2d908b212",
