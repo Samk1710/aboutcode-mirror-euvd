@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/Dolibarr/dolibarr/commit/2d765488acb3f61cc9ebf65969df4bb83df2da15\nhttps://github.com/Dolibarr/dolibarr/releases/tag/24.0.0\nhttps://github.com/Dolibarr/dolibarr\n",
-  "aliases": "CVE-2026-144498\n",
+  "aliases": "GHSA-vp5f-p5cf-rh7v\nCVE-2026-144498\n",
   "assigner": "AISLE",
   "epss": 0.0,
   "enisaIdProduct": [

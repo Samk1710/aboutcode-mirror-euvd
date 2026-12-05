@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.dell.com/support/kbdoc/en-us/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2\n",
-  "aliases": "CVE-2026-81137\n",
+  "aliases": "CVE-2026-81137\nGHSA-h25g-5r8g-m36v\n",
   "assigner": "dell",
   "epss": 0.0,
   "enisaIdProduct": [

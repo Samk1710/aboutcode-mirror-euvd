@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
   "references": "https://github.com/pydantic/httpx2/security/advisories/GHSA-3w8q-h8jv-vvhw\n",
-  "aliases": "CVE-2026-132651\n",
+  "aliases": "CVE-2026-132651\nGHSA-4p8q-h859-jh8m\n",
   "assigner": "Pydantic",
   "epss": 0.0,
   "enisaIdProduct": [

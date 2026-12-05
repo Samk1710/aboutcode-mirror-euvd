@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 4, 2026, 11:26:01 AM",
   "baseScore": 0.0,
   "references": "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-144737/\n",
-  "aliases": "CVE-2026-144737\n",
+  "aliases": "CVE-2026-144737\nGHSA-j4cq-p2pj-9q92\n",
   "assigner": "Nokia",
   "epss": 0.0,
   "enisaIdProduct": [

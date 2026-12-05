@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/Dolibarr/dolibarr/commit/cc8cca3a04f0a76baa1ea00ca8d7396c1480c21f\nhttps://github.com/Dolibarr/dolibarr/releases/tag/24.0.0\nhttps://github.com/Dolibarr/dolibarr\n",
-  "aliases": "CVE-2026-144466\n",
+  "aliases": "GHSA-p797-cq34-ch62\nCVE-2026-144466\n",
   "assigner": "AISLE",
   "epss": 0.0,
   "enisaIdProduct": [

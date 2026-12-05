@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://cert.pl/posts/2026/12/CVE-2026-113585\nhttps://pomoc.certum.pl/pl/oprogramowanie/procertum-smartsign/\n",
-  "aliases": "CVE-2026-113585\n",
+  "aliases": "CVE-2026-113585\nGHSA-hxvc-j9r6-q253\n",
   "assigner": "CERT-PL",
   "epss": 0.0,
   "enisaIdProduct": [
