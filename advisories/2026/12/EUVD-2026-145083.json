@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:33 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/2398e9e726cca24b2535ba2bb30ec088487602d7\nhttps://git.kernel.org/stable/c/4a8216314e864d94cbda0c5212aab3fa2020e64c\nhttps://git.kernel.org/stable/c/e43913aabd35eef837edef29e93f15e15bdeeacd\n",
-  "aliases": "CVE-2026-143454\n",
+  "aliases": "CVE-2026-143454\nGHSA-h9r8-27rh-fppp\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "21bb0344-4da7-3ed0-b841-200fa23edf4a",

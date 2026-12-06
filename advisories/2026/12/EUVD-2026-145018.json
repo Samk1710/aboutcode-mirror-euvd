@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:46 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/d1dbcb4346875598c6ee1652d3fc522c25bd1043\nhttps://git.kernel.org/stable/c/2930780b2fa594497a7f5fc4dac387a1f7c37a2d\nhttps://git.kernel.org/stable/c/d9c7e2ede92ce258a5d4a6cbc55f75acd379c97d\n",
-  "aliases": "CVE-2026-143421\n",
+  "aliases": "CVE-2026-143421\nGHSA-h2hx-fj4c-jwc2\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "1c0d947e-96cd-3f77-9044-40e84b91739e",

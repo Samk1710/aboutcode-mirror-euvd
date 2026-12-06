@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:31 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/8a3019bcd8e6e9adc07b5c532b3f9345e36ba31f\nhttps://git.kernel.org/stable/c/7a1cbdcf274ebcefc9448a7ab61aa6c1896d0545\nhttps://git.kernel.org/stable/c/5c382ef425c875bf854d411fb0a45909878a233a\n",
-  "aliases": "CVE-2026-143451\n",
+  "aliases": "GHSA-gqrc-5q96-vccw\nCVE-2026-143451\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "037954bd-c1bc-3a8d-a540-26166119fd0c",

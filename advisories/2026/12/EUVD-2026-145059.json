@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:30:51 AM",
   "baseScore": 0.0,
   "references": "https://www.facebook.com/security/advisories/cve-2026-144445\n",
-  "aliases": "CVE-2026-144445\n",
+  "aliases": "CVE-2026-144445\nGHSA-888g-pcp5-p779\n",
   "assigner": "Meta",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "f6af4ea2-b0e9-3a6a-96a7-ed43a8c4e1b1",

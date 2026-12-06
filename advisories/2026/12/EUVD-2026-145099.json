@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/argoproj/argo-cd/blob/v3.6.4/controller/hook.go#L170-L177\nhttps://github.com/argoproj/argo-cd/blob/v3.6.4/pkg/apis/application/v1alpha1/app_project_types.go#L412-L417\nhttps://github.com/argoproj/argo-cd/security/advisories/GHSA-fmxq-cgp8-87wp\nhttps://www.vulncheck.com/advisories/argo-cd-through-3.6.4-clusterresourceblacklist-bypass-via-generatename-only-delete-hooks\n",
-  "aliases": "CVE-2026-145491\n",
+  "aliases": "GHSA-8cjj-59h7-3h94\nCVE-2026-145491\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "0d30c89a-1504-3b0e-ab5e-fc86648f6589",

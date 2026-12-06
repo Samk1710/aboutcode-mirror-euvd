@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X",
   "references": "https://vuldb.com/vuln/449697\nhttps://vuldb.com/vuln/449697/cti\nhttps://vuldb.com/cve/CVE-2026-144894\nhttps://vuldb.com/submit/1092111\nhttps://github.com/vgmstream/vgmstream/issues/1990\nhttps://github.com/vgmstream/vgmstream/pull/1974\nhttps://github.com/vgmstream/vgmstream/commit/538441fb73a0e4a13cbefe3a45395833f3e7c836\nhttps://github.com/vgmstream/vgmstream/releases/tag/r2168\nhttps://github.com/vgmstream/vgmstream/\n",
-  "aliases": "CVE-2026-144894\n",
+  "aliases": "GHSA-wgq2-pqhj-pvvc\nCVE-2026-144894\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "02d094a7-0ddc-3c19-a322-d16510da8cc2",

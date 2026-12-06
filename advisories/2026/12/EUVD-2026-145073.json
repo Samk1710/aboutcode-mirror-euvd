@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:23 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/7443282c69c79d7aa665e047a51de7385639f7b0\nhttps://git.kernel.org/stable/c/01f748ad343bccd38eff8cfcd225ed27bfe4c7a8\nhttps://git.kernel.org/stable/c/0ad4ee432dbd3ae49685b5ed6ae8687714a3c042\nhttps://git.kernel.org/stable/c/78628c745a47c409b072a716f491e73104706388\nhttps://git.kernel.org/stable/c/1e87497aac8d2d4aee9b288ba43f58d1690b9a89\n",
-  "aliases": "CVE-2026-143444\n",
+  "aliases": "GHSA-mjvc-2jqj-m228\nCVE-2026-143444\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "1c68f983-632c-3c9b-bade-30cc6100e02c",

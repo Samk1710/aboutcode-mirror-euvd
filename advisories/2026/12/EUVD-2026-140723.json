@@ -10,7 +10,7 @@
   "references": "https://github.com/ruby/json/security/advisories/GHSA-cjpr-jw2g-fw99\nhttps://github.com/ruby/json/commit/75e2f6453a3bf79df086ac10e41dbc5b7f124a76\nhttps://github.com/ruby/json/commit/dcfbbcd36f240c18c3b89e5399105715f70162e3\nhttps://github.com/ruby/json/releases/tag/v2.18.2\nhttps://github.com/ruby/json/releases/tag/v2.19.3\n",
   "aliases": "CVE-2026-141523\nGHSA-cjpr-jw2g-fw99\n",
   "assigner": "GitHub_M",
-  "epss": 0.78,
+  "epss": 0.9,
   "enisaIdProduct": [
     {
       "id": "20f7f86f-25fe-3b12-8595-907ebe2ba2af",

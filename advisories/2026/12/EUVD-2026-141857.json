@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
   "references": "https://github.com/jetperch/pymonocypher/security/advisories/GHSA-q7gf-2v9f-xq2p\nhttps://github.com/jetperch/pymonocypher/commit/f741a01864e97ab4069d9f9f85a286ebb2d280ec\nhttps://github.com/jetperch/pymonocypher/releases/tag/v4.0.3.6\n",
-  "aliases": "CVE-2026-141548\n",
+  "aliases": "GHSA-q7gf-2v9f-xq2p\nCVE-2026-141548\n",
   "assigner": "GitHub_M",
-  "epss": 0.21,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "67347905-5225-3c6c-a832-ceacc59147bb",

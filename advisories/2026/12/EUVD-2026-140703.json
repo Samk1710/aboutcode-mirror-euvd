@@ -10,7 +10,7 @@
   "references": "https://github.com/cesanta/mongoose/security/advisories/GHSA-wv74-vfp5-x4cp\nhttps://github.com/cesanta/mongoose/commit/ca5ca3403c08c93f71b833ee24985345aff58dfd\nhttps://github.com/cesanta/mongoose/releases/tag/7.24\n",
   "aliases": "CVE-2026-141471\n",
   "assigner": "GitHub_M",
-  "epss": 0.4,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "bf2501df-4484-3539-934b-45eb2849bcea",

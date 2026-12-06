@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:32 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/3377a6a9ebb921829767524bf801b720c822b51d\nhttps://git.kernel.org/stable/c/335a0eaaa0d72197c52ba7230c869ef587904109\nhttps://git.kernel.org/stable/c/0ef0d14f1b2641e274599c82e639f50facac2d8d\nhttps://git.kernel.org/stable/c/4921634ac0a9a65aaa5e41308aabda3d3f562ee3\n",
-  "aliases": "CVE-2026-143407\n",
+  "aliases": "GHSA-grxr-5q34-h2h2\nCVE-2026-143407\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "54a8da0f-215e-3e50-a393-0110e09a1880",

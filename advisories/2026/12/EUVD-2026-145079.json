@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:30 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/1649dbcdfb1b7e16ec863d45349295d397c62451\nhttps://git.kernel.org/stable/c/c01db9560b6109e8d202ea72bddb0c58c341698d\nhttps://git.kernel.org/stable/c/c8f83d3389d1d1b318ac3bd2ae3d60c2862c90b4\n",
-  "aliases": "CVE-2026-143450\n",
+  "aliases": "CVE-2026-143450\nGHSA-q699-cm9r-6cw5\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "1b9786ad-e1e8-3ff5-86a8-24f67b419bc9",

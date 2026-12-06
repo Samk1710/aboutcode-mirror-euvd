@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:28 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/6d522543220915cbe36948730d006c88d993fa45\nhttps://git.kernel.org/stable/c/7259fb011c14977661b7a4680886b466a3089ea7\n",
-  "aliases": "CVE-2026-143402\n",
+  "aliases": "CVE-2026-143402\nGHSA-45xf-hg8r-pmx7\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "27bff8c6-1c4a-32d0-8f7b-724e092d3e2d",

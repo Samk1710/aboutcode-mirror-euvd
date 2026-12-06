@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:29 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/6aa650510f6607b6df8b0626f6370ca47da68eee\nhttps://git.kernel.org/stable/c/82a5e003ef09113c10b791d687297ef455bb1552\n",
-  "aliases": "CVE-2026-143403\n",
+  "aliases": "CVE-2026-143403\nGHSA-fc72-xj8v-rphx\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "2f5bf2dc-1063-3c9a-aa14-2219160f0ee0",

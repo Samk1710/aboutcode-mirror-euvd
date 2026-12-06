@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:30:08 AM",
   "baseScore": 0.0,
   "references": "https://www.facebook.com/security/advisories/cve-2026-139939\n",
-  "aliases": "CVE-2026-139939\n",
+  "aliases": "CVE-2026-139939\nGHSA-hq4r-4cc6-fp87\n",
   "assigner": "Meta",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "23d6d18a-d3e2-3a44-92d2-381746cf4c52",

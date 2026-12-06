@@ -10,7 +10,7 @@
   "references": "https://github.com/eole-nlp/eole/issues/528\nhttps://github.com/eole-nlp/eole/commit/8d87e44b111c5cd9781d562b083deda3958286c2\nhttps://github.com/eole-nlp/eole/blob/0.6.8/eole/config/models.py#L702-L711\nhttps://github.com/eole-nlp/eole/blob/0.6.8/eole/config/run.py#L174-L205\nhttps://www.vulncheck.com/advisories/eole-through-0.6.8-code-execution-via-eval-of-model-config-json-values\n",
   "aliases": "CVE-2026-142491\nGHSA-grq5-392v-h23m\n",
   "assigner": "VulnCheck",
-  "epss": 0.28,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "fa773298-babb-3f01-a714-0ddc90dea519",

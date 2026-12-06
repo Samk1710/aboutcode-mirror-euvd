@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:36 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/ea8565604e89a0637ea233af3d97e62c746c97c8\nhttps://git.kernel.org/stable/c/0beb6ba8c6b5b50be88a037392eb4693dd6e44ba\nhttps://git.kernel.org/stable/c/c83b7320a4a35697847cc1fd11a24986d4061628\nhttps://git.kernel.org/stable/c/192dddd5aa45166450820cef16521bdf23976a73\n",
-  "aliases": "CVE-2026-143411\n",
+  "aliases": "GHSA-2pv3-xxwc-qhhc\nCVE-2026-143411\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "3d022465-3dcf-32c4-8e0b-6ace7e357303",

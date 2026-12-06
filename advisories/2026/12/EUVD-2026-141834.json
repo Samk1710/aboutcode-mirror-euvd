@@ -10,7 +10,7 @@
   "references": "https://github.com/fedora-python/lxml_html_clean/security/advisories/GHSA-5gvf-7wqf-r4cv\nhttps://github.com/fedora-python/lxml_html_clean/commit/883db209e04222a1959f7773f5bde1da0224fbe1\nhttps://github.com/fedora-python/lxml_html_clean/releases/tag/0.4.7\n",
   "aliases": "GHSA-5gvf-7wqf-r4cv\nCVE-2026-141556\n",
   "assigner": "GitHub_M",
-  "epss": 0.39,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "c0846cbf-72b0-3f66-92ff-a22632ac6d93",

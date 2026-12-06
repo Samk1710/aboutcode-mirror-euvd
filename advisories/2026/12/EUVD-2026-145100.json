@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/Countly/countly-server/commit/e278007c0213b3488a13d92368cded24628521e5\nhttps://github.com/Countly/countly-server/commit/4a429b6d647017d8c60cf07e7b577f91926714ca\nhttps://github.com/Countly/countly-server/commit/886c9a268e4531270c43469c1e407d8ce54b9631\nhttps://github.com/Countly/countly-server/releases/tag/25.03.59\nhttps://www.vulncheck.com/advisories/countly-server-before-25.03.59-incorrect-authorization-in-db-viewer-and-o-export-db\n",
-  "aliases": "CVE-2026-145490\n",
+  "aliases": "GHSA-mq7h-f697-r8jp\nCVE-2026-145490\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "261c3076-263e-36ea-b5ea-7ff46e311aeb",

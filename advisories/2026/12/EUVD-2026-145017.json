@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:45 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/27c2ecf6c2e3411c6e6fcdaabcbb303e6da0d752\nhttps://git.kernel.org/stable/c/26564d25cd814dfd72a21a2c52b81e678cf02bae\n",
-  "aliases": "CVE-2026-143420\n",
+  "aliases": "GHSA-hjgv-mrjf-xh74\nCVE-2026-143420\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "0b31115e-44bc-3575-b99f-5f354fa0c112",

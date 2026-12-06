@@ -10,7 +10,7 @@
   "references": "https://github.com/GhostManager/Ghostwriter/security/advisories/GHSA-f6w3-9v9c-5364\nhttps://github.com/GhostManager/Ghostwriter/pull/931\nhttps://github.com/GhostManager/Ghostwriter/commit/b950ba83a4027cef97e7bbe3dd33847861cb66fe\nhttps://github.com/GhostManager/Ghostwriter/releases/tag/v7.2.1\n",
   "aliases": "CVE-2026-75611\n",
   "assigner": "GitHub_M",
-  "epss": 0.42,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "609a7e3c-c100-31a4-ada9-4d5055af08ea",

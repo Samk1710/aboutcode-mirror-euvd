@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:26 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/b6cf7ae685cb3bee215de5b9cc226c1b04febf31\nhttps://git.kernel.org/stable/c/95f9e9fc9336ca4e8fb4ff0a76ddbde2f60bdb09\n",
-  "aliases": "CVE-2026-143447\n",
+  "aliases": "CVE-2026-143447\nGHSA-vr8f-m955-2m7j\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "544d2173-c0cb-325e-9fee-2e1411afe6cc",

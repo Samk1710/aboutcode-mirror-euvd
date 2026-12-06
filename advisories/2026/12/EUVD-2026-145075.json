@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:25 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/8accbdee95c2b0423eea568990e20fee07a15400\nhttps://git.kernel.org/stable/c/4eba94e6c42a9f0d2a64be82d933de640ec9da0f\nhttps://git.kernel.org/stable/c/326123fcbda92a1e1abd61da524e2b9bd4b58259\nhttps://git.kernel.org/stable/c/c9aedbcbff0fe31fabdea09600609eb30e05441d\n",
-  "aliases": "CVE-2026-143446\n",
+  "aliases": "CVE-2026-143446\nGHSA-94hw-rfg6-5m3f\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "2282bfd5-8c40-38eb-9e87-b80c9f244e98",

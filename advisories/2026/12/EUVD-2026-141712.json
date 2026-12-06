@@ -10,7 +10,7 @@
   "references": "https://github.com/ondata/ckan-mcp-server/security/advisories/GHSA-38f8-m897-jm7w\n",
   "aliases": "CVE-2026-76811\n",
   "assigner": "GitHub_M",
-  "epss": 0.3,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "246442ee-b42e-38b1-9483-63008b359c08",

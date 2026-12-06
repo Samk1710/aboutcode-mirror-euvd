@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:41 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/6192bc0a98ecd97723f3985f71ad3cf6ba0e67c5\nhttps://git.kernel.org/stable/c/6bb112f5d90a78461648e3bd89093ea299196be5\n",
-  "aliases": "CVE-2026-143416\n",
+  "aliases": "GHSA-vwmh-fxgh-vg7q\nCVE-2026-143416\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "0581daee-99ff-3d98-8319-ff1d040b6f5d",

@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:41:34 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/92bbe16fa31693144e199b2843fc46e0959a6712\nhttps://git.kernel.org/stable/c/a51779512fd1a8555f17a59f662de6b1a7db0692\nhttps://git.kernel.org/stable/c/fc28db21ba3f6d449fa93fe1ededa3ca90310f28\nhttps://git.kernel.org/stable/c/d3515092f1bff9cfb4d99ea82dcd4ac66f32f50d\n",
-  "aliases": "CVE-2026-143455\n",
+  "aliases": "CVE-2026-143455\nGHSA-4xmv-v258-jxx9\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "343962d0-0de4-3ab1-b4c7-17427c4b23ee",

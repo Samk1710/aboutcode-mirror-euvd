@@ -6,9 +6,9 @@
   "dateUpdated": "Dec 5, 2026, 1:20:38 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/27c110a6bed20c95eca16ddc7857e3002a58e68f\nhttps://git.kernel.org/stable/c/1f0575f4fc4f3b0c5da42bcbc87ca70ed545ef13\nhttps://git.kernel.org/stable/c/016f22d2268e02df705868110fe4e402b51bfffc\n",
-  "aliases": "CVE-2026-143413\n",
+  "aliases": "GHSA-fr94-q239-mw2m\nCVE-2026-143413\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "5523eaca-c096-36c5-bf83-46d431bef62b",
