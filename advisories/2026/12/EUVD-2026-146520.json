@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
   "references": "https://vuldb.com/vuln/450881\nhttps://vuldb.com/vuln/450881/cti\nhttps://vuldb.com/cve/CVE-2026-145858\nhttps://vuldb.com/submit/1090065\nhttps://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_mp\n",
-  "aliases": "CVE-2026-145858\n",
+  "aliases": "CVE-2026-145858\nGHSA-35fg-f3hj-vw5c\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 2.1,
   "enisaIdProduct": [
     {
       "id": "5dde9954-9635-3ea0-b860-6c1f72f3c0db",

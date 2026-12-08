@@ -3,15 +3,25 @@
   "enisaUuid": "9dff888a-8b30-3364-9d13-cb88b798eb75",
   "description": "The GSS-RPC layer in MIT Kerberos 5 (aka krb5) does not enforce size limits on XDR-decoded data, which allows remote authenticated users to cause a denial of service (memory exhaustion or excessive CPU consumption in kadmind) via crafted RPC requests that trigger unbounded memory allocations during XDR decoding.",
   "datePublished": "Nov 9, 2026, 7:08:05 PM",
-  "dateUpdated": "Dec 7, 2026, 4:24:49 AM",
+  "dateUpdated": "Dec 8, 2026, 12:05:49 AM",
   "baseScore": 6.5,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-  "references": "https://access.redhat.com/errata/RHSA-2026:102947\nhttps://access.redhat.com/errata/RHSA-2026:104755\nhttps://access.redhat.com/errata/RHSA-2026:104803\nhttps://access.redhat.com/errata/RHSA-2026:109200\nhttps://access.redhat.com/errata/RHSA-2026:109209\nhttps://access.redhat.com/errata/RHSA-2026:109232\nhttps://access.redhat.com/errata/RHSA-2026:97811\nhttps://access.redhat.com/errata/RHSA-2026:99624\nhttps://access.redhat.com/errata/RHSA-2026:99625\nhttps://access.redhat.com/errata/RHSA-2026:99715\nhttps://access.redhat.com/errata/RHSA-2026:99716\nhttps://access.redhat.com/security/cve/CVE-2026-112319\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2478684\n",
+  "references": "https://access.redhat.com/errata/RHSA-2026:102947\nhttps://access.redhat.com/errata/RHSA-2026:104755\nhttps://access.redhat.com/errata/RHSA-2026:104803\nhttps://access.redhat.com/errata/RHSA-2026:109200\nhttps://access.redhat.com/errata/RHSA-2026:109209\nhttps://access.redhat.com/errata/RHSA-2026:109219\nhttps://access.redhat.com/errata/RHSA-2026:109226\nhttps://access.redhat.com/errata/RHSA-2026:109227\nhttps://access.redhat.com/errata/RHSA-2026:109232\nhttps://access.redhat.com/errata/RHSA-2026:109363\nhttps://access.redhat.com/errata/RHSA-2026:109501\nhttps://access.redhat.com/errata/RHSA-2026:109647\nhttps://access.redhat.com/errata/RHSA-2026:97811\nhttps://access.redhat.com/errata/RHSA-2026:99624\nhttps://access.redhat.com/errata/RHSA-2026:99625\nhttps://access.redhat.com/errata/RHSA-2026:99715\nhttps://access.redhat.com/errata/RHSA-2026:99716\nhttps://access.redhat.com/security/cve/CVE-2026-112319\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2478684\n",
   "aliases": "CVE-2026-112319\nGHSA-c6m7-hx4w-rj9w\n",
   "assigner": "redhat",
-  "epss": 1.12,
+  "epss": 1.22,
   "enisaIdProduct": [
+    {
+      "id": "097483e6-7e61-3367-9e5d-86ff7b0c1aef",
+      "product": {
+        "name": "Red Hat OpenShift AI 3.5",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 1796654301"
+    },
     {
       "id": "0f6f39d2-cf42-333b-8f53-436ff09d26ee",
       "product": {
@@ -43,6 +53,16 @@
       "product_version": "patch: 1795506874"
     },
     {
+      "id": "3e9b0e96-fcbe-323b-a7bd-30792e7dcb04",
+      "product": {
+        "name": "Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.18.2-9.el8_4.5"
+    },
+    {
       "id": "55d6985f-8a7e-3dab-acc7-7e4916b097ed",
       "product": {
         "name": "Red Hat Hardened Images",
@@ -61,6 +81,16 @@
         }
       },
       "product_version": "patch: 1795506954"
+    },
+    {
+      "id": "86bd53c2-a131-3a35-aeb5-828ef525e7f6",
+      "product": {
+        "name": "Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.21.1-2.el9_4.6"
     },
     {
       "id": "8962a18a-ab24-3a4f-83ad-ce727182caec",
@@ -93,6 +123,16 @@
       "product_version": "patch: 0:1.18.2-16.el8_6.6"
     },
     {
+      "id": "95773f41-bc2f-3d3e-a170-71fe4f3c9168",
+      "product": {
+        "name": "Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.20.1-9.el9_2.7"
+    },
+    {
       "id": "9834bf81-8906-3dc9-be50-1ab2f4c412b7",
       "product": {
         "name": "Red Hat Enterprise Linux 8.8 Telecommunications Update Service",
@@ -101,6 +141,16 @@
         }
       },
       "product_version": "patch: 0:1.18.2-26.el8_8.7"
+    },
+    {
+      "id": "add93710-8226-3ff9-b72b-42513ed67985",
+      "product": {
+        "name": "Red Hat Enterprise Linux 9.6 Extended Update Support",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.21.1-8.el9_6.3"
     },
     {
       "id": "b3ed0fda-9e0c-3019-a93b-3a2f9f29a079",
@@ -143,6 +193,16 @@
       "product_version": "patch: 1795506877"
     },
     {
+      "id": "d0ee6988-fe10-3e96-94cb-57aeee4decbd",
+      "product": {
+        "name": "Red Hat Enterprise Linux 7 Extended Lifecycle Support",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.15.1-55.el7_9.6"
+    },
+    {
       "id": "e11f856b-72b8-3266-a93e-ea460c359c03",
       "product": {
         "name": "Red Hat Update Infrastructure 5",
@@ -171,6 +231,16 @@
         }
       },
       "product_version": "patch: 1795454666"
+    },
+    {
+      "id": "ea85d5e2-f26e-32f7-a38a-ec9abd95a0b0",
+      "product": {
+        "name": "Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support",
+        "vendor": {
+          "name": "Red Hat"
+        }
+      },
+      "product_version": "patch: 0:1.18.2-9.el8_4.5"
     },
     {
       "id": "ecb76f81-a54d-3982-a469-a2cac1b1d72a",

@@ -3,14 +3,14 @@
   "enisaUuid": "baf97af3-a7cc-3652-80ca-2623680ede16",
   "description": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey. Attackers can send a signature header lacking the '|' separator to skip secretKey, accessKey match, and timestamp checks, gaining the key owner's privileges, including administrator control.",
   "datePublished": "Dec 6, 2026, 6:29:21 PM",
-  "dateUpdated": "Dec 6, 2026, 6:29:21 PM",
+  "dateUpdated": "Dec 7, 2026, 3:49:55 PM",
   "baseScore": 9.2,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/metersphere/metersphere/blob/v3.6.10-lts/backend/services/system-setting/src/main/java/io/metersphere/system/security/ApiKeyHandler.java#L47-L56\nhttps://github.com/metersphere/metersphere/commit/aa51942bcc47af68d387f83a708c0c505c0bd2d8\nhttps://www.vulncheck.com/advisories/metersphere-3.6.4-lts-through-3.6.10-lts-authentication-bypass-via-apikeyhandler-getuser\n",
   "aliases": "GHSA-qx3f-4m5c-776r\nCVE-2026-145814\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "afb91a5e-6efd-3d2b-be2a-2801c810f6a0",

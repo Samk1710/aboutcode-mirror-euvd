@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/7953214d0b7a73fd421e12030659004df0768407\nhttps://git.kernel.org/stable/c/d4fef96cc2e0ec721ee72727044c38fb0fa0be11\nhttps://git.kernel.org/stable/c/ca44731a7009da1dbcdf1979438d1985d93331d1\n",
   "aliases": "GHSA-gpcc-c2wm-hmxw\nCVE-2026-143619\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "1dc8085e-34d2-379e-9316-d56703b2e2d1",

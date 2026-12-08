@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/cdd84de374d5c0221ab69a2b62a98aab0d5b9d90\nhttps://git.kernel.org/stable/c/430e38219f07d10039fcc0c6bdeae1c67120a32f\nhttps://git.kernel.org/stable/c/0eb9192a7e6a139702bac35d6857ccf1f626629c\nhttps://git.kernel.org/stable/c/807b09be9c8f234ce758bcf43101f34e0a036b83\n",
   "aliases": "GHSA-jhjv-pfxc-cvrm\nCVE-2026-143547\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "000cf76b-1e89-3d67-91e0-941ddfd70877",

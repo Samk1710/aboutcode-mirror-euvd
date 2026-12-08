@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/450825\nhttps://vuldb.com/vuln/450825/cti\nhttps://vuldb.com/cve/CVE-2026-145773\nhttps://vuldb.com/submit/1091121\nhttps://github.com/raysan5/raylib/issues/6406\nhttps://github.com/raysan5/raylib/pull/6407\nhttps://github.com/raysan5/raylib/\n",
   "aliases": "CVE-2026-145773\nGHSA-2vrr-w8qp-5jw7\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "c7eca935-ae40-339d-aa1c-59d683f70db0",

@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/fbaa4b7774bb079f004dd5d7cefb8ae946b69db9\nhttps://git.kernel.org/stable/c/804e9f713633e25d903690fa712d7dc995d370bf\nhttps://git.kernel.org/stable/c/9280128245612b30ca4a238daa6a777b0f4e583e\n",
   "aliases": "GHSA-9rmq-vj96-rx77\nCVE-2026-143468\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "28af1e19-3443-3420-a0f4-a871fd542621",

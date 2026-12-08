@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/adb6ff0017bc4d89c124f373e70bb3e288c0f914\nhttps://git.kernel.org/stable/c/80184a7381c11eae0103f0c432e2adf6a5fd476f\n",
   "aliases": "GHSA-vhqp-mvj5-8rw4\nCVE-2026-143700\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "1f2d7937-65c2-3c00-8bd6-ec1ef2c9692c",

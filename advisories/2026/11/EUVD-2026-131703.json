@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:107692\nhttps://access.redhat.com/errata/RHSA-2026:109201\nhttps://access.redhat.com/errata/RHSA-2026:109202\nhttps://access.redhat.com/security/cve/CVE-2026-133730\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2578196\n",
   "aliases": "CVE-2026-133730\nGHSA-3mpp-mm4m-mjv7\n",
   "assigner": "redhat",
-  "epss": 1.03,
+  "epss": 1.04,
   "enisaIdProduct": [
     {
       "id": "3b34aa17-e548-3822-bd60-6e06c700c595",

@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/b9e4b9b8e1ac956bfc4025d12c5c3b2ec0c46fe6\nhttps://git.kernel.org/stable/c/26e4ae717c76aa147e1c3e28bbab089133f6f169\nhttps://git.kernel.org/stable/c/e50436deae925d1b95b01936e2499428c4782a6a\n",
   "aliases": "GHSA-m976-hgm2-6fjw\nCVE-2026-143676\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "0a6f5599-adba-34bb-a0e0-0fd03c7dffdf",

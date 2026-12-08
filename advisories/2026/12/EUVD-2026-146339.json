@@ -3,12 +3,14 @@
   "enisaUuid": "9fbfc2b3-2cde-3e43-a418-6ad8acf8caad",
   "description": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00534664; Issue ID: MSV-9632.",
   "datePublished": "Dec 7, 2026, 2:09:18 AM",
-  "dateUpdated": "Dec 7, 2026, 2:09:18 AM",
-  "baseScore": 0.0,
+  "dateUpdated": "Dec 7, 2026, 3:43:45 PM",
+  "baseScore": 5.3,
+  "baseScoreVersion": "3.1",
+  "baseScoreVector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
   "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
   "aliases": "GHSA-jv62-x5hm-qgj4\nCVE-2026-68624\n",
   "assigner": "MediaTek",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "015eeea2-1ccd-3333-b6ae-30cd0b94b7ca",

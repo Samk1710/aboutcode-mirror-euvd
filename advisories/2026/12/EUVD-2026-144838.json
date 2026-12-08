@@ -10,7 +10,7 @@
   "references": "https://github.com/Teycir/memorial-cve\nhttps://github.com/metorial/metorial-platform/blob/981990d00bc1cdd249825a50760da1c4df65ae92/src/products/integrations/services/mcp-runtime/packages/oauth-utils/src/oauthUtils.ts#L209-L271\nhttps://github.com/metorial/metorial-platform/blob/981990d00bc1cdd249825a50760da1c4df65ae92/src/products/integrations/services/mcp-runtime/packages/oauth-utils/src/oauthUtils.ts#L162-L172\nhttps://github.com/metorial/metorial-platform/pull/1437\nhttps://github.com/metorial/metorial-platform/commit/8cfba7bfba4cd194de459e12d00e38e5fadcad0c\nhttps://github.com/metorial/metorial-platform\nhttps://www.vulncheck.com/advisories/metorial-platform-through-commit-1b5ff9b-egress-policy-bypass-via-oauth-token-refresh\n",
   "aliases": "CVE-2026-145357\nGHSA-8984-w8rh-2hx3\n",
   "assigner": "VulnCheck",
-  "epss": 0.55,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "8c70dfb2-a7db-30af-a843-dc4eb7aaf981",

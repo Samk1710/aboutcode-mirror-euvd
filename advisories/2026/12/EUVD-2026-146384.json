@@ -3,12 +3,14 @@
   "enisaUuid": "082ebdfb-202b-3c66-b3ab-614db1506160",
   "description": "In Bluetooth service, there is a possible permission bypass due to a missing permission check. This could lead to remote information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: ALPS11123001; Issue ID: MSV-8316.",
   "datePublished": "Dec 7, 2026, 2:10:29 AM",
-  "dateUpdated": "Dec 7, 2026, 2:10:29 AM",
-  "baseScore": 0.0,
+  "dateUpdated": "Dec 7, 2026, 3:28:41 PM",
+  "baseScore": 7.5,
+  "baseScoreVersion": "3.1",
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
   "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
   "aliases": "CVE-2026-68668\nGHSA-rm85-rg7r-q9xx\n",
   "assigner": "MediaTek",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "01afec26-3bd1-3a6b-9e71-a369d06846a4",

@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/2261f8a7f8af5f00ad846f25f9e88d326b8f728b\nhttps://git.kernel.org/stable/c/b9ed0b69ed847d948991e97e426a763f800fb9b4\nhttps://git.kernel.org/stable/c/2c517088d2ef5f9b17fcb2e44a296e36c5a91843\n",
   "aliases": "GHSA-66xr-p3p3-p24r\nCVE-2026-143699\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "13c3a61b-c7aa-31d2-b89d-06012a2728a2",

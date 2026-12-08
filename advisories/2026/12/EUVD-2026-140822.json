@@ -3,7 +3,7 @@
   "enisaUuid": "1843cf0f-c37a-3ef7-bfee-a51d0a6e5718",
   "description": "Out-of-bounds write in converting NAL units in libsmkvextractor.so prior to SMR Nov-2026 Release 1 allows local attackers to write out-of-bounds memory.",
   "datePublished": "Dec 2, 2026, 2:29:45 AM",
-  "dateUpdated": "Dec 2, 2026, 2:29:45 AM",
+  "dateUpdated": "Dec 7, 2026, 9:58:35 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",

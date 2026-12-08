@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/450823\nhttps://vuldb.com/vuln/450823/cti\nhttps://vuldb.com/cve/CVE-2026-145771\nhttps://vuldb.com/submit/1090064\nhttps://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlbasic5G\n",
   "aliases": "GHSA-pv4p-pvc8-hxq5\nCVE-2026-145771\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 2.62,
   "enisaIdProduct": [
     {
       "id": "04b1fe13-33d8-36ff-b785-6b73485eeb8b",

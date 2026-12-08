@@ -3,14 +3,14 @@
   "enisaUuid": "a10fb567-d072-3088-b0d7-2f0f317ada9b",
   "description": "A vulnerability was determined in the-open-agent OpenAgent up to 2.39.4/2.90.0/2.95.1. Affected by this issue is the function resolveDatabase of the file object/adapter.go of the component Database Adapter. This manipulation causes handling of exceptional conditions. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitation is known to be difficult. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance.",
   "datePublished": "Dec 7, 2026, 1:30:26 AM",
-  "dateUpdated": "Dec 7, 2026, 1:30:26 AM",
+  "dateUpdated": "Dec 7, 2026, 3:33:32 PM",
   "baseScore": 6.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/450848\nhttps://vuldb.com/vuln/450848/cti\nhttps://vuldb.com/cve/CVE-2026-145833\nhttps://vuldb.com/submit/1092206\nhttps://github.com/the-open-agent/openagent/pull/2496\nhttps://github.com/the-open-agent/openagent/\n",
   "aliases": "CVE-2026-145833\nGHSA-7jhh-pp99-r685\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "00c09cb1-ad24-3f93-afd2-b8c90c663ec3",

@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/d01859a9a2b85bbc8fe05dc3e6df280668bbfa4d\nhttps://git.kernel.org/stable/c/b44d06ccd5cf07aa66110421484c96e934893ae8\nhttps://git.kernel.org/stable/c/4e6d6243043ec93975fd43aa704d99e252e31f4a\nhttps://git.kernel.org/stable/c/edc9a730ad3c98662047a76db2d7f26ea4350b2e\n",
   "aliases": "GHSA-232g-jm4r-2crh\nCVE-2026-145920\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "523452d8-e177-3b63-976e-10a55fa4fa29",

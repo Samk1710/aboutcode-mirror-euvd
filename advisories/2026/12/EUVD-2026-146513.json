@@ -10,7 +10,7 @@
   "references": "https://github.com/chaterm/Chaterm/security/advisories/GHSA-8w3p-6chj-m67q\nhttps://github.com/chaterm/Chaterm/pull/2572\nhttps://github.com/chaterm/Chaterm/commit/2d5d594aaa4b7d131cbad7a2c561449ade526afd\nhttps://github.com/chaterm/Chaterm/blob/v0.12.3/src/main/plugin/pluginManager.ts#L113\nhttps://github.com/chaterm/Chaterm\nhttps://www.vulncheck.com/advisories/chaterm-0.7.1-before-0.12.4-path-traversal-via-plugin-installation\n",
   "aliases": "GHSA-22vj-jmw6-8jhq\nCVE-2026-146397\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "28b37336-c936-38a1-aced-5e95f553b2a6",

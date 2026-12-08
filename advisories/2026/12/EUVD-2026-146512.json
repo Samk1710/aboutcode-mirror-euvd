@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/450849\nhttps://vuldb.com/vuln/450849/cti\nhttps://vuldb.com/cve/CVE-2026-145834\nhttps://vuldb.com/submit/1093680\nhttps://www.tenda.com.cn/\n",
   "aliases": "CVE-2026-145834\nGHSA-fwv6-mxh6-r5jp\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "45d35843-692e-3e1e-b6d9-914be3c7eadd",

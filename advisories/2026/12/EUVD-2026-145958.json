@@ -10,7 +10,7 @@
   "references": "https://d7e.ad/p/redstar-os.html\nhttps://www.vulncheck.com/advisories/red-star-os-3.0-local-privilege-escalation-via-securityd-socket\n",
   "aliases": "GHSA-cpgp-8hvm-mfgw\nCVE-2026-145824\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "2f4d2dad-89bf-3644-af2e-5b70c8ed93ff",

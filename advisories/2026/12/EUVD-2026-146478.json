@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/c3b10664c70ae0f6f4c3f0222d48409a62cbba01\nhttps://git.kernel.org/stable/c/fa1c0f103fd68558613d3df76e222463c6e4fc37\n",
   "aliases": "CVE-2026-143782\nGHSA-xpwm-q339-rvwm\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "318d0962-44f3-31c5-bd31-c0098e461fc9",

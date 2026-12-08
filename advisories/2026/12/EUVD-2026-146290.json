@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/270bb8c3f413ef1aee3cee268583569a6d59491f\nhttps://git.kernel.org/stable/c/fb69065c3ad3699cded500f51b1d60954107aca9\nhttps://git.kernel.org/stable/c/20267b6492234ce3557a0bc4db6b25d3cc888b23\nhttps://git.kernel.org/stable/c/348597b22005a8f20d267cdcc503a41dcc658acf\n",
   "aliases": "GHSA-gv3c-mwjv-2mx7\nCVE-2026-143761\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "00793150-bef6-3215-8227-d2fd4e276ac3",

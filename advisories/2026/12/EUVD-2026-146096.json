@@ -8,7 +8,7 @@
   "references": "https://git.kernel.org/stable/c/cb9136be1ccb2491d90f527199b0b3c027948ad6\nhttps://git.kernel.org/stable/c/0495be6a43a88d26125326e49cf7e9370d6c8f29\nhttps://git.kernel.org/stable/c/4f9280c8db69bc807c6c6c616f1b9853ca9144c7\n",
   "aliases": "GHSA-xmrh-phwm-7j2g\nCVE-2026-143628\n",
   "assigner": "Linux",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "08a928c3-eb96-3abc-a7ad-70b518b9fcd1",
