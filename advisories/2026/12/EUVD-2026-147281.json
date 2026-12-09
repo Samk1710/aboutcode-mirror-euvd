@@ -10,7 +10,7 @@
   "references": "https://me.sap.com/notes/3804938\nhttps://url.sap/sapsecuritypatchday\n",
   "aliases": "GHSA-pmmp-3qhp-5q86\nCVE-2026-120172\n",
   "assigner": "sap",
-  "epss": 0.0,
+  "epss": 1.08,
   "enisaIdProduct": [
     {
       "id": "9a4c1a27-ebff-34fc-9070-0091a540b176",

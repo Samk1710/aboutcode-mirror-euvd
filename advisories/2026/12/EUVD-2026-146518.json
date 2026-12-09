@@ -10,7 +10,7 @@
   "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
   "aliases": "CVE-2026-68594\nGHSA-2whx-mqx9-476q\n",
   "assigner": "MediaTek",
-  "epss": 0.39,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "03161d94-bfa9-3b89-8cd1-a1563d403a19",

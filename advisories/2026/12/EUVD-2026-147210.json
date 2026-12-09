@@ -10,7 +10,7 @@
   "references": "https://github.com/payloadcms/payload/security/advisories/GHSA-2qw6-cm49-277x\nhttps://github.com/payloadcms/payload/pull/17867\nhttps://github.com/payloadcms/payload/commit/4379bf044b4f5fee37172b4067db48b70d500b6a\nhttps://github.com/payloadcms/payload/pull/17768\nhttps://github.com/payloadcms/payload/commit/a872aad1a3112a78b97a28d8d449d5daf38a11bf\nhttps://github.com/payloadcms/payload/releases/tag/v3.89.0\nhttps://github.com/payloadcms/payload\n",
   "aliases": "CVE-2026-144465\nGHSA-ffmq-6xwg-fjwr\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "92fac7d2-114c-3269-b22d-c5c1d13e5456",

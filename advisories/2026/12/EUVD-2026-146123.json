@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/317dab6ac8d0dfd2e1c99f6b565a44713f10d8fb\nhttps://git.kernel.org/stable/c/566ed98e48be75a76eea34745815a51ba36687a8\n",
   "aliases": "GHSA-jrpc-9wvg-qjfj\nCVE-2026-143655\n",
   "assigner": "Linux",
-  "epss": 0.16,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "2e3f680b-034f-3868-91f8-51aecd59b0d0",

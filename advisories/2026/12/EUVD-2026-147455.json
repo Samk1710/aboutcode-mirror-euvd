@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-196/index.html\n",
-  "aliases": "CVE-2026-107482\n",
+  "aliases": "GHSA-pf6q-32q7-jf3c\nCVE-2026-107482\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "a86aa02b-e4d8-336a-a07c-f5568436d58c",

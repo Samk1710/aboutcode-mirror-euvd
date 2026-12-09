@@ -10,7 +10,7 @@
   "references": "https://github.com/team-alembic/ash_authentication/security/advisories/GHSA-7mpj-h8p2-6hxf\nhttps://cna.erlef.org/cves/CVE-2026-140445.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-140445\nhttps://github.com/team-alembic/ash_authentication/commit/6e7a880698614887527a87df206b4eb0c0fbd8c1\nhttps://github.com/team-alembic/ash_authentication/commit/80d79e387f1de0b1a4f343793e77392bf53ccf66\n",
   "aliases": "CVE-2026-140445\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "0fa310fd-ef69-31cb-85b0-f0b38b69eeba",

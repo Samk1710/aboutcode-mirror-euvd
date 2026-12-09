@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1104/index.html\n",
-  "aliases": "CVE-2026-106643\n",
+  "aliases": "CVE-2026-106643\nGHSA-vfww-3w66-gx9p\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 1.2,
   "enisaIdProduct": [
     {
       "id": "34815abd-75c0-3b71-a01a-ccc5c29dc389",

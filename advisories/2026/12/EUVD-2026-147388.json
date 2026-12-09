@@ -10,7 +10,7 @@
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1112/index.html\n",
   "aliases": "GHSA-fw8r-x5j7-82v9\nCVE-2026-129597\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "0b109757-ea34-33b7-99a8-a9f292cdf016",

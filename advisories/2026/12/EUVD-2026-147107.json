@@ -10,7 +10,7 @@
   "references": "https://source.android.com/docs/security/bulletin/pixel/2026/2026-12-01\n",
   "aliases": "GHSA-frx2-6vv7-jfp3\nCVE-2026-95406\n",
   "assigner": "Google_Devices",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "643dbfd0-b8e6-3117-a9e2-4d45a0b1cef5",

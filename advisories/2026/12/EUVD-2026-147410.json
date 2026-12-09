@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L",
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-197/index.html\n",
-  "aliases": "CVE-2026-121789\n",
+  "aliases": "GHSA-4q6w-52vv-4gfr\nCVE-2026-121789\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "38875925-daa7-380f-a30b-1825cd53bf42",

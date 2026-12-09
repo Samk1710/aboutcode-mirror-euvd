@@ -10,7 +10,7 @@
   "references": "https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f\nhttps://github.com/form-data/form-data/compare/v4.0.6...v4.0.7\nhttps://github.com/form-data/form-data/compare/v3.0.5...v3.0.6\nhttps://github.com/form-data/form-data/compare/v2.5.6...v2.5.7\nhttps://github.com/form-data/form-data/security/advisories/GHSA-hmw2-7cc7-3qxx\n",
   "aliases": "CVE-2026-145492\nGHSA-rwww-8p95-xc5h\n",
   "assigner": "VulnCheck",
-  "epss": 0.39,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "208b2732-9b3b-32c7-91a7-41b23042e3b6",

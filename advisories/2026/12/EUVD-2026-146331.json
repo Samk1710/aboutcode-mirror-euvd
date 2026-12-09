@@ -10,7 +10,7 @@
   "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
   "aliases": "GHSA-32vr-x633-87jf\nCVE-2026-68616\n",
   "assigner": "MediaTek",
-  "epss": 0.39,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "0463f8cc-8309-30c0-be6c-1be948926d5a",

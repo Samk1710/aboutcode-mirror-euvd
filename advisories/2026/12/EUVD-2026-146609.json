@@ -10,7 +10,7 @@
   "references": "https://www.twcert.org.tw/tw/cp-132-11515-6de3d-1.html\nhttps://www.twcert.org.tw/en/cp-139-11516-3856d-2.html\nhttps://www.chtsecurity.com/news/90cf23cd-69e8-4d16-95b8-3466df5ee9ba\nhttps://www.chtsecurity.com/news/9309fd9c-27f7-44cb-b639-69d3fdadf03d\n",
   "aliases": "GHSA-8mgw-mmpw-8j7r\nCVE-2026-146463\n",
   "assigner": "twcert",
-  "epss": 0.88,
+  "epss": 1.33,
   "enisaIdProduct": [
     {
       "id": "496f97b1-27c7-3767-a2ac-b82f5123399e",

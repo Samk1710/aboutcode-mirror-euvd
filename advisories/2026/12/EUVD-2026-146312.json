@@ -10,7 +10,7 @@
   "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
   "aliases": "GHSA-hvpw-8pmg-2mf6\nCVE-2026-68597\n",
   "assigner": "MediaTek",
-  "epss": 0.32,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "11784f3b-dce1-3c57-8605-8ef1952acfe2",

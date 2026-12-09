@@ -10,7 +10,7 @@
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html\n",
   "aliases": "GHSA-r54f-xmr2-69cp\nCVE-2026-129569\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "67375201-ab96-3d3c-9edf-dec159f4666b",

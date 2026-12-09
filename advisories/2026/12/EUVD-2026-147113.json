@@ -10,7 +10,7 @@
   "references": "https://support.hp.com/us-en/document/ish_16099032-16099060-16/hpsbpi04172\n",
   "aliases": "CVE-2026-123982\nGHSA-pf63-qj8g-7fgv\n",
   "assigner": "hp",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "fecaf2d6-4125-36ce-ad9c-ce986e125a35",

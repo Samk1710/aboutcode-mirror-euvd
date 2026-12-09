@@ -10,7 +10,7 @@
   "references": "https://mattermost.com/security-updates\n",
   "aliases": "CVE-2026-115279\nGHSA-xxg2-52qf-xf44\n",
   "assigner": "Mattermost",
-  "epss": 0.0,
+  "epss": 0.97,
   "enisaIdProduct": [
     {
       "id": "2c421816-80f7-3805-98ed-6cd50b29c5ae",

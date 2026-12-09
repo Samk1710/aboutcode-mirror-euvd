@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/R:U/RE:L/U:Green",
   "references": "https://www.qt.io/security-advisories?search=CVE-2026-120973\nhttps://codereview.qt-project.org/c/qt/qtconnectivity/+/779128\n",
-  "aliases": "CVE-2026-120973\n",
+  "aliases": "GHSA-8462-qgf4-vwh3\nCVE-2026-120973\n",
   "assigner": "Qt",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "45817b40-89a4-3787-b78f-1efabf7757bf",

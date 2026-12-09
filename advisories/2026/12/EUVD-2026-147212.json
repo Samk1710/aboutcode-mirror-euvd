@@ -10,7 +10,7 @@
   "references": "https://github.com/coturn/coturn/commit/59d62de44f8e5af738d6006a8ce664f7c51f39bb\nhttps://github.com/coturn/coturn/pull/2085\nhttps://github.com/coturn/coturn/releases/tag/4.19.0\n",
   "aliases": "CVE-2026-146839\nGHSA-j6h4-gfw4-pq4j\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "d826c0f2-bd6f-3251-bb03-3f74488f40e4",

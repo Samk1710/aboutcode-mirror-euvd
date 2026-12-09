@@ -10,7 +10,7 @@
   "references": "https://www.progress.com/network-monitoring\nhttps://docs.progress.com/bundle/whatsupgold-release-notes-26-1/page/WhatsUp-Gold-2026.1-Release-Notes.html\nhttps://community.progress.com/s/article/WhatsUp-Gold-Security-Bulletin-December-2026\n",
   "aliases": "GHSA-qvrw-rf3m-cv39\nCVE-2026-124048\n",
   "assigner": "ProgressSoftware",
-  "epss": 0.0,
+  "epss": 1.64,
   "enisaIdProduct": [
     {
       "id": "7d10e3e4-c4ad-320c-9e72-ce8eb8c0c7ce",

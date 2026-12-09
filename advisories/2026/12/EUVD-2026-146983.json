@@ -10,7 +10,7 @@
   "references": "https://source.android.com/docs/security/bulletin/2026/2026-12-01\n",
   "aliases": "CVE-2026-59055\nGHSA-4898-57r3-5cg5\n",
   "assigner": "google_android",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "251106b4-9b48-30b2-8086-471fb0c4bf93",

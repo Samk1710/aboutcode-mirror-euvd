@@ -10,7 +10,7 @@
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1140/index.html\n",
   "aliases": "GHSA-27ch-gxv5-wjph\nCVE-2026-129593\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "b067500c-2743-3e82-8830-34fb71de82d6",

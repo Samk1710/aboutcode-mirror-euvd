@@ -3,14 +3,14 @@
   "enisaUuid": "92ad9730-fab4-35f7-afe7-e8f0c290ad63",
   "description": "HP has identified and remediated multiple externally reported vulnerabilities within HPLIP. The findings affect several software components that could potentially enable elevation of privilege, buffer overflow, and denial of service.",
   "datePublished": "Dec 7, 2026, 8:28:55 PM",
-  "dateUpdated": "Dec 8, 2026, 4:56:39 AM",
+  "dateUpdated": "Dec 8, 2026, 12:06:51 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
   "references": "https://support.hp.com/us-en/document/ish_16099032-16099060-16/hpsbpi04172\n",
   "aliases": "GHSA-r246-9hr3-f7m9\nCVE-2026-123978\n",
   "assigner": "hp",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "dd306f72-8838-30c7-adfb-8d74664afb00",

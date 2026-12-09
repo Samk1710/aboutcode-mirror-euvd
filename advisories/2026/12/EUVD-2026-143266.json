@@ -10,7 +10,7 @@
   "references": "https://github.com/SigNoz/signoz-mcp-server/security/advisories/GHSA-rhr9-6wcm-f9cj\nhttps://github.com/SigNoz/signoz-mcp-server/commit/5ce6cdd42caca5a4584e51b11bd9fdd1672bc9e7\nhttps://github.com/SigNoz/signoz-mcp-server/commit/4dedc209ec0c762bdfb864987718eaea292c6df4\nhttps://github.com/SigNoz/signoz-mcp-server/releases/tag/v0.18.0\nhttps://www.vulncheck.com/advisories/signoz-signoz-mcp-server-before-0.18.0-api-key-disclosure-via-x-signoz-url-header\n",
   "aliases": "CVE-2026-143959\n",
   "assigner": "VulnCheck",
-  "epss": 0.51,
+  "epss": 0.83,
   "enisaIdProduct": [
     {
       "id": "b55f6958-24f9-315d-91d1-92d67a02d134",

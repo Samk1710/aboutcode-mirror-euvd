@@ -10,7 +10,7 @@
   "references": "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1110/index.html\n",
   "aliases": "GHSA-x298-2mq5-6226\nCVE-2026-107473\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "2fce1bf9-ff81-397f-adea-9ee1eccdd6f8",

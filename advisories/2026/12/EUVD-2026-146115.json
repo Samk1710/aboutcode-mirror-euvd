@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/16b4979b346545d9531072a897df64f6437b7c64\nhttps://git.kernel.org/stable/c/0ca316d0f9ed79ed44a01c6422c44c7f76c26b5a\nhttps://git.kernel.org/stable/c/c7f095ca9a985d7c0ce01736842ede5b4cadfbdf\nhttps://git.kernel.org/stable/c/8cd5429d429eced2441173b3306f7e137a4dc31f\n",
   "aliases": "GHSA-hhrx-666j-hccp\nCVE-2026-143647\n",
   "assigner": "Linux",
-  "epss": 0.17,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "0181b905-abb8-3c06-a268-2da6673fc00e",

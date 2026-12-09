@@ -10,7 +10,7 @@
   "references": "https://me.sap.com/notes/3801685\nhttps://url.sap/sapsecuritypatchday\n",
   "aliases": "CVE-2026-89109\nGHSA-7cwf-6fpp-8356\n",
   "assigner": "sap",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "0a4130ae-1e5a-381a-ae4f-d3f17828e2fd",

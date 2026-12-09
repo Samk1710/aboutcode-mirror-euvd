@@ -10,7 +10,7 @@
   "references": "https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-x65h-fjwj-889r\nhttps://github.com/stormkit-io/stormkit-io/commit/3e2257920ad06cc23b3b3db94f7ee93c0f280ee8\nhttps://github.com/stormkit-io/stormkit-io/releases/tag/v2026.12.07.1\nhttps://github.com/stormkit-io/stormkit-io/blob/v2026.12.05.1/src/ce/api/app/deploy/deployhandlers/handler_deploy_start.go#L139\nhttps://github.com/stormkit-io/stormkit-io\nhttps://www.vulncheck.com/advisories/stormkit-before-2026.12.07.1-path-traversal-via-redirectsfile-and-headersfile-settings\n",
   "aliases": "GHSA-7x2q-475r-7vxc\nCVE-2026-146835\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "511b599a-a707-3916-afad-4c1467d49abf",

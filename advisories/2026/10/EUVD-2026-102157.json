@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:109836\nhttps://access.redhat.com/errata/RHSA-2026:68695\nhttps://access.redhat.com/errata/RHSA-2026:87120\nhttps://access.redhat.com/errata/RHSA-2026:87124\nhttps://access.redhat.com/security/cve/CVE-2026-92982\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2522227\n",
   "aliases": "GHSA-38c7-8hx4-q72m\nCVE-2026-92982\n",
   "assigner": "redhat",
-  "epss": 0.58,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "19212cab-36c7-3fb5-a3cd-472c9cdfc7c8",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-c5mm-c94g-vcg5\nhttps://cna.erlef.org/cves/CVE-2026-141127.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-141127\nhttps://github.com/ash-project/ash/commit/726c6c3f0f029e884ec040e67eb37264d60370c7\nhttps://github.com/ash-project/ash/commit/a5c65f195c4539b53613c92366a7659815283208\n",
   "aliases": "CVE-2026-141127\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "24c8a8a9-9d4a-35ca-957e-c84251d4d502",

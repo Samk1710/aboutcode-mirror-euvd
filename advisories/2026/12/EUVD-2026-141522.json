@@ -10,7 +10,7 @@
   "references": "https://github.com/101arrowz/fflate/blob/v0.8.3/src/index.ts#L3826-L3840\nhttps://github.com/101arrowz/fflate/blob/v0.8.3/src/index.ts#L3762-L3776\nhttps://www.vulncheck.com/advisories/fflate-through-0.8.3-denial-of-service-via-zip64-central-directory-entry-count\nhttps://github.com/101arrowz/fflate/issues/320\nhttps://github.com/101arrowz/fflate/commit/245cee4e9e9b0efcdb90eba19cf0062a685d840d\nhttps://github.com/101arrowz/fflate/releases/tag/v0.8.4\n",
   "aliases": "GHSA-x98h-6g6q-7pp7\nCVE-2026-142183\n",
   "assigner": "VulnCheck",
-  "epss": 0.76,
+  "epss": 0.85,
   "enisaIdProduct": [
     {
       "id": "4467f5b9-61d2-311f-9f96-f8da2be16753",

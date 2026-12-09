@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:109883\nhttps://access.redhat.com/errata/RHSA-2026:109885\nhttps://access.redhat.com/errata/RHSA-2026:109887\nhttps://access.redhat.com/errata/RHSA-2026:109890\nhttps://access.redhat.com/errata/RHSA-2026:109967\nhttps://access.redhat.com/security/cve/CVE-2026-115486\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2556267\n",
   "aliases": "GHSA-9f4r-jjqf-4v98\nCVE-2026-115486\n",
   "assigner": "redhat",
-  "epss": 0.21,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "3025edba-4b81-346d-884d-e0ad8947430d",

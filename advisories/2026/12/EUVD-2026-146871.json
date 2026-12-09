@@ -10,7 +10,7 @@
   "references": "https://nvd.nist.gov/vuln/detail/CVE-2026-65152\nhttps://www.cve.org/CVERecord?id=CVE-2026-65152\nhttps://github.com/NVIDIA/product-security/tree/main/2026/5950\n",
   "aliases": "CVE-2026-65152\nGHSA-mxj5-jq87-j8q5\n",
   "assigner": "nvidia",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "0c8c0aa0-9d97-3c52-afe6-215904538342",

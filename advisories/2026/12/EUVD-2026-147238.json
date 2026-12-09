@@ -10,7 +10,7 @@
   "references": "https://github.com/team-alembic/ash_authentication/security/advisories/GHSA-w35m-cw7f-6fpm\nhttps://cna.erlef.org/cves/CVE-2026-142372.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-142372\nhttps://github.com/team-alembic/ash_authentication/commit/42edcd8ebb13fafbb168f12591d7518ce0611fec\nhttps://github.com/team-alembic/ash_authentication/commit/64530644f9b37ebb76ca14aeb83a77597a0034b7\nhttps://github.com/team-alembic/ash_authentication/commit/45cc8b28eddfdf83d497f9687594db7bf48df7e5\nhttps://github.com/team-alembic/ash_authentication/commit/4ba76de9875517d406e323e18b2038c98593ec5f\n",
   "aliases": "CVE-2026-142372\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 1.0,
   "enisaIdProduct": [
     {
       "id": "243dbe6b-67ab-3188-91c6-f7188dd539b1",

@@ -10,7 +10,7 @@
   "references": "https://www.twcert.org.tw/tw/cp-132-11515-6de3d-1.html\nhttps://www.twcert.org.tw/en/cp-139-11516-3856d-2.html\nhttps://www.chtsecurity.com/news/26fb9a03-2aaf-4a20-9312-b0b123c6a4f7\nhttps://www.chtsecurity.com/news/cb3bbbee-3a6e-41d9-a55a-017d7e5c1d08\n",
   "aliases": "GHSA-f5pp-wjfq-5q6m\nCVE-2026-146462\n",
   "assigner": "twcert",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "4a270520-c420-376e-bd82-2813625fbcb2",
