@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-142511\n",
   "aliases": "GHSA-c229-gjfh-cx7w\nCVE-2026-142511\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 1.38,
   "enisaIdProduct": [
     {
       "id": "32980a46-72bc-32bf-a1e1-8eea4bb8d33c",

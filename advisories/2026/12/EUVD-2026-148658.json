@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353\n",
   "aliases": "GHSA-r5g2-pq4g-4p8m\nCVE-2026-135353\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 5.59,
   "enisaIdProduct": [
     {
       "id": "25c3daf7-e720-3972-b366-975bd2d23880",

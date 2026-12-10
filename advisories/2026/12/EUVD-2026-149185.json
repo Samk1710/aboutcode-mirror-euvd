@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130095\n",
   "aliases": "CVE-2026-130095\nGHSA-27x4-p8mj-3ph9\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.0,
   "enisaIdProduct": [
     {
       "id": "29391544-b998-3496-a0e0-be83dac40801",

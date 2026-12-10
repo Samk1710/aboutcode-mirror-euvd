@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/452380\nhttps://vuldb.com/vuln/452380/cti\nhttps://vuldb.com/cve/CVE-2026-147537\nhttps://vuldb.com/submit/1099261\nhttps://github.com/fesiong/anqicms/issues/93\nhttps://github.com/fesiong/anqicms/commit/794822200ab4ed84c6930e5267c3c31ee8383837\nhttps://github.com/fesiong/anqicms/releases/tag/v3.8.5\n",
   "aliases": "CVE-2026-147537\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "1cba618e-56fc-3daf-8f15-6f1bc4c158ed",

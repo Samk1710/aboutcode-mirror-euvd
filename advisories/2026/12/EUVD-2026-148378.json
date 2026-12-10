@@ -3,14 +3,14 @@
   "enisaUuid": "93a294b8-a227-3277-a733-394e7a59519a",
   "description": "OpenC3 COSMOS before 7.4.0 contains a path traversal vulnerability in Secrets#setup that allows administrators to read arbitrary files by supplying unrestricted paths in SECRET FILE directives. Attackers able to install plugins can specify absolute or '..' paths to load database credentials, SSH keys, and cloud tokens into the secret store.",
   "datePublished": "Dec 8, 2026, 4:50:42 PM",
-  "dateUpdated": "Dec 8, 2026, 4:50:42 PM",
+  "dateUpdated": "Dec 9, 2026, 3:59:57 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/OpenC3/cosmos/security/advisories/GHSA-9h5j-4cqq-pvhq\nhttps://github.com/OpenC3/cosmos/commit/b60e8a98e5def408d34ae469d6cccf8f62e622e6\nhttps://github.com/OpenC3/cosmos/blob/v7.3.0/openc3/lib/openc3/utilities/secrets.rb#L50-L58\nhttps://github.com/OpenC3/cosmos/releases/tag/v7.4.0\nhttps://www.vulncheck.com/advisories/openc3-cosmos-before-7.4.0-path-traversal-via-secret-file-directive\n",
   "aliases": "GHSA-6cm3-4cph-2j7w\nCVE-2026-147526\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.87,
   "enisaIdProduct": [
     {
       "id": "a0baa706-abe9-3c09-a593-04174e4b8ac9",

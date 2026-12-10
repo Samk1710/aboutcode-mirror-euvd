@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121666\n",
   "aliases": "GHSA-h2hw-pqgh-2cq4\nCVE-2026-121666\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.19,
   "enisaIdProduct": [
     {
       "id": "4e0a2ff9-fd3d-3e8b-a574-82c136e1a34c",

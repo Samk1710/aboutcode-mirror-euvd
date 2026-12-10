@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119926\n",
   "aliases": "CVE-2026-119926\nGHSA-xfj9-jfmc-2p78\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.24,
   "enisaIdProduct": [
     {
       "id": "36a14698-f16f-3dd6-bd53-f40d15fe46c4",

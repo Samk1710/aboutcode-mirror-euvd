@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:110688\nhttps://access.redhat.com/errata/RHSA-2026:110690\nhttps://access.redhat.com/errata/RHSA-2026:110820\nhttps://access.redhat.com/security/cve/CVE-2026-133842\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2585329\nhttps://github.com/flatpak/flatpak/commit/a21a102e10d63da3251421b17a60b977e6c4b5c8\nhttps://github.com/flatpak/flatpak/commit/d087606b9a041f3b0debe44a9b9c3beab28b6e6c\nhttps://github.com/flatpak/flatpak/releases/tag/1.18.6\nhttps://github.com/flatpak/flatpak/security/advisories/GHSA-p4mw-6jfq-r82r\nhttps://www.openwall.com/lists/oss-security/2026/11/24/15\n",
   "aliases": "CVE-2026-133842\n",
   "assigner": "redhat",
-  "epss": 0.28,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "20f28f3b-3324-3c19-a13b-6e8ea4330be9",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122487\n",
   "aliases": "CVE-2026-122487\nGHSA-v58h-g6r4-2xx3\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "000e563c-a3ce-3ce2-8b46-1af48dba5fba",

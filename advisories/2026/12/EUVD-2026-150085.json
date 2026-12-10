@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html\n",
   "aliases": "GHSA-gp89-g8m3-fpq4\nCVE-2026-141475\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 1.82,
   "enisaIdProduct": [
     {
       "id": "97531de5-a532-326f-9091-acb2ecfeaf7b",

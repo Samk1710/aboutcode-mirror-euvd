@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122285\n",
   "aliases": "GHSA-m74m-x8rh-jm4f\nCVE-2026-122285\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.39,
   "enisaIdProduct": [
     {
       "id": "08c161f4-b41a-3cc3-b6f6-3b2c302943d6",

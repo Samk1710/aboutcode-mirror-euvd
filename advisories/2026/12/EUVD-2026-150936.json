@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/452407\nhttps://vuldb.com/vuln/452407/cti\nhttps://vuldb.com/cve/CVE-2026-147566\nhttps://vuldb.com/submit/1099388\nhttps://www.tenda.com.cn/\n",
   "aliases": "CVE-2026-147566\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "556ff4de-1360-3229-a243-0c64aec23ec2",

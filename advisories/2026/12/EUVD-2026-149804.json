@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118121\n",
   "aliases": "CVE-2026-118121\nGHSA-8x2m-85xv-p3rv\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "0c150cf6-e97e-3f92-9dc0-eb41f2186081",

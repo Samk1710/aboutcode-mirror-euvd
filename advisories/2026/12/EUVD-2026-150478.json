@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
   "references": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html\nhttps://issues.chromium.org/issues/579287132\n",
-  "aliases": "CVE-2026-141727\n",
+  "aliases": "CVE-2026-141727\nGHSA-p25w-h62r-5qvm\n",
   "assigner": "Chrome",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "aa91c9b9-4654-3a67-9c70-e970895b50f6",

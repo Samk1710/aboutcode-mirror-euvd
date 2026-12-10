@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html\n",
   "aliases": "CVE-2026-141501\nGHSA-6w49-hh9x-gf2q\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 1.63,
   "enisaIdProduct": [
     {
       "id": "9cf233de-9640-33bf-896d-aecb4100e9d5",

@@ -10,7 +10,7 @@
   "references": "https://www.twcert.org.tw/en/cp-139-11533-b1651-2.html\nhttps://www.twcert.org.tw/tw/cp-132-11532-0b727-1.html\n",
   "aliases": "CVE-2026-148140\n",
   "assigner": "twcert",
-  "epss": 0.0,
+  "epss": 1.45,
   "enisaIdProduct": [
     {
       "id": "b0a15800-1aa3-3543-8b2a-c381080d4bda",

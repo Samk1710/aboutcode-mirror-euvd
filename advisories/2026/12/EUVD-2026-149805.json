@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118284\n",
   "aliases": "CVE-2026-118284\nGHSA-6gx3-h256-j755\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "0fd650bd-2238-318d-976f-ece16bd5acb0",

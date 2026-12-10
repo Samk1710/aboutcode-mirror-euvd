@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122490\n",
   "aliases": "CVE-2026-122490\nGHSA-x825-5vc6-qqg3\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "0442fe3f-ab99-3ea4-a5ef-dd5eef204087",

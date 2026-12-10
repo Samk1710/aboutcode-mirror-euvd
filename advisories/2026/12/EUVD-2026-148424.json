@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-129106\n",
   "aliases": "CVE-2026-129106\nGHSA-gh5j-q98w-5m4r\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "960deaef-755e-3965-b399-bcada1274989",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458\n",
   "aliases": "GHSA-8529-4w2g-2c63\nCVE-2026-109458\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "12d9006c-4174-3941-b62b-b4d78c521a21",

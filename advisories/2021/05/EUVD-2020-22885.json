@@ -10,7 +10,7 @@
   "references": "https://support2.windriver.com/index.php?page=security-notices\nhttps://support2.windriver.com/index.php?page=cve&on=view&id=CVE-2020-35198\nhttps://www.oracle.com/security-alerts/cpuapr2022.html\n",
   "aliases": "GHSA-jv4r-hc9x-r99x\nCVE-2020-35198\n",
   "assigner": "mitre",
-  "epss": 1.85,
+  "epss": 1.47,
   "enisaIdProduct": [
     {
       "id": "ac229884-c0fb-35de-834d-6dda6e3a5108",

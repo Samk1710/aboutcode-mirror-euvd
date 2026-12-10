@@ -10,7 +10,7 @@
   "references": "https://consumer.huawei.com/cn/support/bulletinlaptops/2026/12/\n",
   "aliases": "CVE-2026-119009\nGHSA-29mp-fj2q-h83f\n",
   "assigner": "huawei",
-  "epss": 0.39,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "55cd33ee-3f29-3147-a8f8-020eb561b431",

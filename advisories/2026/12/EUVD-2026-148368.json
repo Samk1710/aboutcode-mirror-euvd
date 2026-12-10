@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/incopy/apsb26-177.html\n",
   "aliases": "GHSA-4chw-2xp7-42hp\nCVE-2026-130532\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "27533571-9ec3-317f-ae28-88c5951ca18d",

@@ -10,7 +10,7 @@
   "references": "https://github.com/advisories/GHSA-2xxx-fhc8-9qvq\nhttps://cna.erlef.org/cves/CVE-2026-144747.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-144747\nhttps://github.com/elixir-ecto/ecto/commit/5222d528879c2671daa7230f275bed3818a51278\nhttps://github.com/elixir-mongo/mongodb_ecto/blob/6e114c064bd39b5acd5c17f92979ba9313257cf2/lib/mongo_ecto/normalized_query.ex#L1022-L1037\nhttps://www.mongodb.com/docs/manual/tutorial/query-for-null-fields/\nhttps://github.com/elixir-mongo/mongodb_ecto/commit/920ea41cf4b7d3c7f32a6619a3407ff208e005ac\n",
   "aliases": "CVE-2026-144747\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.75,
   "enisaIdProduct": [
     {
       "id": "309ff51b-9a98-3ffc-9e04-47d6712769a2",

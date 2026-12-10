@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/452371\nhttps://vuldb.com/vuln/452371/cti\nhttps://vuldb.com/cve/CVE-2026-147529\nhttps://vuldb.com/submit/1099191\nhttps://github.com/Nuyoah-Yc/Submit/issues/1\nhttps://itsourcecode.com/\n",
   "aliases": "CVE-2026-147529\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "b959ffc3-bdb8-30e6-9a4d-8fcd9f4ec8aa",

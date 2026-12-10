@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122206\n",
   "aliases": "GHSA-mvgp-hgx3-c269\nCVE-2026-122206\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "39b1327d-57ce-3ec6-8056-d61d60490a29",

@@ -10,7 +10,7 @@
   "references": "https://bugzilla.mozilla.org/show_bug.cgi?id=1873784\nhttps://www.mozilla.org/security/advisories/mfsa2026-136/\nhttps://www.mozilla.org/security/advisories/mfsa2026-138/\nhttps://www.mozilla.org/security/advisories/mfsa2026-140/\nhttps://www.mozilla.org/security/advisories/mfsa2026-141/\n",
   "aliases": "GHSA-qhq7-rf6w-vx93\nCVE-2026-147087\n",
   "assigner": "mozilla",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118158\n",
   "aliases": "CVE-2026-118158\nGHSA-43hw-vr6p-x753\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 5.54,
   "enisaIdProduct": [
     {
       "id": "7087927d-80a7-3a02-916b-ccf661ff3861",

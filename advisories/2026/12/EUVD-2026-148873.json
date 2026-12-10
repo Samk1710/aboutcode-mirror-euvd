@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122278\n",
   "aliases": "CVE-2026-122278\nGHSA-r555-qvg8-pm3h\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "08f90e16-4aec-33d5-b3b0-1f57f2351bdc",

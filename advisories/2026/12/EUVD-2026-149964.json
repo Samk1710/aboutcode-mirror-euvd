@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html\n",
   "aliases": "GHSA-r9mw-j7qc-9j3r\nCVE-2026-141478\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 0.7,
   "enisaIdProduct": [
     {
       "id": "57e5c122-911e-30cd-a0fc-f52ebe271fc5",

@@ -10,7 +10,7 @@
   "references": "https://bugzilla.mozilla.org/show_bug.cgi?id=2057123\nhttps://www.mozilla.org/security/advisories/mfsa2026-136/\nhttps://www.mozilla.org/security/advisories/mfsa2026-140/\n",
   "aliases": "CVE-2026-147061\nGHSA-6ffh-mqx9-mcf4\n",
   "assigner": "mozilla",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

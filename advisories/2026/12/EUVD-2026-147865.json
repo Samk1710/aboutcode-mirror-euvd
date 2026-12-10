@@ -10,7 +10,7 @@
   "references": "https://bugzilla.mozilla.org/show_bug.cgi?id=2054747\nhttps://www.mozilla.org/security/advisories/mfsa2026-136/\nhttps://www.mozilla.org/security/advisories/mfsa2026-138/\nhttps://www.mozilla.org/security/advisories/mfsa2026-140/\nhttps://www.mozilla.org/security/advisories/mfsa2026-141/\n",
   "aliases": "GHSA-9hcp-48rp-q2v4\nCVE-2026-147090\n",
   "assigner": "mozilla",
-  "epss": 0.0,
+  "epss": 0.55,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

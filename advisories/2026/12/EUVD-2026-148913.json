@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119973\n",
   "aliases": "CVE-2026-119973\nGHSA-643w-vm6r-wr2g\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "09479b19-851a-3497-b9ea-c4ba69ce8871",

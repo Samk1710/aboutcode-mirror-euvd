@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-xv53-f8w2-j667\nhttps://cna.erlef.org/cves/CVE-2026-118894.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-118894\nhttps://github.com/ash-project/ash/commit/da464b83ade0a4d5aa35da9642a261eece8a99d3\nhttps://github.com/ash-project/ash/commit/0e5a4f28399209f34d11a75e612fb8a2894fbb6e\n",
   "aliases": "CVE-2026-118894\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "0620b1cc-cd68-3faf-9dde-caff7fde91b3",

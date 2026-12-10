@@ -10,7 +10,7 @@
   "references": "https://www.flocksafety.com/legal/security-advisories\n",
   "aliases": "CVE-2026-146763\nGHSA-92p7-x5ch-h6q2\n",
   "assigner": "flock",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "d63e2e5c-b7a4-37f3-9936-ecae50b81832",

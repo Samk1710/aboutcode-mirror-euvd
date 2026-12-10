@@ -10,7 +10,7 @@
   "references": "https://github.com/livebook-dev/livebook/security/advisories/GHSA-wf7x-6vrg-w474\nhttps://cna.erlef.org/cves/CVE-2026-141258.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-141258\nhttps://github.com/livebook-dev/livebook/commit/ede80fc074480a1320c769cc97f3e9200bf0838f\nhttps://github.com/livebook-dev/livebook/commit/09a3a964168c8d21788d9a8812df624184196312\nhttps://github.com/livebook-dev/livebook/commit/2a053a19f9756285974f965e0cdebb55c6c1d531\nhttps://github.com/livebook-dev/livebook/commit/63f8bc8179a1af4089d4f58041e6d6ebadc31107\n",
   "aliases": "CVE-2026-141258\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "629ab63d-c0ad-3ea8-bb93-6d9b1a2f7859",

@@ -10,7 +10,7 @@
   "references": "https://www.hitachi.com/products/it/storage-solutions/sec_info/2026/2026_325.html\n",
   "aliases": "CVE-2024-58345\n",
   "assigner": "Hitachi",
-  "epss": 0.0,
+  "epss": 1.15,
   "enisaIdProduct": [
     {
       "id": "4ff23d14-ef31-39c7-a281-73b831e8d2e1",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122295\n",
   "aliases": "GHSA-rjf8-83g2-3m44\nCVE-2026-122295\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "03a55972-505e-3127-a3c8-6b9ad03435c0",

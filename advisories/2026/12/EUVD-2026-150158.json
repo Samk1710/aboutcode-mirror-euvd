@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html\n",
   "aliases": "GHSA-8cvf-qjc4-93ch\nCVE-2026-140208\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "14ea1fe4-3e84-33fe-be66-938baf611572",

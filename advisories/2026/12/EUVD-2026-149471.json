@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122284\n",
   "aliases": "CVE-2026-122284\nGHSA-4wx4-rc7v-72c7\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "1db71e26-83df-3154-8be8-0e4dc64d3e09",

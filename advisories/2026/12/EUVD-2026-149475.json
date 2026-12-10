@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122293\n",
   "aliases": "GHSA-58q4-4pq4-p2m9\nCVE-2026-122293\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "3cbec696-d6fd-3f93-a43c-0ffedb05a9ae",

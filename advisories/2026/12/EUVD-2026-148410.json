@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-133504\n",
   "aliases": "CVE-2026-133504\nGHSA-gxhw-926m-q6qv\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "3f8266db-077d-3bca-be25-3f3bf49777f5",

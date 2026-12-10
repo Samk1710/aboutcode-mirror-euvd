@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/452384\nhttps://vuldb.com/vuln/452384/cti\nhttps://vuldb.com/cve/CVE-2026-147543\nhttps://vuldb.com/submit/1098774\nhttps://github.com/FrosterDL/supanext-security-findings/blob/main/SN-001-advisory.md\n",
   "aliases": "CVE-2026-147543\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "f1827a72-ebdd-393b-9ec2-0bf552adaf4d",

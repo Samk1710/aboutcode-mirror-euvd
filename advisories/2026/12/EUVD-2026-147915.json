@@ -10,7 +10,7 @@
   "references": "https://bugzilla.mozilla.org/show_bug.cgi?id=1995450\nhttps://www.mozilla.org/security/advisories/mfsa2026-138/\nhttps://www.mozilla.org/security/advisories/mfsa2026-141/\n",
   "aliases": "GHSA-rwwg-mp33-8qfc\nCVE-2026-147139\n",
   "assigner": "mozilla",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

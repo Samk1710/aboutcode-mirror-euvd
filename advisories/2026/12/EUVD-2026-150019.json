@@ -10,7 +10,7 @@
   "references": "https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236\n",
   "aliases": "GHSA-9vwf-jm44-p8wp\nCVE-2026-136811\n",
   "assigner": "Arista",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "1a88d148-828a-3071-bfa7-f119a64693d7",

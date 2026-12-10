@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html\n",
   "aliases": "CVE-2026-140061\nGHSA-6967-xv2r-vhx6\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "2d65ed7e-cc1e-3b86-8e28-c20ee70ba960",

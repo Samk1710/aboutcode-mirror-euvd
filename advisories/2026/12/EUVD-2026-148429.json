@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-142377\n",
   "aliases": "GHSA-r4qc-2qhp-2wp3\nCVE-2026-142377\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "2e0b0667-5acd-3708-b1a1-c37d0f2c414d",

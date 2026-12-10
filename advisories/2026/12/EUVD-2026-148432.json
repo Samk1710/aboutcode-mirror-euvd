@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-133517\n",
   "aliases": "GHSA-66cf-mqhm-73c2\nCVE-2026-133517\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "262d7566-76de-3d67-9ddb-57b53e8e2e98",

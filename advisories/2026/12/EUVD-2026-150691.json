@@ -8,7 +8,7 @@
   "references": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html\nhttps://issues.chromium.org/issues/577345414\n",
   "aliases": "CVE-2026-148108\n",
   "assigner": "Chrome",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "226e8698-8d90-394c-9c7f-c5cd72300811",

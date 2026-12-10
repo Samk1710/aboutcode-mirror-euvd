@@ -10,7 +10,7 @@
   "references": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393\n",
   "aliases": "CVE-2026-141275\nGHSA-ffg4-265r-j8vc\n",
   "assigner": "ivanti",
-  "epss": 0.0,
+  "epss": 5.12,
   "enisaIdProduct": [
     {
       "id": "50f9dd7d-19e7-3291-ab15-a4bcaf83dba1",

@@ -10,7 +10,7 @@
   "references": "https://me.sap.com/notes/3769768\nhttps://me.sap.com/notes/3859058\nhttps://me.sap.com/notes/3859176\nhttps://me.sap.com/notes/3859202\nhttps://url.sap/sapsecuritypatchday\n",
   "aliases": "GHSA-wfm8-gvpc-9gvq\nCVE-2026-89123\n",
   "assigner": "sap",
-  "epss": 0.38,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "1bde506f-c02f-3d16-b67f-e94d8e641306",

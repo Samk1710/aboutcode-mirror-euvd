@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-93887\n",
   "aliases": "CVE-2026-93887\nGHSA-6grx-5rvq-78qr\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.95,
   "enisaIdProduct": [
     {
       "id": "2e8a2d1f-c6ea-377b-8c13-2b21278816e1",

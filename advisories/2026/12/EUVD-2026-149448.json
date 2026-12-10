@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122201\n",
   "aliases": "CVE-2026-122201\nGHSA-xpgv-644r-6x4x\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "0b057660-1a3c-3772-b263-b5f42f3a5765",

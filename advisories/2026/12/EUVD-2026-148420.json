@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-142602\n",
   "aliases": "GHSA-m73x-xvmw-2f8m\nCVE-2026-142602\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "37a1797a-ffe8-3a4c-aa37-dcf6cd1cc97d",

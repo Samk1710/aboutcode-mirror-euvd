@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105555\n",
   "aliases": "GHSA-77x7-qcqg-2wrj\nCVE-2026-105555\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "00d5aa59-4aec-3c50-8d87-fb636374210e",

@@ -10,7 +10,7 @@
   "references": "https://documentation.solarwinds.com/en/success_center/arm/content/release_notes/arm_2026-4-1_release_notes.htm\nhttps://www.solarwinds.com/trust-center/security-advisories/CVE-2026-127237\n",
   "aliases": "CVE-2026-127237\nGHSA-rm6f-ghxw-8wjw\n",
   "assigner": "SolarWinds",
-  "epss": 0.0,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "371e1f67-0947-3a47-b6bc-5387c55bc0b2",

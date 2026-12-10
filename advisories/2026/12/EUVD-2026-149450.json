@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122203\n",
   "aliases": "GHSA-96f8-vhpw-4f86\nCVE-2026-122203\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "2feca4ae-3473-3838-8e49-321a746d1579",

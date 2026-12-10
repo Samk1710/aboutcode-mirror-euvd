@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125570\n",
   "aliases": "CVE-2026-125570\nGHSA-m9j9-f7g6-v2xm\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.0,
   "enisaIdProduct": [
     {
       "id": "2b65b89e-bf0b-3345-9555-3f391c07ca41",

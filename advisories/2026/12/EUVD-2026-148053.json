@@ -10,7 +10,7 @@
   "references": "https://bugzilla.mozilla.org/show_bug.cgi?id=2090797\nhttps://www.mozilla.org/security/advisories/mfsa2026-136/\nhttps://www.mozilla.org/security/advisories/mfsa2026-138/\nhttps://www.mozilla.org/security/advisories/mfsa2026-140/\nhttps://www.mozilla.org/security/advisories/mfsa2026-141/\n",
   "aliases": "GHSA-2m83-pfpf-xrrv\nCVE-2026-147071\n",
   "assigner": "mozilla",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130196\n",
   "aliases": "GHSA-3w5j-6mvc-4x53\nCVE-2026-130196\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 10.78,
   "enisaIdProduct": [
     {
       "id": "1c207e3d-810f-3af3-a12c-b484fb722724",

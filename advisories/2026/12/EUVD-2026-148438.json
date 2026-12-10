@@ -10,7 +10,7 @@
   "references": "https://psirt.watchguard.com/CVE-2026-129183\n",
   "aliases": "GHSA-85wf-6r25-j9g2\nCVE-2026-129183\n",
   "assigner": "WatchGuard",
-  "epss": 0.0,
+  "epss": 0.63,
   "enisaIdProduct": [
     {
       "id": "77cc5b98-8180-31c8-8180-f9880a324051",

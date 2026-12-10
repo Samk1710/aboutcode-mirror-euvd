@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html\n",
   "aliases": "CVE-2026-141165\nGHSA-mwg4-9pp3-j8x9\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 5.16,
   "enisaIdProduct": [
     {
       "id": "01607ead-8714-3b89-870b-ccc160407406",

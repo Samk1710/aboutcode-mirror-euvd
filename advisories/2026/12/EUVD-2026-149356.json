@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131664\n",
   "aliases": "CVE-2026-131664\nGHSA-mvgr-wc7g-j7f5\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.0,
   "enisaIdProduct": [
     {
       "id": "dae60d6a-1f1c-34e3-a3fa-a26327be79b9",

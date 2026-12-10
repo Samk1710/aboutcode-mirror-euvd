@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/452370\nhttps://vuldb.com/vuln/452370/cti\nhttps://vuldb.com/cve/CVE-2026-147528\nhttps://vuldb.com/submit/1098943\nhttps://github.com/sikii7/CVE-md/blob/main/xunruicms-master/input_file_url-SSRF.md\n",
   "aliases": "CVE-2026-147528\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "bcf57357-0da2-35ce-af67-574fc96aabfe",

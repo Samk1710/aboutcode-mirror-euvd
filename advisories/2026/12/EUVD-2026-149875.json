@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/indesign/apsb26-186.html\n",
   "aliases": "GHSA-2h3r-3qfv-66xq\nCVE-2026-130538\n",
   "assigner": "adobe",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "5a4e1636-c290-387b-a291-092bc227af7e",

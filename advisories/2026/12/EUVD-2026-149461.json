@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122217\n",
   "aliases": "GHSA-5xq7-3qv3-293m\nCVE-2026-122217\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "0a701b4b-2320-3765-b8f8-54abb45101d5",

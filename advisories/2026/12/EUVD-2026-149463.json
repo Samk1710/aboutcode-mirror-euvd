@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122219\n",
   "aliases": "CVE-2026-122219\nGHSA-rg6c-87vx-rvpp\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "2395982c-f50b-3f37-bea1-1442bd0b0482",

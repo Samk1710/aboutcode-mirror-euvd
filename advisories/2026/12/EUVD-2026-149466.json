@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122275\n",
   "aliases": "CVE-2026-122275\nGHSA-45mf-3mpj-3rg3\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "08c4bf7b-080c-3abb-abb3-ed522c628598",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122287\n",
   "aliases": "GHSA-vmgx-mrp7-q9xh\nCVE-2026-122287\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "009eec29-c5a5-3221-9d1a-4ad589c134a1",

@@ -10,7 +10,7 @@
   "references": "https://github.com/kubernetes/kubernetes/issues/144789\nhttps://groups.google.com/g/kubernetes-security-announce/c/h0JlheCtCpk\nhttps://www.openwall.com/lists/oss-security/2026/12/08/19\nhttps://github.com/kubernetes/kubernetes/pull/144792\nhttps://github.com/kubernetes/kubernetes/pull/144796\nhttps://github.com/kubernetes/kubernetes/pull/144797\nhttps://github.com/kubernetes/kubernetes/pull/144798\n",
   "aliases": "CVE-2026-124275\n",
   "assigner": "kubernetes",
-  "epss": 0.0,
+  "epss": 1.04,
   "enisaIdProduct": [
     {
       "id": "1a824153-4e0c-3b3b-bdc4-911e3c289d06",

@@ -10,7 +10,7 @@
   "references": "https://support.netgear.com/support/product/d6400\nhttps://kb.netgear.com/000064622/D6400-Firmware-Version-1-0-0-114\nhttps://kb.netgear.com/000071028/December-2026-NETGEAR-Security-Advisory\n",
   "aliases": "GHSA-482w-9c26-p3q7\nCVE-2026-144208\n",
   "assigner": "NETGEAR",
-  "epss": 0.0,
+  "epss": 1.1,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

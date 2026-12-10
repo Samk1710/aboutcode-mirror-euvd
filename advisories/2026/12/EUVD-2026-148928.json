@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105730\n",
   "aliases": "GHSA-7vqf-7v62-8jq4\nCVE-2026-105730\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "03995893-01a7-321e-826e-4e3b6396d4b5",

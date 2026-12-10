@@ -10,7 +10,7 @@
   "references": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135783\n",
   "aliases": "CVE-2026-140900\n",
   "assigner": "HCL",
-  "epss": 0.0,
+  "epss": 0.58,
   "enisaIdProduct": [
     {
       "id": "cc81ea2d-eb8a-30eb-a64e-0235bc4b6d12",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109470\n",
   "aliases": "CVE-2026-109470\nGHSA-7vf7-j2q2-hvwr\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 1.67,
   "enisaIdProduct": [
     {
       "id": "c717faae-387b-3cb1-baf0-47c52e856911",

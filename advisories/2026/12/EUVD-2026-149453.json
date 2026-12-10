@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122207\n",
   "aliases": "CVE-2026-122207\nGHSA-62v3-f92m-p5r7\n",
   "assigner": "microsoft",
-  "epss": 0.0,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "691f553a-b90a-32dc-8268-5c0272c8d88d",

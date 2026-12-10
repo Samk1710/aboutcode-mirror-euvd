@@ -10,7 +10,7 @@
   "references": "https://fortiguard.fortinet.com/psirt/FG-IR-26-274\n",
   "aliases": "GHSA-hgwc-fmv3-vmqm\nCVE-2026-126260\n",
   "assigner": "fortinet",
-  "epss": 0.0,
+  "epss": 0.85,
   "enisaIdProduct": [
     {
       "id": "0e80ea98-8c73-38d3-b02f-a6d97a1b564f",
