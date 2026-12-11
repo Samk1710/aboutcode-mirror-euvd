@@ -10,7 +10,7 @@
   "references": "https://github.com/openemr/openemr/security/advisories/GHSA-jm99-5fq6-c648\nhttps://github.com/openemr/openemr/releases/tag/v8_6_0\nhttps://www.vulncheck.com/advisories/openemr-before-8.6.0-missing-authorization-in-zend-modules\n",
   "aliases": "GHSA-x428-g8jp-55hm\nCVE-2026-148910\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.89,
   "enisaIdProduct": [
     {
       "id": "1f2fec3e-5db5-309b-a0c7-adc33d95fb91",

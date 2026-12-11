@@ -10,7 +10,7 @@
   "references": "https://me.n-able.com/s/security-advisory/aArVy0000002tZtKAI\n",
   "aliases": "CVE-2026-148707\nGHSA-p66j-whjj-c6h5\n",
   "assigner": "N-able",
-  "epss": 0.0,
+  "epss": 0.99,
   "enisaIdProduct": [
     {
       "id": "20a91484-f81b-357e-b511-e35561baa57a",

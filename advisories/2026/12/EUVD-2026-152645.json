@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:05:57 AM",
   "baseScore": 0.0,
   "references": "https://github.com/srikanth-lingala/zip4j/commit/607794bf9e19486fef68ba6964777bb4c2dd0056\n",
-  "aliases": "CVE-2026-149243\n",
+  "aliases": "CVE-2026-149243\nGHSA-ggr5-7j37-gmpm\n",
   "assigner": "redhat-cnalr",
   "epss": 0.0,
   "enisaIdProduct": [

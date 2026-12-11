@@ -10,7 +10,7 @@
   "references": "https://github.com/ljharb/qs/security/advisories/GHSA-x5fp-wj9c-mxmx\nhttps://github.com/ljharb/qs/commit/8859c37470e11b42b547b275e4e9bd0bc8cc5464\nhttps://github.com/ljharb/qs/security/advisories/GHSA-w7fw-mjwx-w883\nhttps://github.com/ljharb/qs/commit/98ff701e536517a64ae29012e6ef3b4f968fc533\nhttps://github.com/ljharb/qs/commit/c7c40db66f4e2115d668da62a466c9d1db0db049\n",
   "aliases": "CVE-2026-82562\nGHSA-x5fp-wj9c-mxmx\n",
   "assigner": "harborist",
-  "epss": 0.45,
+  "epss": 0.55,
   "enisaIdProduct": [
     {
       "id": "9c0461ff-cb3e-3566-a9d1-47031023a43b",

@@ -10,7 +10,7 @@
   "references": "https://www.certvde.com/en/advisories/VDE-2026-095/\n",
   "aliases": "CVE-2026-75161\nGHSA-5w38-8mrf-g6pm\n",
   "assigner": "mitre",
-  "epss": 0.53,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "118b3f2e-e16a-390f-bc36-2e8abdd1cf32",

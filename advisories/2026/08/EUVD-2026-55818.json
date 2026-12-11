@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:111323\nhttps://access.redhat.com/errata/RHSA-2026:53261\nhttps://access.redhat.com/errata/RHSA-2026:53262\nhttps://access.redhat.com/errata/RHSA-2026:53263\nhttps://access.redhat.com/errata/RHSA-2026:60520\nhttps://access.redhat.com/security/cve/CVE-2026-18948\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2511167\n",
   "aliases": "GHSA-gg2p-37pv-v7fq\nCVE-2026-18948\n",
   "assigner": "redhat",
-  "epss": 0.75,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "10c5d393-2d66-30db-bcac-211040088df6",

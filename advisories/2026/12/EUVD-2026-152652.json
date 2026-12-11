@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:09:11 AM",
   "baseScore": 0.0,
   "references": "https://github.com/srikanth-lingala/zip4j/commit/508982afffd51ebf0411633a1c601600bc40b20c\nhttps://github.com/srikanth-lingala/zip4j/commit/2378fc37e77bc18ac89eaa2d1266d9b22df83653\n",
-  "aliases": "CVE-2026-149245\n",
+  "aliases": "GHSA-w3v2-gvpg-w664\nCVE-2026-149245\n",
   "assigner": "redhat-cnalr",
   "epss": 0.0,
   "enisaIdProduct": [

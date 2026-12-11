@@ -10,7 +10,7 @@
   "references": "https://github.com/warp-tech/warpgate/security/advisories/GHSA-jw77-g2vh-4p4r\nhttps://github.com/warp-tech/warpgate/commit/341b4ef527b9aa64b4ed3a996e1f24131e7fd8db\nhttps://github.com/warp-tech/warpgate/blob/v0.31.0/warpgate-protocol-ssh/src/server/session.rs\nhttps://github.com/warp-tech/warpgate/releases/tag/v0.31.1\nhttps://www.vulncheck.com/advisories/warpgate-before-0.31.1-resource-exhaustion-via-uncapped-pending-ssh-channel-opens\n",
   "aliases": "GHSA-8mp2-2xwm-rqx7\nCVE-2026-146599\n",
   "assigner": "VulnCheck",
-  "epss": 0.47,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "f63238f3-c7e8-339b-916d-4b67ee23cdd7",

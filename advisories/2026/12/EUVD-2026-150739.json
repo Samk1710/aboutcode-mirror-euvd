@@ -10,7 +10,7 @@
   "references": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html\nhttps://issues.chromium.org/issues/589478757\n",
   "aliases": "CVE-2026-147967\nGHSA-4hp7-p7qx-682p\n",
   "assigner": "Chrome",
-  "epss": 0.37,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "fb52beb5-d22b-351a-b45d-b4443bef653a",

@@ -10,7 +10,7 @@
   "references": "https://github.com/bitcrowd/chromic_pdf/security/advisories/GHSA-h7pp-632v-pgqg\nhttps://cna.erlef.org/cves/CVE-2026-142369.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-142369\nhttps://github.com/bitcrowd/chromic_pdf/commit/72b4b98e447e8d4e54e73caee401627dcb192483\nhttps://github.com/bitcrowd/chromic_pdf/commit/dd73dfd747be837366343f6839db234f8044529a\n",
   "aliases": "CVE-2026-142369\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.81,
   "enisaIdProduct": [
     {
       "id": "2648254b-9339-339f-8c24-02655a889f57",

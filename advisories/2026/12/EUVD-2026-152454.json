@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/70592e14-235e-4db3-83e7-bfdedaca7bbb?source=cve\nhttps://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L5\nhttps://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L6\nhttps://plugins.trac.wordpress.org/browser/wpcargo/tags/8.0.5/admin/includes/ajax-handler.php#L31\nhttps://plugins.trac.wordpress.org/changeset/3781057/wpcargo/trunk/admin/includes/ajax-handler.php\n",
   "aliases": "CVE-2026-100165\nGHSA-q25f-xchp-rp83\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "cbe5cfb6-4337-3c38-ab4a-d6c8ab34fe99",

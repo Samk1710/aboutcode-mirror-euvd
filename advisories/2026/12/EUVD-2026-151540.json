@@ -10,8 +10,8 @@
   "references": "https://my.f5.com/manage/s/article/K000163963\n",
   "aliases": "CVE-2026-145717\nGHSA-wr63-7jq2-93pr\n",
   "assigner": "f5",
-  "epss": 0.0,
-  "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
+  "epss": 4.36,
+  "exploitedSince": "Dec 5, 2024, 12:00:00 AM",
   "enisaIdProduct": [
     {
       "id": "752eb865-8d39-33bd-88ca-a17e09c14e8c",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ljharb/qs/security/advisories/GHSA-6pq8-jhm2-2vcw\nhttps://github.com/ljharb/qs/commit/a952e7519338ef0cfb25694a2988848f93333727\nhttps://github.com/ljharb/qs/commit/6b2cbdce8c0c3c3c4e3a253fb45eca5ffff25b44\nhttps://github.com/ljharb/qs/commit/0b6a87887f60f8b1497470a3311c01bf019bf9d1\nhttps://github.com/ljharb/qs/commit/0add6d50492f58864095ee2555f97634c64b3b4b\nhttps://github.com/ljharb/qs/commit/e2182ae223a52bf77372ed03c893133b85e91f29\nhttps://github.com/ljharb/qs/commit/654af39e3c91bc87dce3a3517b96d6a9c872c4be\nhttps://github.com/ljharb/qs/commit/e365e868ba3799c446ea39d9bec7448f2336d30d\n",
   "aliases": "GHSA-6pq8-jhm2-2vcw\nCVE-2026-110816\n",
   "assigner": "harborist",
-  "epss": 0.42,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "5d45676f-1a63-3c5b-a636-f6f1dcd92d16",

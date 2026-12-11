@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-146566\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2592375\nhttps://github.com/SSSD/sssd/pull/9736\n",
   "aliases": "CVE-2026-146566\nGHSA-r3w9-98vm-v2c6\n",
   "assigner": "redhat",
-  "epss": 0.26,
+  "epss": 0.29,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

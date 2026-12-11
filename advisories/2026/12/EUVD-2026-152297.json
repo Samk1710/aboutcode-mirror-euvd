@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/backup/#developers\nhttps://www.vulncheck.com/advisories/jetbackup-wordpress-plugin-3.1.25.1.5-symlink-chain-bypass-arbitrary-file-read-via-backup-import\n",
   "aliases": "GHSA-jg22-8xfw-f279\nCVE-2026-147816\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.73,
   "enisaIdProduct": [
     {
       "id": "117b9a0c-533a-34f8-8a7e-d235927ea43a",

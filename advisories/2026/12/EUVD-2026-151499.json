@@ -10,7 +10,7 @@
   "references": "https://me.n-able.com/s/security-advisory/aArVy0000002tV3KAI\n",
   "aliases": "GHSA-vxwj-wcf4-3qm3\nCVE-2026-148704\n",
   "assigner": "N-able",
-  "epss": 0.0,
+  "epss": 0.8,
   "enisaIdProduct": [
     {
       "id": "4deebe15-1fb9-300d-8610-b9455be53891",

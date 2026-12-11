@@ -10,7 +10,7 @@
   "references": "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739\nhttps://jira.atlassian.com/browse/BAM-26713\n",
   "aliases": "GHSA-xg7m-ph37-3h95\nCVE-2026-21614\n",
   "assigner": "atlassian",
-  "epss": 0.0,
+  "epss": 0.79,
   "enisaIdProduct": [
     {
       "id": "1805a3e7-646a-3416-8f08-dcdb096822c2",

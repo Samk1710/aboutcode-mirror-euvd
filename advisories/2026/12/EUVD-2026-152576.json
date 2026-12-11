@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-148842\n",
   "aliases": "CVE-2026-148842\nGHSA-6x9m-2hfx-4hh3\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

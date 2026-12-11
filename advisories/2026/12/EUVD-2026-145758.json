@@ -10,7 +10,7 @@
   "references": "https://github.com/WWBN/AVideo/security/advisories/GHSA-fchf-c8x4-gj76\nhttps://www.vulncheck.com/advisories/wwbn-avideo-before-29.9.0-missing-authorization-via-objects-comments-json-php-comments-id\n",
   "aliases": "CVE-2026-145594\nGHSA-mh5p-vq7j-jrrw\n",
   "assigner": "VulnCheck",
-  "epss": 0.38,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "b2885ba0-0d82-3a3c-9f10-a38862ac6a75",

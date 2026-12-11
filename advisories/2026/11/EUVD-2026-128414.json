@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:106950\nhttps://access.redhat.com/errata/RHSA-2026:112041\nhttps://access.redhat.com/security/cve/CVE-2026-120472\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2565162\nhttps://github.com/openshift/hive\nhttps://github.com/openshift/hive/blob/master/pkg/controller/clusterclaim/clusterclaim_controller.go\n",
   "aliases": "GHSA-x2qr-3j78-f43f\nCVE-2026-120472\n",
   "assigner": "redhat",
-  "epss": 0.31,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "47e75ae3-292a-3bbb-83b2-e0133459e585",

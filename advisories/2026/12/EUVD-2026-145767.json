@@ -10,7 +10,7 @@
   "references": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-3q59-v69g-m9vc\nhttps://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-denial-of-service-via-chunked-request-bodies\n",
   "aliases": "GHSA-qg4g-7745-xjfg\nCVE-2026-145585\n",
   "assigner": "VulnCheck",
-  "epss": 0.42,
+  "epss": 0.75,
   "enisaIdProduct": [
     {
       "id": "61d6dc4d-1d03-30ed-bc9e-aee3a41a4a14",

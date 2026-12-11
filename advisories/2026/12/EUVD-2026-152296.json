@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/backup/#developers\nhttps://www.vulncheck.com/advisories/jetbackup-wordpress-plugin-3.1.25.1.5-path-traversal-via-snapshot-name-in-meta-file-import\n",
   "aliases": "GHSA-2g94-r536-x8jx\nCVE-2026-147815\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "f346e3ec-5a96-3433-9e86-2240fb8ab3f9",

@@ -10,7 +10,7 @@
   "references": "https://github.com/ljharb/qs/security/advisories/GHSA-q8mj-m7cp-5q26\nhttps://github.com/ljharb/qs/commit/21f80b33e5c8b3f7eba1034fff0da4a4a37a1d41\nhttps://github.com/ljharb/qs/commit/162116646d7d6c0a3eb36d9e2f9679a74c525368\nhttps://github.com/ljharb/qs/commit/5844c0dd8091afc1a135cd339c50533357ff6086\nhttps://github.com/ljharb/qs/commit/68fef99f9de62b4fc7a81597bc6edd150dcc039e\nhttps://github.com/ljharb/qs/commit/892c7ad76df8cec0fcdb30adf00010e51fce3aee\n",
   "aliases": "GHSA-q8mj-m7cp-5q26\nCVE-2026-8723\n",
   "assigner": "harborist",
-  "epss": 0.36,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "1bb36924-5af0-3669-b470-617c31e3d2f4",

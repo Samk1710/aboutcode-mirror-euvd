@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:11:22 AM",
   "baseScore": 0.0,
   "references": "https://github.com/srikanth-lingala/zip4j/commit/5cec9bf0ca4ed90e9cf00bb7a06373945da6a4a1\n",
-  "aliases": "CVE-2026-149247\n",
+  "aliases": "CVE-2026-149247\nGHSA-3c6m-w56r-q39w\n",
   "assigner": "redhat-cnalr",
   "epss": 0.0,
   "enisaIdProduct": [

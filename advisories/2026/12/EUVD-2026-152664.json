@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:18:21 AM",
   "baseScore": 0.0,
   "references": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01\n",
-  "aliases": "CVE-2026-104180\n",
+  "aliases": "GHSA-xf25-8hx2-r6rj\nCVE-2026-104180\n",
   "assigner": "google_android",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/ljharb/qs/security/advisories/GHSA-w7fw-mjwx-w883\nhttps://github.com/ljharb/qs/commit/f6a7abff1f13d644db9b05fe4f2c98ada6bf8482\nhttps://github.com/ljharb/qs/commit/6f86bfc65a37aaab0cf11e20dc54f0585441c60c\nhttps://github.com/ljharb/qs/commit/c8c756cd8a652cb4b720612b764afce71ae3fcdc\nhttps://github.com/ljharb/qs/commit/4a7b43ec855960139796c674eb1ab3c0878175e4\nhttps://github.com/ljharb/qs/commit/39a15a2660370c1b22fe576a15590c8231067035\n",
   "aliases": "GHSA-w7fw-mjwx-w883\nCVE-2026-2391\n",
   "assigner": "harborist",
-  "epss": 0.53,
+  "epss": 0.67,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

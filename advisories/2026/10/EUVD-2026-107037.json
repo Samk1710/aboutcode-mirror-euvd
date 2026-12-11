@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:104763\nhttps://access.redhat.com/errata/RHSA-2026:106119\nhttps://access.redhat.com/errata/RHSA-2026:106120\nhttps://access.redhat.com/errata/RHSA-2026:111512\nhttps://access.redhat.com/errata/RHSA-2026:111862\nhttps://access.redhat.com/errata/RHSA-2026:95982\nhttps://access.redhat.com/security/cve/CVE-2026-92822\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2479002\nhttps://github.com/advisories/GHSA-85r9-7wj5-x6x5\nhttps://github.com/fedora-modularity/libmodulemd/pull/645\n",
   "aliases": "CVE-2026-92822\nGHSA-85r9-7wj5-x6x5\n",
   "assigner": "redhat",
-  "epss": 0.25,
+  "epss": 0.27,
   "enisaIdProduct": [
     {
       "id": "64407379-74c5-3703-9e0f-f8af175803ca",

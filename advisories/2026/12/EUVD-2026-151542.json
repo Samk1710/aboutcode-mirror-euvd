@@ -10,7 +10,7 @@
   "references": "https://my.f5.com/manage/s/article/K000163949\n",
   "aliases": "GHSA-w66c-33hw-93qg\nCVE-2026-133570\n",
   "assigner": "f5",
-  "epss": 0.0,
+  "epss": 0.99,
   "enisaIdProduct": [
     {
       "id": "c74ea456-617c-3ac7-bc80-ef53b7baa96b",

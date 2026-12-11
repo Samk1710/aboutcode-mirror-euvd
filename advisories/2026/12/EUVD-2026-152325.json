@@ -10,7 +10,7 @@
   "references": "https://github.com/V0idTr4ce/iot-security-advisories/blob/922cb5208ae4e15ebc7a3d0cac6e2a2eab7330c8/github_public_refs/d-link/dcs-5030l/2026.12.09-d-link-dcs-5030l-hnap-authenticated-request-replay.md\nhttps://www.dlink.com/uk/en/products/dcs-5030l-hd-pan-tilt-wifi-day-night-camera\nhttps://www.vulncheck.com/advisories/d-link-dcs-5030l-1.06.02-through-1.07.02-hnap-authentication-bypass-via-replay\n",
   "aliases": "CVE-2026-149221\nGHSA-9j9q-3hh2-hw7p\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.63,
   "enisaIdProduct": [
     {
       "id": "817af321-ad41-3d42-8aa2-2a0d8885daf1",

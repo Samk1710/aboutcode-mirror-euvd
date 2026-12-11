@@ -10,7 +10,7 @@
   "references": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-8696-2734-9jqw\nhttps://www.vulncheck.com/advisories/crawl4ai-before-0.9.6-redos-via-list-form-schema-field-type\n",
   "aliases": "GHSA-q43f-764v-gm8m\nCVE-2026-145590\n",
   "assigner": "VulnCheck",
-  "epss": 0.48,
+  "epss": 0.72,
   "enisaIdProduct": [
     {
       "id": "a089023e-50b2-349b-8026-899ad22f6448",

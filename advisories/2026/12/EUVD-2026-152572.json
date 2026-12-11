@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-101291\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2595457\n",
   "aliases": "GHSA-wwvp-6gpv-r34v\nCVE-2026-101291\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

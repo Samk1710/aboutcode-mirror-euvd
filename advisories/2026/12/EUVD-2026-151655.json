@@ -10,7 +10,7 @@
   "references": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\n",
   "aliases": "CVE-2026-131530\nGHSA-6hc7-hwmv-jgqp\n",
   "assigner": "cisco",
-  "epss": 0.0,
+  "epss": 2.38,
   "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
   "enisaIdProduct": [
     {

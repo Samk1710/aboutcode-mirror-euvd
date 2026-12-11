@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
   "references": "https://www.joomboost.com/joomla-components/181-joomgrabber.html\nhttps://www.joomboost.com/components-changelogs/258-joomgrabber-changelog.html/release-1037\n",
-  "aliases": "CVE-2026-141171\n",
+  "aliases": "GHSA-gcgj-p64m-4x56\nCVE-2026-141171\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "d4476073-81b5-38bf-bd6b-dfa2a3f3f77a",

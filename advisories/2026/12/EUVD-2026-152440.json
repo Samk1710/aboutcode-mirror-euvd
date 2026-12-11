@@ -10,7 +10,7 @@
   "references": "https://github.com/DSpace/DSpace/security/advisories/GHSA-5xvx-grf4-4p7w\nhttps://github.com/DSpace/DSpace/pull/13095\nhttps://github.com/dark-argus/dark-argus.github.io/blob/main/docs/CVE-2026-149254.md\n",
   "aliases": "GHSA-2hv6-hp89-xhhx\nCVE-2026-149254\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.81,
   "enisaIdProduct": [
     {
       "id": "2e55783b-be52-3968-bb6c-460f4e77142d",

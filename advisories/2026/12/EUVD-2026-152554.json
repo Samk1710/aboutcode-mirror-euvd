@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:111337\nhttps://access.redhat.com/errata/RHSA-2026:111339\nhttps://access.redhat.com/errata/RHSA-2026:111340\nhttps://access.redhat.com/security/cve/CVE-2026-118978\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2563354\nhttps://github.com/OpenPrinting/cups/security/advisories/GHSA-2m9q-gg3x-c4xv\n",
   "aliases": "CVE-2026-118978\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "2cd4535e-35d4-386c-bf28-8f453a3b9bec",

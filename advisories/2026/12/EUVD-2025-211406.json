@@ -10,7 +10,7 @@
   "references": "https://gitlab.com/Shinobi-Systems/Shinobi/-/commit/92d34a6337eb735d52f23de1ab72abcdcccb9b83\nhttps://gitlab.com/Shinobi-Systems/Shinobi/-/blob/915642753ca899264ab5a2e505882cc3e58c148b/libs/webServerStreamPaths.js#L225-255\nhttps://www.ericholub.com/blog/shinobi-rce/\nhttps://github.com/eric-m-holub/shinobreach\nhttps://gitlab.com/Shinobi-Systems/Shinobi\nhttps://www.vulncheck.com/advisories/shinobi-before-commit-92d34a63-path-traversal-via-hls-stream-file-parameter\n",
   "aliases": "CVE-2025-71480\nGHSA-4grr-f47p-fphg\n",
   "assigner": "VulnCheck",
-  "epss": 0.71,
+  "epss": 1.01,
   "enisaIdProduct": [
     {
       "id": "7083203d-1b5e-3005-9015-5b2051049336",

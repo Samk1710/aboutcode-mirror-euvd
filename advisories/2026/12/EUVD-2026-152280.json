@@ -10,7 +10,7 @@
   "references": "https://github.com/zipgenius/zgx_console/issues/4\nhttps://github.com/zipgenius/zgx_console/blob/v10.0.2/zgx/Program.cs#L8033-L8056\nhttps://github.com/zipgenius/zgx_console/blob/v10.0.2/zgx/Program.cs#L8282-L8288\nhttps://github.com/EnisAksu/Argonis/security/advisories/GHSA-rwg2-ffq3-x3wx\nhttps://www.vulncheck.com/advisories/zipgenius-x-console-through-10.0.2.201-mark-of-the-web-bypass-via-archive-extraction\n",
   "aliases": "GHSA-jfh4-jhh3-pjv5\nCVE-2026-149214\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "b99959f9-8d37-3371-8c2f-e21af3373be0",

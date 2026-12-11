@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:18:29 AM",
   "baseScore": 0.0,
   "references": "https://source.android.com/docs/security/bulletin/googlebook/2026/2026-12-01\n",
-  "aliases": "CVE-2026-104212\n",
+  "aliases": "GHSA-gjjp-wm2g-7493\nCVE-2026-104212\n",
   "assigner": "google_android",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://turingpoint.de/en/advisories/tp-2026-175/\n",
   "aliases": "GHSA-rw8j-8r7h-7f8m\nCVE-2026-141196\n",
   "assigner": "ENISA",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "e2cdf84f-6fbb-39c8-b94a-c4603e207d27",

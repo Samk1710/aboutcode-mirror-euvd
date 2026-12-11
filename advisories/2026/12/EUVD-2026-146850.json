@@ -10,7 +10,7 @@
   "references": "https://github.com/Tavotsu/BaseSec/security/advisories/GHSA-6h5c-f24w-fhvc\nhttps://github.com/Tavotsu/BaseSec/commit/82ad80ea0a89798a825a78c13f1ccbde44f40367\nhttps://github.com/Tavotsu/BaseSec/blob/v0.2.0/src/config/defaults.ts#L52\nhttps://github.com/Tavotsu/BaseSec/releases/tag/v0.2.1\nhttps://www.vulncheck.com/advisories/tavotsu-basesec-before-0.2.1-code-execution-via-implicit-custom-rule-loading\n",
   "aliases": "CVE-2026-146705\nGHSA-3g63-4rwq-9jq8\n",
   "assigner": "VulnCheck",
-  "epss": 0.14,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "c9faaf92-1ec4-3a47-a800-f0c50991bf5a",

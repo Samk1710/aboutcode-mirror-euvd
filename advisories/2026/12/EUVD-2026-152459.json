@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e81172fa-ed87-4f25-b53c-4edf7241f0fa?source=cve\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/api/index.php#L389\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/api/index.php#L317\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/api/index.php#L339\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/api/index.php#L353\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/core/AMDCore/AMDCore.php#L1320\nhttps://plugins.trac.wordpress.org/browser/material-dashboard/tags/1.4.13/ext/_app/index.php#L1058\nhttps://plugins.trac.wordpress.org/changeset/3799997/material-dashboard/trunk/api/index.php\n",
   "aliases": "CVE-2026-125057\nGHSA-48f8-4m89-j4w5\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.45,
   "enisaIdProduct": [
     {
       "id": "6077d2f4-2f4d-334a-ac3d-b6a1ceb6a3cb",

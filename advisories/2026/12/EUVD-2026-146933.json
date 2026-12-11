@@ -10,7 +10,7 @@
   "references": "https://github.com/cminyard/ser2net/security/advisories/GHSA-mc87-h323-gqh5\nhttps://github.com/cminyard/ser2net/commit/a6e5f1e344509541eb00b2abb7a776bdeadd9968\nhttps://github.com/cminyard/ser2net/commit/5e5ec44f5cf96af991cb3a3626050a22c01cfd12\nhttps://github.com/cminyard/ser2net/blob/v4.6.9/controller.c#L415-L428\nhttps://github.com/cminyard/ser2net/releases/tag/v4.6.10\nhttps://www.vulncheck.com/advisories/ser2net-4.2.1-before-4.6.10-format-string-via-admin-interface-yaml-command\n",
   "aliases": "CVE-2026-146756\nGHSA-fqvg-rmjr-cmxw\n",
   "assigner": "VulnCheck",
-  "epss": 0.62,
+  "epss": 0.94,
   "enisaIdProduct": [
     {
       "id": "18d9ccf8-b7b4-3a8f-b2a8-9964d91d5e84",

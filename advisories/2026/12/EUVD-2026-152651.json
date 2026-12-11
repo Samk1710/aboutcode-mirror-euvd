@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 10, 2026, 10:08:55 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/9a4a429a9682a019397fe138615ea4aa99c6203b\n",
-  "aliases": "CVE-2026-145927\n",
+  "aliases": "GHSA-69xh-4c83-9vq9\nCVE-2026-145927\n",
   "assigner": "Linux",
   "epss": 0.0,
   "enisaIdProduct": [

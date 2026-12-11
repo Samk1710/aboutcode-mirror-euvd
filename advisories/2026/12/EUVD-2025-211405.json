@@ -10,7 +10,7 @@
   "references": "https://gitlab.com/Shinobi-Systems/Shinobi/-/commit/faf94ed6612aab070a95e2837e812c83b0de57a0\nhttps://gitlab.com/Shinobi-Systems/Shinobi/-/blob/92d34a6337eb735d52f23de1ab72abcdcccb9b83/libs/auth.js#L231-280\nhttps://gitlab.com/Shinobi-Systems/Shinobi/-/blob/92d34a6337eb735d52f23de1ab72abcdcccb9b83/libs/auth/utils.js#L38-66\nhttps://www.ericholub.com/blog/shinobi-rce/\nhttps://github.com/eric-m-holub/shinobreach\nhttps://gitlab.com/Shinobi-Systems/Shinobi\nhttps://www.vulncheck.com/advisories/shinobi-before-commit-faf94ed6-superuser-authentication-bypass-via-password-hash\n",
   "aliases": "CVE-2025-71481\nGHSA-3qwq-px66-7vhq\n",
   "assigner": "VulnCheck",
-  "epss": 0.69,
+  "epss": 0.99,
   "enisaIdProduct": [
     {
       "id": "2adcb14e-677a-3d79-b320-b4142ab273d4",

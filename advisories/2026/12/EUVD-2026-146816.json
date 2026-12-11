@@ -10,7 +10,7 @@
   "references": "https://github.com/steipete/CodexBar/issues/3205\nhttps://github.com/steipete/CodexBar/commit/0b54a928ff0602e292efc4b4c26c022356917f2e\nhttps://github.com/steipete/CodexBar/releases/tag/v0.56.0\nhttps://github.com/steipete/CodexBar/blob/v0.55.1/bin/install-codexbar-cli.sh#L25\nhttps://www.vulncheck.com/advisories/codexbar-before-0.56.0-local-privilege-escalation-via-inherited-bash-env\n",
   "aliases": "CVE-2026-146656\nGHSA-xfrj-7q2x-723h\n",
   "assigner": "VulnCheck",
-  "epss": 0.19,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "010eb254-d52f-3e15-8bdb-fbf16612039f",

@@ -10,7 +10,7 @@
   "references": "https://www.facebook.com/security/advisories/cve-2026-23871\nhttps://www.whatsapp.com/security/advisories/2026\n",
   "aliases": "CVE-2026-23871\nGHSA-86jh-mmcr-5q78\n",
   "assigner": "Meta",
-  "epss": 0.48,
+  "epss": 1.47,
   "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
   "enisaIdProduct": [
     {

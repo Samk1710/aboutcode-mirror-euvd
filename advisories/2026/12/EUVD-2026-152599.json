@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://www.incibe.es/en/incibe-cert/notices/aviso/incorrect-validation-x509-certificates-mbed-tls\n",
-  "aliases": "CVE-2026-10728\n",
+  "aliases": "CVE-2026-10728\nGHSA-x5v6-83fc-r5vv\n",
   "assigner": "INCIBE",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "06a8665a-d254-3488-897b-18ed6947140e",

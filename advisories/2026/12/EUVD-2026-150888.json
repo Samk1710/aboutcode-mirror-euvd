@@ -10,7 +10,7 @@
   "references": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html\nhttps://issues.chromium.org/issues/577801952\n",
   "aliases": "CVE-2026-148079\nGHSA-fmwr-3m88-rpm5\n",
   "assigner": "Chrome",
-  "epss": 0.41,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "e94c2ff3-104d-39ed-a3a6-05c177ce07f4",

@@ -10,7 +10,7 @@
   "references": "https://matt.ucc.asn.au/dropbear/CHANGES\nhttps://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87\nhttps://github.com/mkj/dropbear/commit/0a33465c653e7829c390c3d650925649b500b45b\nhttps://github.com/libtom/libtomcrypt/blob/a87561c91a029158b6c45d5c372677229a59b803/src/pk/ecc/ltc_ecc_mulmod_timing.c#L95\n",
   "aliases": "CVE-2026-146431\nGHSA-9q88-gf34-vpp5\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.93,
   "enisaIdProduct": [
     {
       "id": "cf5ffcff-4326-313c-ab1e-56951d5346d4",

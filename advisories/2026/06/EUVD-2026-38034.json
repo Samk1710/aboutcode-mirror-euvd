@@ -10,7 +10,7 @@
   "references": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb\nhttps://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754\nhttps://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57\nhttps://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d\nhttps://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e\nhttps://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f\nhttps://git.kernel.org/stable/c/90e47dc5c572d1c73971ac51c7428803f42b78eb\nhttps://git.kernel.org/stable/c/18fc650ccd7fe3376eca89203668cfb8268f60df\n",
   "aliases": "CVE-2026-52910\nGHSA-gj4p-2qjv-wchv\n",
   "assigner": "Linux",
-  "epss": 0.16,
+  "epss": 0.41,
   "exploitedSince": "Dec 9, 2026, 12:00:00 AM",
   "enisaIdProduct": [
     {

@@ -10,7 +10,7 @@
   "references": "https://medium.com/@harshrajsinghania/three-vulnerabilities-i-found-while-auditing-openjpegs-openjpip-implementation-8b15ee66946e\nhttps://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/src/lib/openjpip/sock_manager.c#L120-L141\nhttps://github.com/uclouvain/openjpeg#unmaintained-repository\nhttps://www.vulncheck.com/advisories/openjpeg-openjpip-through-2.5.4-infinite-loop-via-receive-stream-on-peer-eof\n",
   "aliases": "GHSA-93pq-8rm5-mhvm\nCVE-2026-147812\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.83,
   "enisaIdProduct": [
     {
       "id": "493c7915-90a8-30b1-bf9a-4a7f023cfef9",
