@@ -10,7 +10,7 @@
   "references": "https://www.joomunited.com/products/dropfiles\nhttps://www.joomunited.com/changelog/dropfiles-changelog\n",
   "aliases": "CVE-2026-141216\nGHSA-r2f9-8gwh-75h7\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "62ed1bae-df40-358c-b77c-6b2a20e77ad2",

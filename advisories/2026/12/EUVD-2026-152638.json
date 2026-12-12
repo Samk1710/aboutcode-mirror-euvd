@@ -10,7 +10,7 @@
   "references": "https://extensionsforjoomla.com/components-modules/vik-appointments\nhttps://extensionsforjoomla.com/vikapi/changelog/vap/1.7.10\n",
   "aliases": "GHSA-5p8c-4vxw-cqp5\nCVE-2026-141961\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "6a3775c2-b1f2-33bb-9a42-bbf9cab8cc45",

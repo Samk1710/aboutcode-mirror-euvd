@@ -10,7 +10,7 @@
   "references": "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm\nhttps://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28334\n",
   "aliases": "GHSA-274j-pqgc-ccq2\nCVE-2026-28334\n",
   "assigner": "SolarWinds",
-  "epss": 0.0,
+  "epss": 2.24,
   "enisaIdProduct": [
     {
       "id": "45b9ca13-ad8e-3ead-b8c2-af847f7c3bf1",

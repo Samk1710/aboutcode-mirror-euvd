@@ -10,7 +10,7 @@
   "references": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390\n",
   "aliases": "CVE-2026-141121\nGHSA-5p8x-7fxq-g3wg\n",
   "assigner": "NetScaler",
-  "epss": 0.0,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "01cdcfac-db72-3171-8d81-d4d63ec45c4c",

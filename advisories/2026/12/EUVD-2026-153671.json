@@ -10,7 +10,7 @@
   "references": "https://download.cyberpower.com/psa/cyberpower/PSA-051-26001.pdf\nhttps://www.cyberpower.com/content/support/product-security-advisory\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02\nhttps://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-02.json\n",
   "aliases": "CVE-2026-120992\nGHSA-mw6h-pv5j-2c4c\n",
   "assigner": "icscert",
-  "epss": 0.0,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "bd83c64d-6c3d-375c-b413-de86c9285b48",

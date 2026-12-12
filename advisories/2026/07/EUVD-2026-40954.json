@@ -10,7 +10,7 @@
   "references": "https://cert.pl/en/posts/2026/07/CVE-2026-53902\nhttps://mco.mycomplianceoffice.com/\n",
   "aliases": "GHSA-59mp-p3m2-6wr7\nCVE-2026-53908\n",
   "assigner": "CERT-PL",
-  "epss": 0.21,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "14ce523d-f1fa-3afa-a884-7eecfaba6913",

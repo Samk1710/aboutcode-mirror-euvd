@@ -10,7 +10,7 @@
   "references": "https://github.com/gravitational/teleport/commit/926d0297dc684649d812c0a83e9d2688cee9322b\nhttps://github.com/gravitational/teleport/blob/branch/v19/CHANGELOG.md\n",
   "aliases": "GHSA-7r76-4ww2-rp76\nCVE-2026-150016\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "f1fc12cf-e0fb-3402-afa8-32fd8a5f0c64",

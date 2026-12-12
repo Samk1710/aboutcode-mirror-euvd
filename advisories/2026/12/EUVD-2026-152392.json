@@ -10,7 +10,7 @@
   "references": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/\n",
   "aliases": "GHSA-mpm8-6j49-2hh2\nCVE-2026-12368\n",
   "assigner": "PaperCut",
-  "epss": 1.9,
+  "epss": 2.29,
   "enisaIdProduct": [
     {
       "id": "9afea88c-3f34-3556-924f-9967f44116cc",

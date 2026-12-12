@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/290202\nhttps://vuldb.com/vuln/290202/cti\nhttps://vuldb.com/cve/CVE-2025-0223\nhttps://vuldb.com/submit/466963\nhttps://vuldb.com/submit/466965\nhttps://vuldb.com/submit/466966\nhttps://vuldb.com/submit/466967\nhttps://shareforall.notion.site/IOBit-Uninstaller-IURegistryFilter-0x8001E000-NPD-DOS-15260437bb1e80e482e0e3c9b22b58d0\nhttps://www.iobit.com/en/password-protected-folder.php\n",
   "aliases": "CVE-2025-0223\nGHSA-r5jx-gqfh-5pmr\n",
   "assigner": "VulDB",
-  "epss": 0.36,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "02ab2d83-b91e-39b1-b3dc-10c480c9bc0e",

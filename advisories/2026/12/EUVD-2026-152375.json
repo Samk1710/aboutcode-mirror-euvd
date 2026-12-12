@@ -10,7 +10,7 @@
   "references": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/\n",
   "aliases": "GHSA-vxvj-gqh5-j2wg\nCVE-2026-11955\n",
   "assigner": "PaperCut",
-  "epss": 1.39,
+  "epss": 1.7,
   "enisaIdProduct": [
     {
       "id": "003e1231-6197-3bb3-a10a-e22be15d162a",

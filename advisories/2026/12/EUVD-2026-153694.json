@@ -10,7 +10,7 @@
   "references": "https://www.tp-link.com/us/support/download/archer-ax73/v1/#Firmware\nhttps://www.tp-link.com/en/support/download/archer-ax73/v1/#Firmware\nhttps://www.tp-link.com/us/support/faq/5431/\n",
   "aliases": "CVE-2026-115945\nGHSA-7jgf-r834-54pm\n",
   "assigner": "TPLink",
-  "epss": 0.0,
+  "epss": 2.18,
   "enisaIdProduct": [
     {
       "id": "3172fc8a-0504-39d0-9b81-0f1d56e6e426",

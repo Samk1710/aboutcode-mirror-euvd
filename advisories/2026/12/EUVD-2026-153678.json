@@ -10,7 +10,7 @@
   "references": "https://github.com/gravitational/teleport/blob/cfe10fd5b3c002dc7349341dc9a703e606235d75/lib/srv/desktop/tdp/protocol/legacy/proto.go#L368-L380\nhttps://github.com/gravitational/teleport/blob/cfe10fd5b3c002dc7349341dc9a703e606235d75/lib/web/desktop.go#L745\nhttps://github.com/gravitational/teleport/pull/67120\n",
   "aliases": "GHSA-c3w4-7799-5h3h\nCVE-2026-150025\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "3d4352e8-ca9e-3678-a0b7-0c857a5ae1e8",

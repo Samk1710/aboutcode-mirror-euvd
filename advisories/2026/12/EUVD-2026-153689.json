@@ -10,7 +10,7 @@
   "references": "https://www.hikvision.com/en/support/cybersecurity/security-advisory/security-vulnerabilities-in-hikcentral-professional-20261209/\n",
   "aliases": "CVE-2026-57594\nGHSA-3rwm-f4xc-355w\n",
   "assigner": "hikvision",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "dd44428d-02eb-3ecf-a277-753d92f46b5d",

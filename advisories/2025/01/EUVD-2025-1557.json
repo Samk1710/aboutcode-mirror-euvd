@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/290201\nhttps://vuldb.com/vuln/290201/cti\nhttps://vuldb.com/cve/CVE-2025-0222\nhttps://vuldb.com/submit/466956\nhttps://vuldb.com/submit/466962\nhttps://shareforall.notion.site/IOBit-Uninstaller-IUProcessFilter-0x8001E000-NPD-DOS-15260437bb1e809c81bbc484c53b17bc\nhttps://www.iobit.com/en/password-protected-folder.php\n",
   "aliases": "GHSA-9g72-vrh2-4xqw\nCVE-2025-0222\n",
   "assigner": "VulDB",
-  "epss": 0.36,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "00841c82-9686-3a9d-8eb2-d97bb2608a3c",

@@ -8,7 +8,7 @@
   "references": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/\n",
   "aliases": "GHSA-mqpj-5w7r-4hvm\nCVE-2026-104481\n",
   "assigner": "imaginationtech",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "362dc139-e162-3ce8-b86a-a13441985eb4",

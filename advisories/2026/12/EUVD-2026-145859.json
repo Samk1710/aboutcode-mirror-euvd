@@ -10,7 +10,7 @@
   "references": "https://shibboleth.net/community/advisories/secadv_20261130.txt\nhttps://codeberg.org/Shibboleth/cpp-opensaml/commit/ba8fb40945176567b50a01c77787f432ddb662cf\n",
   "aliases": "GHSA-w8pm-5f44-vc43\nCVE-2026-145755\n",
   "assigner": "mitre",
-  "epss": 0.47,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "927fccd4-1a93-352b-aa82-eb5c37a7ea9f",

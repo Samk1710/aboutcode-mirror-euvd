@@ -10,7 +10,7 @@
   "references": "https://support.apple.com/en-us/127110\nhttps://support.apple.com/en-us/127111\nhttps://support.apple.com/en-us/127115\nhttps://support.apple.com/en-us/127116\nhttps://support.apple.com/en-us/127117\nhttps://support.apple.com/en-us/127118\nhttps://support.apple.com/en-us/127119\nhttps://support.apple.com/en-us/127120\n",
   "aliases": "GHSA-hcrq-r2rc-m54f\nCVE-2026-28920\n",
   "assigner": "apple",
-  "epss": 0.34,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "0b309e78-ffc9-39cc-b5af-bed10ca62417",

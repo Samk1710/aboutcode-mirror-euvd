@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-128987\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2462869\nhttps://gitlab.freedesktop.org/dbus/dbus/-/work_items/587\n",
   "aliases": "GHSA-4734-9v83-3gjc\nCVE-2026-128987\n",
   "assigner": "redhat",
-  "epss": 0.16,
+  "epss": 0.17,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

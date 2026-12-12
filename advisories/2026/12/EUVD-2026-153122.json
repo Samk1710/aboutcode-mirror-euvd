@@ -10,7 +10,7 @@
   "references": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697414\n",
   "aliases": "GHSA-wm34-hw9j-38qw\nCVE-2026-146640\n",
   "assigner": "Citrix",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "2569f40f-4b07-37dc-878c-66157a17ac25",

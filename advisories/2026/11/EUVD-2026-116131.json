@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:102896\nhttps://access.redhat.com/errata/RHSA-2026:102899\nhttps://access.redhat.com/errata/RHSA-2026:102914\nhttps://access.redhat.com/errata/RHSA-2026:102917\nhttps://access.redhat.com/errata/RHSA-2026:103453\nhttps://access.redhat.com/errata/RHSA-2026:103509\nhttps://access.redhat.com/errata/RHSA-2026:103812\nhttps://access.redhat.com/errata/RHSA-2026:104058\nhttps://access.redhat.com/errata/RHSA-2026:106668\nhttps://access.redhat.com/errata/RHSA-2026:106685\nhttps://access.redhat.com/security/cve/CVE-2026-82976\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2526334\nhttps://github.com/openshift/image-customization-controller\nhttps://redhat.atlassian.net/browse/OCPBUGS-105396\n",
   "aliases": "CVE-2026-82976\nGHSA-37j3-6wgh-2q48\n",
   "assigner": "redhat",
-  "epss": 0.34,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "0d31ec44-4ae8-3138-b05b-f6cd769e3bc1",

@@ -10,7 +10,7 @@
   "references": "https://download.cyberpower.com/psa/cyberpower/PSA-051-26001.pdf\nhttps://www.cyberpower.com/content/support/product-security-advisory\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02\nhttps://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-02.json\n",
   "aliases": "GHSA-8x78-pjcp-q2pj\nCVE-2026-123004\n",
   "assigner": "icscert",
-  "epss": 0.0,
+  "epss": 1.26,
   "enisaIdProduct": [
     {
       "id": "0d0867bc-1d71-3723-9438-0be466d2e605",

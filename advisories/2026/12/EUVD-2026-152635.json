@@ -10,7 +10,7 @@
   "references": "https://www.joomboost.com/joomla-components/181-joomgrabber.html\nhttps://www.joomboost.com/components-changelogs/258-joomgrabber-changelog.html/release-1037\n",
   "aliases": "GHSA-7r3r-rvf7-g2gc\nCVE-2026-138172\n",
   "assigner": "Joomla",
-  "epss": 0.45,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "a753921b-0dda-3caf-aea9-fc0ff2e7c913",

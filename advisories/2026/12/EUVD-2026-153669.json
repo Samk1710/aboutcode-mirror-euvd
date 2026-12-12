@@ -10,7 +10,7 @@
   "references": "https://gitlab.com/systerel/S2OPC/-/work_items/1847\nhttps://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06\nhttps://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-344-06.json\n",
   "aliases": "CVE-2026-142466\nGHSA-7q9q-c488-r32v\n",
   "assigner": "icscert",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "1c67f064-71c4-35ca-97c3-650d97ed3aa7",

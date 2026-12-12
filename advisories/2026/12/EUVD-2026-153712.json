@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a3f0d342-c28a-4cbc-bbfd-49bd53f9bd7f?source=cve\nhttps://plugins.trac.wordpress.org/browser/wc-frontend-manager/tags/6.8.1/controllers/products-manager/wcfm-controller-products-manage.php#L108\nhttps://plugins.trac.wordpress.org/browser/wc-frontend-manager/tags/6.8.1/controllers/products-manager/wcfm-controller-products-manage.php#L96\nhttps://plugins.trac.wordpress.org/browser/wc-frontend-manager/tags/6.8.1/core/class-wcfm-ajax.php#L151\nhttps://plugins.svn.wordpress.org/wc-frontend-manager/\nhttps://plugins.trac.wordpress.org/changeset/3779286/wc-frontend-manager/trunk/controllers/products-manager/wcfm-controller-products-manage.php\n",
   "aliases": "CVE-2026-92968\nGHSA-7fhj-cmrp-222g\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "c6361482-44d6-3e27-a39b-7cfc026ad95b",

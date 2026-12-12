@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://www.twcert.org.tw/tw/cp-132-11576-86225-1.html\nhttps://www.twcert.org.tw/en/cp-139-11577-fbe61-2.html\n",
-  "aliases": "CVE-2026-150085\n",
+  "aliases": "GHSA-x87q-gh77-8c6q\nCVE-2026-150085\n",
   "assigner": "twcert",
-  "epss": 0.0,
+  "epss": 0.89,
   "enisaIdProduct": [
     {
       "id": "5496ce45-81af-3c19-bd25-6ceb7bec7aca",

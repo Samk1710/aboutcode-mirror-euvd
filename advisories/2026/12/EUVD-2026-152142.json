@@ -10,7 +10,7 @@
   "references": "https://security.paloaltonetworks.com/CVE-2026-0342\n",
   "aliases": "GHSA-p6w6-23f4-735x\nCVE-2026-0342\n",
   "assigner": "palo_alto",
-  "epss": 0.43,
+  "epss": 1.61,
   "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
   "enisaIdProduct": [
     {

@@ -10,7 +10,7 @@
   "references": "https://www.keyence.com/kv_vulnerability26112501\nhttps://jvn.jp/en/vu/JVNVU90818181/\n",
   "aliases": "CVE-2026-143798\nGHSA-c887-6rj8-52mh\n",
   "assigner": "jpcert",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "6dbd476f-e8d3-38fb-9fff-383cda6c3b5b",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4380dda2-95c2-46df-b2cb-7d8ea93873f2?source=cve\nhttps://crocoblock.com/changelog/\n",
   "aliases": "CVE-2026-144346\nGHSA-m54r-5xwr-7qhc\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.45,
   "enisaIdProduct": [
     {
       "id": "2356bef5-cd71-3bb4-950c-1098999424d8",

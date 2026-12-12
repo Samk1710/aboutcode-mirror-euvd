@@ -8,7 +8,7 @@
   "references": "https://wpscan.com/vulnerability/f90b69a0-b580-47f0-95b2-e0adb22c7059/\n",
   "aliases": "GHSA-8h2r-gfjh-j32p\nCVE-2026-121846\n",
   "assigner": "WPScan",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "3d7427f0-543a-340d-ac2a-ed932872362b",

@@ -10,7 +10,7 @@
   "references": "https://github.com/gravitational/teleport/blob/cfe10fd5b3c002dc7349341dc9a703e606235d75/lib/ipc/server.go#L101\nhttps://github.com/gravitational/teleport/blob/cfe10fd5b3c002dc7349341dc9a703e606235d75/lib/ipc/server.go#L246\nhttps://github.com/gravitational/teleport/blob/branch/v18/lib/hardwarekey/agent.go#L101\n",
   "aliases": "GHSA-xhrg-p929-pw6m\nCVE-2026-150024\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.13,
   "enisaIdProduct": [
     {
       "id": "2e3e1507-0a75-3ebd-b6b8-8e52b87cd3e0",

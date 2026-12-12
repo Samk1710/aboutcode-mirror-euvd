@@ -10,7 +10,7 @@
   "references": "https://camel.apache.org/security/CVE-2026-132172.html\nhttps://github.com/apache/camel-kamelets/issues/3210\nhttps://github.com/apache/camel-kamelets/pull/3211\n",
   "aliases": "GHSA-8372-cfcv-xw7x\nCVE-2026-132172\n",
   "assigner": "apache",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "d20d99c4-c10b-3fb4-891d-6278945e12ca",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://cert.pl/en/posts/2026/12/CVE-2026-132225\n",
-  "aliases": "CVE-2026-132225\n",
+  "aliases": "GHSA-4v6f-p6xh-hm84\nCVE-2026-132225\n",
   "assigner": "CERT-PL",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/9251cd10-5188-4d22-9363-8f8d990188a9?source=cve\nhttps://plugins.trac.wordpress.org/changeset/3522245/\nhttps://research.cleantalk.org/cve-2026-2307\n",
   "aliases": "CVE-2026-2307\nGHSA-8wxv-5462-4879\n",
   "assigner": "Wordfence",
-  "epss": 0.32,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "6cd37395-09e7-33bb-b528-13d0d907722b",

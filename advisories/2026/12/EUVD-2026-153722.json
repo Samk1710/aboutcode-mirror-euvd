@@ -10,7 +10,7 @@
   "references": "https://www.qt.io/security-advisories?search=CVE-2026-95611\nhttps://codereview.qt-project.org/c/qt/qtsvg/+/772914\n",
   "aliases": "GHSA-7jwj-v8m6-73wv\nCVE-2026-95611\n",
   "assigner": "Qt",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "836eb943-cd1a-3fc7-84fe-eb815b94f986",

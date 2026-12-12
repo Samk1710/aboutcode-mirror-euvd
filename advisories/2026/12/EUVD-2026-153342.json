@@ -10,7 +10,7 @@
   "references": "https://www.zerodayinitiative.com/advisories/ZDI-26-1163/\nhttps://gitlab.gnome.org/GNOME/gimp/-/commit/22d5f4c13521096cc71a8feb2f40df9774982a63\n",
   "aliases": "CVE-2026-134008\nGHSA-qprr-8f9v-j6cf\n",
   "assigner": "zdi",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "dc2459ab-8d26-3a88-8c21-a82c8832b7d7",

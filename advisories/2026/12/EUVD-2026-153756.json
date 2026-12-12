@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/king-addons/vulnerability/wordpress-king-addons-for-elementor-plugin-51-1-91-broken-access-control-vulnerability?_s_id=cve\n",
   "aliases": "GHSA-cv58-hr52-4732\nCVE-2026-148774\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "c501d5d2-3e82-3b74-ba48-36ec8e0c4696",

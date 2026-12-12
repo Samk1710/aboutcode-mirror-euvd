@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/290200\nhttps://vuldb.com/vuln/290200/cti\nhttps://vuldb.com/cve/CVE-2025-0221\nhttps://vuldb.com/submit/466955\nhttps://shareforall.notion.site/IOBit-Protected-Folder-pffilter-0x22200C-NPD-DOS-15260437bb1e80b2a477d42396d5d06c\nhttps://www.iobit.com/en/password-protected-folder.php\n",
   "aliases": "CVE-2025-0221\nGHSA-x45x-pqwc-c7f3\n",
   "assigner": "VulDB",
-  "epss": 0.36,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "0d93cc4d-39d5-3ba8-925c-8a80cb4488e7",

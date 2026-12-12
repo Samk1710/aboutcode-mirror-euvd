@@ -10,7 +10,7 @@
   "references": "https://www.aimy-extensions.com/\n",
   "aliases": "GHSA-9v77-wr8m-6hp9\nCVE-2026-141202\n",
   "assigner": "Joomla",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "01d88498-0cc3-397c-b3d0-ae4f188d7166",

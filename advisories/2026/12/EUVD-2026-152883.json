@@ -10,7 +10,7 @@
   "references": "https://httpd.apache.org/security/vulnerabilities_24.html\n",
   "aliases": "GHSA-frqp-x45v-3g2x\nCVE-2026-137827\n",
   "assigner": "apache",
-  "epss": 0.0,
+  "epss": 2.88,
   "enisaIdProduct": [
     {
       "id": "68ba96d7-7848-3112-872f-b295ac58bf89",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://docs.azul.com/payara-community/release-notes/release-notes-7.2026.12.html\nhttps://docs.azul.com/payara/release-notes/release-notes-7.7.0.html\nhttps://docs.azul.com/payara/version/6/release-notes/release-notes-6.45.0.html\nhttps://docs.azul.com/payara/version/5/release-notes/release-notes-5.94.0.html\nhttps://docs.azul.com/payara/version/4/release-notes/release-notes-4.1.2.191.62.html\nhttps://docs.azul.com/payara-community/security/security-fix-list.html\n",
-  "aliases": "CVE-2026-113701\n",
+  "aliases": "CVE-2026-113701\nGHSA-293c-v8v8-f963\n",
   "assigner": "Payara",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/pgadmin-org/pgadmin4/issues/10962\nhttps://github.com/pgadmin-org/pgadmin4/commit/ee6d5540b777dce7b9f128808064e00265e885d0\n",
   "aliases": "CVE-2026-145795\nGHSA-cvg5-564h-rq3c\n",
   "assigner": "PostgreSQL",
-  "epss": 0.0,
+  "epss": 0.83,
   "enisaIdProduct": [
     {
       "id": "2979310c-a792-3e26-9a1d-092074ef2d25",

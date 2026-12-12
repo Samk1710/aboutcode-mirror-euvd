@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
   "references": "https://access.redhat.com/security/cve/CVE-2026-148825\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2595402\n",
-  "aliases": "CVE-2026-148825\n",
+  "aliases": "CVE-2026-148825\nGHSA-f6mj-p3pc-r87p\n",
   "assigner": "redhat",
   "epss": 0.0,
   "enisaIdProduct": [],

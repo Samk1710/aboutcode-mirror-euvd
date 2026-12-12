@@ -10,7 +10,7 @@
   "references": "https://www.tp-link.com/en/support/download/archer-be800/v1/#Firmware\nhttps://www.tp-link.com/us/support/download/archer-be800/v1/#Firmware\nhttps://www.tp-link.com/en/support/download/archer-be3600/v1/#Firmware\nhttps://www.tp-link.com/us/support/download/archer-be3600/v1/#Firmware\nhttps://www.tp-link.com/kr/support/download/archer-be3600/v1/#Firmware\nhttps://www.tp-link.com/en/support/download/archer-ax75/v1/#Firmware\nhttps://www.tp-link.com/us/support/download/archer-ax75/v1/#Firmware\nhttps://www.tp-link.com/us/support/faq/5264/\nhttps://www.tp-link.com/us/support/download/archer-ax55/v1/#Firmware\nhttps://www.tp-link.com/en/support/download/archer-ax55/v1/#Firmware\n",
   "aliases": "GHSA-3h97-6772-mpj4\nCVE-2026-9254\n",
   "assigner": "TPLink",
-  "epss": 2.54,
+  "epss": 2.88,
   "enisaIdProduct": [
     {
       "id": "2117eb56-4e59-3600-bf6e-ea0ee212a96d",

@@ -10,7 +10,7 @@
   "references": "https://github.com/lwip-tcpip/lwip/commit/a09bf106af4b9542122125785ac16c330f985301\nhttps://savannah.nongnu.org/bugs/?68959\nhttps://github.com/lwip-tcpip/lwip/commit/f6137fbc66ec8c8bbad07a0d7c3fccc36046adb8\nhttps://savannah.nongnu.org/projects/lwip\n",
   "aliases": "GHSA-qq3q-8q3r-pffv\nCVE-2026-148995\n",
   "assigner": "ENISA",
-  "epss": 0.0,
+  "epss": 0.88,
   "enisaIdProduct": [
     {
       "id": "23c25f31-e6a1-34a0-9f8c-93c051e43dda",

@@ -10,7 +10,7 @@
   "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
   "aliases": "CVE-2026-136858\nGHSA-2jpf-2fm5-p992\n",
   "assigner": "JetBrains",
-  "epss": 1.66,
+  "epss": 10.79,
   "exploitedSince": "Dec 10, 2026, 12:00:00 AM",
   "enisaIdProduct": [
     {

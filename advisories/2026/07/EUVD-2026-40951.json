@@ -10,7 +10,7 @@
   "references": "https://cert.pl/en/posts/2026/07/CVE-2026-53902\nhttps://mco.mycomplianceoffice.com/\n",
   "aliases": "CVE-2026-53905\nGHSA-4hjp-j24w-p3rr\n",
   "assigner": "CERT-PL",
-  "epss": 0.19,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "85aed7eb-0bb4-351d-b4bf-b7ce59028c97",

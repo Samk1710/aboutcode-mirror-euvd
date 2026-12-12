@@ -10,7 +10,7 @@
   "references": "https://fortiguard.fortinet.com/psirt/#7663\n",
   "aliases": "CVE-2026-142384\nGHSA-6c47-gjx9-9j5c\n",
   "assigner": "fortinet",
-  "epss": 0.0,
+  "epss": 1.07,
   "enisaIdProduct": [
     {
       "id": "03e96e8d-c5f4-38b2-9cff-72ac9573e2f3",

@@ -10,7 +10,7 @@
   "references": "https://www.toshibatec.co.jp/news/info/20261211-01.html\nhttps://www.toshibatec.com/information/20261211_01.html\nhttps://jvn.jp/vu/JVNVU95465400/\n",
   "aliases": "GHSA-wxhw-ghqj-5w4r\nCVE-2026-78700\n",
   "assigner": "Toshiba",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "051c7248-8012-30f0-96a9-f42c610ccf40",

@@ -8,7 +8,7 @@
   "references": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/\n",
   "aliases": "GHSA-79fx-fg29-3rch\nCVE-2026-84102\n",
   "assigner": "imaginationtech",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "2210ce68-f381-37af-8cad-a22464c6254c",
