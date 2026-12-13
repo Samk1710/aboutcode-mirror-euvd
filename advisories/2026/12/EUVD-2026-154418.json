@@ -10,7 +10,7 @@
   "references": "https://github.com/nvm-sh/nvm/security/advisories/GHSA-p2mr-6mr4-wh65\nhttps://github.com/nvm-sh/nvm/commit/6f5767a530d186f013dca720c30858577e773f1d\n",
   "aliases": "CVE-2026-130026\n",
   "assigner": "harborist",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "c6050655-eaa6-3bed-8805-d1ef3c360ab7",

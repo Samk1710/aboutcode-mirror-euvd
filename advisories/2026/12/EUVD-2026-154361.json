@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-118866\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2563249\n",
   "aliases": "GHSA-8hmq-45vj-75pp\nCVE-2026-118866\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

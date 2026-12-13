@@ -10,7 +10,7 @@
   "references": "https://github.com/nvm-sh/nvm/security/advisories/GHSA-mfq9-j5pg-74fg\nhttps://github.com/nvm-sh/nvm/commit/b32a751ac1fd98587ebc8f234a507bef4f32c421\n",
   "aliases": "CVE-2026-150607\n",
   "assigner": "harborist",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "a54c5a20-0565-3392-83e9-9bbf98b92e14",

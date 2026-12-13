@@ -10,7 +10,7 @@
   "references": "https://github.com/froxlor/froxlor/security/advisories/GHSA-vgc5-jvp9-hxjm\nhttps://www.vulncheck.com/advisories/froxlor-2.2.0-before-2.3.17-php-code-injection-via-installer-mysql-password\n",
   "aliases": "GHSA-rv3h-6m9m-7885\nCVE-2026-147652\n",
   "assigner": "VulnCheck",
-  "epss": 1.0,
+  "epss": 1.27,
   "enisaIdProduct": [
     {
       "id": "cf1ee93b-3b10-35b7-9055-e8bb287c113e",

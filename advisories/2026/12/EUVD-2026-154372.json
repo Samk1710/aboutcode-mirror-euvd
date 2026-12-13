@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d0704257-89f5-4bd2-8a42-122f6b90e4d6?source=cve\nhttps://plugins.trac.wordpress.org/browser/gamipress/tags/8.2.3/includes/custom-tables/user-earnings.php#L165\nhttps://plugins.trac.wordpress.org/browser/gamipress/tags/8.2.3/libraries/ct-ajax-list-table/includes/ajax-functions.php#L47\nhttps://plugins.trac.wordpress.org/browser/gamipress/tags/8.2.3/libraries/ct/includes/class-ct-query.php#L698\nhttps://plugins.trac.wordpress.org/browser/gamipress/tags/8.2.3/libraries/ct-ajax-list-table/includes/ajax-functions.php#L39\nhttps://plugins.trac.wordpress.org/browser/gamipress/tags/8.2.3/libraries/ct-ajax-list-table/includes/scripts.php#L43\nhttps://plugins.trac.wordpress.org/changeset/3861279/gamipress/trunk/includes/custom-tables/user-earnings.php\n",
   "aliases": "GHSA-c53h-c24p-qf88\nCVE-2026-149596\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "b8515518-e6ee-3e27-bea3-2fc0d1308664",

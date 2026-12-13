@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-6502\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2597100\n",
   "aliases": "GHSA-6v8p-8rxq-879g\nCVE-2026-6502\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

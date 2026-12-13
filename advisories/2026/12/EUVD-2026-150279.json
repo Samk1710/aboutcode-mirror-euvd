@@ -10,7 +10,7 @@
   "references": "https://github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7\nhttps://www.vulncheck.com/advisories/litellm-1.63.2-before-1.103.0-persistent-deployment-poisoning-via-client-side-api-base\n",
   "aliases": "GHSA-mmg9-chh2-hppr\nCVE-2026-147680\n",
   "assigner": "VulnCheck",
-  "epss": 0.33,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "fe86640b-164b-35d0-afc3-c95d2329e3b3",

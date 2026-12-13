@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d2e1b06b-bc8c-4521-81c7-4332868decf9?source=cve\nhttps://plugins.trac.wordpress.org/browser/easy-swipebox/tags/1.1.2/public/js/jquery.init.js#L7\nhttps://plugins.trac.wordpress.org/browser/easy-swipebox/tags/1.1.2/public/js/jquery.swipebox.js#L127\nhttps://plugins.trac.wordpress.org/browser/easy-swipebox/tags/1.1.2/public/js/jquery.swipebox.js#L768\nhttps://plugins.trac.wordpress.org/browser/easy-swipebox/tags/1.1.2/public/js/jquery.swipebox.js#L858\nhttps://plugins.trac.wordpress.org/browser/easy-swipebox/tags/1.1.2/public/js/jquery.swipebox.js#L725\nhttps://plugins.trac.wordpress.org/changeset/3822309/easy-swipebox/trunk/public/js/jquery.swipebox.js\n",
   "aliases": "GHSA-xqw3-38f4-vmw5\nCVE-2026-137118\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.57,
   "enisaIdProduct": [
     {
       "id": "87b81c1c-7a4e-3a5d-8f3f-3faf66a030c7",

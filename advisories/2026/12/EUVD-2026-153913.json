@@ -10,7 +10,7 @@
   "references": "https://github.com/python/cpython/issues/163335\nhttps://github.com/python/cpython/pull/163346\nhttps://github.com/python/cpython/commit/04a2d78c194449a288525b58f071756d183ac625\n",
   "aliases": "CVE-2026-147483\nGHSA-3rx9-8534-c5w7\n",
   "assigner": "PSF",
-  "epss": 0.0,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "02c6ff47-8197-303d-88be-1261ab430796",

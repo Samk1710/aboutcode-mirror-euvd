@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/9ccf1503-d9e9-4b3b-ad24-c2c4a4a132c3?source=cve\nhttps://plugins.trac.wordpress.org/browser/wp-registration/tags/6.8/inc/classes/class.register.php#L49\nhttps://plugins.trac.wordpress.org/browser/wp-registration/tags/6.8/inc/hooks.php#L30\nhttps://plugins.trac.wordpress.org/browser/wp-registration/tags/6.8/wp-registration.php#L128\nhttps://plugins.trac.wordpress.org/changeset/3625356/wp-registration/trunk/inc/classes/class.register.php\n",
-  "aliases": "CVE-2026-9020\n",
+  "aliases": "GHSA-xmm2-2v7h-vf94\nCVE-2026-9020\n",
   "assigner": "Wordfence",
   "epss": 0.0,
   "enisaIdProduct": [

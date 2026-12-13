@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/311b49aa-a7b6-4afa-9ae5-a1f6d2b546b2?source=cve\nhttps://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.1/includes/Blocks/Includes/Render_Blocks_Templates.php#L126\nhttps://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.1/includes/Blocks/Includes/Render_Blocks_Templates.php#L64\nhttps://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.1/includes/Blocks/Includes/Render_Blocks_Templates.php#L87\nhttps://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.1/includes/Blocks/Includes/Weather_Block_Register.php#L118\nhttps://plugins.trac.wordpress.org/changeset/3861548\nhttps://plugins.trac.wordpress.org/changeset/3861548/location-weather/trunk/includes/Blocks/Includes/Render_Blocks_Templates.php\n",
   "aliases": "CVE-2026-149593\nGHSA-2wm3-6fhf-phm3\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.05,
   "enisaIdProduct": [
     {
       "id": "cfb21626-111d-3c42-ac0b-173654322353",

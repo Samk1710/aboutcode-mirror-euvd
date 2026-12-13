@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/456694\nhttps://vuldb.com/vuln/456694/cti\nhttps://vuldb.com/cve/CVE-2026-150418\nhttps://vuldb.com/submit/1089865\nhttps://github.com/qwer1230011107/vuldb-reports/blob/main/easy-code-manager/01-%E6%9C%AA%E8%AE%A4%E8%AF%81DoS.md\n",
-  "aliases": "CVE-2026-150418\n",
+  "aliases": "GHSA-j2hf-gf7w-2rmw\nCVE-2026-150418\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/hacdias/webdav/security/advisories/GHSA-chxv-mvjv-f92j\nhttps://github.com/hacdias/webdav/commit/f869dd627606c7ed45ab51accbdcfe07f4af365b\nhttps://github.com/hacdias/webdav/releases/tag/v5.14.2\nhttps://github.com/hacdias/webdav/blob/v5.14.1/lib/request.go#L16-L57\nhttps://github.com/hacdias/webdav/blob/v5.14.1/lib/permissions.go#L29-L36\nhttps://github.com/hacdias/webdav/blob/v5.14.1/lib/permissions.go#L90-L95\nhttps://www.vulncheck.com/advisories/hacdias-webdav-before-5.14.2-authorization-bypass-via-dot-segments\n",
   "aliases": "CVE-2026-150515\nGHSA-r8fw-p94j-93mp\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "235501e2-1c46-31d7-8df7-2398f0679dce",

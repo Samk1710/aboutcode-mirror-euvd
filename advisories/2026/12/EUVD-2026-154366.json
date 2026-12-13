@@ -8,7 +8,7 @@
   "references": "https://github.com/cpan-authors/XML-LibXML/issues/135\nhttps://github.com/cpan-authors/XML-LibXML/pull/142\nhttps://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch\nhttps://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes\n",
   "aliases": "GHSA-cpqr-4jf3-76jf\nCVE-2026-8246\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

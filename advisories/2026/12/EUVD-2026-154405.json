@@ -8,7 +8,7 @@
   "references": "https://wpscan.com/vulnerability/674556f1-9321-4121-b46d-01526020f0f2/\n",
   "aliases": "GHSA-hmhr-c5g4-qxpp\nCVE-2026-125872\n",
   "assigner": "WPScan",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "d0ccdd6f-46e9-3283-bb23-4900d88aa6ff",

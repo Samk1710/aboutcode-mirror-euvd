@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-120972\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2574236\nhttps://bugzilla.samba.org/show_bug.cgi?id=16295\nhttps://www.samba.org/samba/security/CVE-2026-120972.html\n",
   "aliases": "CVE-2026-120972\nGHSA-mchv-88gw-69pm\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.94,
   "enisaIdProduct": [
     {
       "id": "303599d5-d526-3650-b735-b07048751375",

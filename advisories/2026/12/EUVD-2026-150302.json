@@ -10,7 +10,7 @@
   "references": "https://github.com/hickory-dns/hickory-dns/security/advisories/GHSA-r22c-jv85-9pj3\nhttps://www.vulncheck.com/advisories/hickory-dns-before-0.26.4-dnssec-bypass-via-unrelated-unsigned-zone-records\n",
   "aliases": "GHSA-fwr8-f3gg-4h3x\nCVE-2026-147657\n",
   "assigner": "VulnCheck",
-  "epss": 0.18,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "abf7f642-3089-3790-9b89-fb54077feb24",

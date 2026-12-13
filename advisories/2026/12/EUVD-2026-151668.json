@@ -10,7 +10,7 @@
   "references": "https://github.com/wazuh/wazuh/security/advisories/GHSA-4v7x-g9q3-j6w2\nhttps://github.com/wazuh/wazuh/commit/52dc8f880ebdba6bebf132c69c41b1ebb4852d35\nhttps://github.com/wazuh/wazuh/releases/tag/v4.14.10\nhttps://www.vulncheck.com/advisories/wazuh-manager-4.1.0-before-4.14.10-null-pointer-dereference-in-wazuh-db-fim-save2\n",
   "aliases": "CVE-2026-147498\n",
   "assigner": "VulnCheck",
-  "epss": 0.97,
+  "epss": 1.13,
   "enisaIdProduct": [
     {
       "id": "0b4ef45d-762d-3c97-b5d4-c79fff19bcfc",

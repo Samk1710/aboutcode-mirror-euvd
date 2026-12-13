@@ -10,7 +10,7 @@
   "references": "https://github.com/WWBN/AVideo/security/advisories/GHSA-xp3r-273q-6hmv\nhttps://www.vulncheck.com/advisories/wwbn-avideo-before-29.9.0-missing-authorization-via-videoembededv2-php-live-embed\n",
   "aliases": "CVE-2026-147618\nGHSA-x7r4-ff4x-25cr\n",
   "assigner": "VulnCheck",
-  "epss": 0.26,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "288bae41-f076-31dd-bb16-560e01b9ce78",

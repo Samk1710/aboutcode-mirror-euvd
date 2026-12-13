@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/rapidchat/#developers\nhttps://plugins.svn.wordpress.org/rapidchat/tags/1.0.1/readme.txt\nhttps://plugins.svn.wordpress.org/rapidchat/tags/1.0.0/main/ajax-guest.php\nhttps://www.vulncheck.com/advisories/rapidchat-before-1.0.1-information-exposure-via-guest-conversation-list-preview\n",
   "aliases": "CVE-2026-150508\nGHSA-2x47-2478-p32x\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "f2ff0964-24d1-3e7b-9d44-3f7b78f13748",

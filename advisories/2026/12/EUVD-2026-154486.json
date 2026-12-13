@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/cde06127-d6f2-43fd-89ac-e48152c4ba96?source=cve\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/source/class.wpdatatable.php#L1809\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/source/class.wpdatatable.php#L1800\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/source/class.wpdatatable.php#L1814\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/controllers/wdt_admin_ajax_actions.php#L103\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/controllers/wdt_admin_ajax_actions.php#L106\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/source/class.wdtconfigcontroller.php#L708\nhttps://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/source/class.wpdatatable.php#L2001\nhttps://plugins.trac.wordpress.org/changeset/3823047/wpdatatables/trunk/source/class.wpdatatable.php\n",
-  "aliases": "CVE-2026-132253\n",
+  "aliases": "GHSA-xwrg-354r-r28r\nCVE-2026-132253\n",
   "assigner": "Wordfence",
   "epss": 0.0,
   "enisaIdProduct": [

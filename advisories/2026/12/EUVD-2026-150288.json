@@ -10,7 +10,7 @@
   "references": "https://github.com/kerberos-io/agent/security/advisories/GHSA-q87w-x826-g4jr\nhttps://www.vulncheck.com/advisories/kerberos-io-agent-before-3.14.4-missing-authentication-via-ws-websocket-endpoint\n",
   "aliases": "GHSA-h6rx-vhc3-4xh3\nCVE-2026-147671\n",
   "assigner": "VulnCheck",
-  "epss": 0.52,
+  "epss": 0.61,
   "enisaIdProduct": [
     {
       "id": "b9458cc8-86de-3f8f-a781-44f22766fa06",

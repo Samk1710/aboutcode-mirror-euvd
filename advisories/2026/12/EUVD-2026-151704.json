@@ -10,7 +10,7 @@
   "references": "https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-gx26-q78q-6hxr\nhttps://github.com/NationalSecurityAgency/skills-service/pull/4005\nhttps://github.com/NationalSecurityAgency/skills-service/commit/d348829672061eac331e89a5f8f4def83781a4c6\nhttps://github.com/NationalSecurityAgency/skills-service/releases/tag/4.6.1\n",
   "aliases": "CVE-2026-92148\n",
   "assigner": "GitHub_M",
-  "epss": 1.18,
+  "epss": 1.39,
   "enisaIdProduct": [
     {
       "id": "1a25a193-c5d3-3339-89e1-5bc64b97375b",

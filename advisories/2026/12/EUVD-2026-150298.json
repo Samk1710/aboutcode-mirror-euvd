@@ -10,7 +10,7 @@
   "references": "https://github.com/hickory-dns/hickory-dns/security/advisories/GHSA-jwf5-j4q9-4jj8\nhttps://www.vulncheck.com/advisories/hickory-dns-before-0.26.4-resource-exhaustion-via-qdcount-vec-pre-allocation\n",
   "aliases": "CVE-2026-147661\nGHSA-7pc2-f28q-8cm5\n",
   "assigner": "VulnCheck",
-  "epss": 0.56,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "92e262c5-0711-3aaa-b8aa-f08918975beb",

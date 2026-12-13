@@ -10,7 +10,7 @@
   "references": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-v74f-8jwg-2xh9\nhttps://github.com/siyuan-note/siyuan/commit/7a3da7ac9489e12204be73f9fe37fdbd6023e04f\nhttps://www.vulncheck.com/advisories/siyuan-before-3.8.12-information-disclosure-via-getrefids-backlink-endpoint\n",
   "aliases": "GHSA-72ww-7p3g-xrv3\nCVE-2026-147634\n",
   "assigner": "VulnCheck",
-  "epss": 0.36,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "caa7662a-74d9-3147-9b83-9fa82947a7d9",

@@ -10,7 +10,7 @@
   "references": "https://github.com/wizarrrr/wizarr/security/advisories/GHSA-3wc3-pjc7-wg3m\nhttps://github.com/wizarrrr/wizarr/commit/e0618fad80cf004a7a47960088fe851a2ec0a85d\nhttps://github.com/wizarrrr/wizarr/releases/tag/v2026.12.0\nhttps://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/auth/routes.py#L137-L176\nhttps://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/webauthn/routes.py#L384-L386\nhttps://www.vulncheck.com/advisories/wizarr-2025.7.5-before-2026.12.0-authentication-bypass-via-complete-2fa-passkey\n",
   "aliases": "CVE-2026-150504\nGHSA-7whv-pc7c-fmch\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 1.09,
   "enisaIdProduct": [
     {
       "id": "193dbfe8-464f-39b5-a495-ef764b0dc5bd",

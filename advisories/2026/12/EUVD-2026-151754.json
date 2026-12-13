@@ -10,7 +10,7 @@
   "references": "https://github.com/openemr/openemr/security/advisories/GHSA-8hqm-g55w-6q75\nhttps://github.com/openemr/openemr/releases/tag/v8_6_0\nhttps://www.vulncheck.com/advisories/openemr-before-8.6.0-missing-authorization-via-download-template-php\n",
   "aliases": "GHSA-h24j-cfw4-h82j\nCVE-2026-148886\n",
   "assigner": "VulnCheck",
-  "epss": 0.71,
+  "epss": 0.87,
   "enisaIdProduct": [
     {
       "id": "11bfb6dd-fcbd-3b31-a751-4856302b3d4d",

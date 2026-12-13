@@ -8,7 +8,7 @@
   "references": "https://wpscan.com/vulnerability/ecea834b-2c3b-44ac-9ef2-168b92a68f29/\n",
   "aliases": "CVE-2026-121855\nGHSA-4mfg-q88f-j996\n",
   "assigner": "WPScan",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "52a59c3d-ab41-3f36-9ebc-e656993d52b1",

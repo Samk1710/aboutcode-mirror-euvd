@@ -8,9 +8,9 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/999963a9-acae-47f1-88d5-42aa3e803a27?source=cve\nhttps://plugins.trac.wordpress.org/browser/temporary-login-without-password/tags/1.9.10/includes/class-wp-temporary-login-without-password-layout.php#L193\nhttps://plugins.trac.wordpress.org/browser/temporary-login-without-password/tags/1.9.10/includes/class-wp-temporary-login-without-password-common.php#L1070\nhttps://plugins.trac.wordpress.org/browser/temporary-login-without-password/tags/1.9.10/includes/class-wp-temporary-login-without-password-layout.php#L164\nhttps://plugins.trac.wordpress.org/changeset/3842081/\nhttps://plugins.trac.wordpress.org/changeset/3842081/temporary-login-without-password/trunk/includes/class-wp-temporary-login-without-password-layout.php\n",
-  "aliases": "CVE-2026-123275\n",
+  "aliases": "CVE-2026-123275\nGHSA-qrj2-8gxj-f48h\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "cd19fa19-ff88-376f-95b1-55fc65ce141b",

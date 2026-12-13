@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/bdfeac24-f53d-4750-a419-1ab09fc8a0d8?source=cve\nhttps://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.08.002/wppa-boxes-html.php#L294\nhttps://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.08.002/wppa-ajax.php#L606\nhttps://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.08.002/wppa-input.php#L367\nhttps://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.08.002/wppa-utils.php#L5259\nhttps://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.08.002/wppa-filter.php#L768\nhttps://downloads.wordpress.org/plugin/wp-photo-album-plus.9.3.09.001.zip\n",
   "aliases": "CVE-2026-146735\nGHSA-5r38-6jg7-4fm6\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "17be0455-1cad-36ec-8cc8-b2eb1e3de7e2",

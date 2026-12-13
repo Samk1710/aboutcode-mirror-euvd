@@ -10,7 +10,7 @@
   "references": "https://github.com/l3montree-dev/devguard/security/advisories/GHSA-rc2h-3q45-5h55\nhttps://github.com/l3montree-dev/devguard/pull/2204\nhttps://github.com/l3montree-dev/devguard/commit/b52a8dd142c5a2b75748362a30ca50112a1bad72\nhttps://github.com/l3montree-dev/devguard/releases/tag/v1.8.0\n",
   "aliases": "CVE-2026-63479\n",
   "assigner": "GitHub_M",
-  "epss": 0.58,
+  "epss": 0.77,
   "enisaIdProduct": [
     {
       "id": "61a4e99a-32f1-34cd-8cf9-5baf614ca853",

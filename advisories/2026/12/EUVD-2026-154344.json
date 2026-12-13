@@ -10,7 +10,7 @@
   "references": "https://github.com/Cockpit-HQ/cockpit/commit/c009c300f71d7e01890d0cc3c962d0e66cbf45d0\nhttps://github.com/Cockpit-HQ/cockpit/releases/tag/v2.14.2\nhttps://github.com/Cockpit-HQ/cockpit/blob/489c3330274c553cb8fb166297d640bd470b5d3a/lib/SVGSanitizer.php#L589-L611\nhttps://github.com/Cockpit-HQ/cockpit/blob/489c3330274c553cb8fb166297d640bd470b5d3a/lib/SVGSanitizer.php#L153-L174\nhttps://www.vulncheck.com/advisories/cockpit-cms-before-2.14.2-stored-xss-via-svgsanitizer-smil-animation-values\n",
   "aliases": "GHSA-v4qr-p66q-ggv3\nCVE-2026-150506\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "186b2f12-770c-3f44-8f38-5bfd31e3ac0d",

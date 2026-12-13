@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/85a5c780-edab-4e9e-bde7-2fac88b1d517?source=cve\nhttps://www.joomunited.com/changelog/wp-media-folder-changelog\n",
   "aliases": "CVE-2026-93391\nGHSA-m76g-rcjh-rv98\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "9b9fa225-f988-311a-82dd-c8ecd7962971",

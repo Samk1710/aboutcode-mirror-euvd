@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e1bc3912-cc45-41ec-b29f-628609002cb7?source=cve\nhttps://plugins.trac.wordpress.org/browser/custom-checkout-fields-for-woocommerce/tags/1.9.7/includes/class-alg-wc-ccf-frontend.php#L830\nhttps://plugins.trac.wordpress.org/browser/custom-checkout-fields-for-woocommerce/tags/1.9.7/includes/class-alg-wc-ccf-order-details.php#L140\nhttps://plugins.trac.wordpress.org/browser/custom-checkout-fields-for-woocommerce/tags/1.9.7/includes/class-alg-wc-ccf-frontend.php#L834\nhttps://plugins.trac.wordpress.org/browser/custom-checkout-fields-for-woocommerce/tags/1.9.7/includes/class-alg-wc-ccf-order-details.php#L280\nhttps://github.com/wpcodefactory/custom-checkout-fields-for-woocommerce\nhttps://plugins.trac.wordpress.org/changeset/3861515/custom-checkout-fields-for-woocommerce/trunk/includes/class-alg-wc-ccf-order-details.php\n",
   "aliases": "GHSA-8q2g-fp2j-5253\nCVE-2026-149866\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "f24712ca-267f-34fb-918d-01b8a9ee570b",

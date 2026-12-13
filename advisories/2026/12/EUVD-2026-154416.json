@@ -10,7 +10,7 @@
   "references": "https://github.com/nvm-sh/nvm/security/advisories/GHSA-7p3v-c8p3-8hrg\nhttps://github.com/nvm-sh/nvm/commit/391a1ccde917f0bf2a0419b787f71c10467f5b6a\nhttps://github.com/nvm-sh/nvm/commit/52ca60cd210c52b075a8585173b1ae5a62a4ab24\n",
   "aliases": "CVE-2026-150604\n",
   "assigner": "harborist",
-  "epss": 0.0,
+  "epss": 0.1,
   "enisaIdProduct": [
     {
       "id": "c2eb333d-ef49-37bc-9b5d-19c90827d719",

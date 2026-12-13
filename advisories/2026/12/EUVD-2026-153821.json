@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-127925\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-022\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2573067\n",
   "aliases": "GHSA-wm5h-93v3-389c\nCVE-2026-127925\n",
   "assigner": "redhat",
-  "epss": 0.35,
+  "epss": 0.4,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://github.com/guzzle/guzzle/security/advisories/GHSA-2g6w-c7gx-fxj8\nhttps://www.vulncheck.com/advisories/guzzle-8.0.0-before-8.5.5-host-check-bypass-via-uri-reparsing\n",
   "aliases": "GHSA-73g8-hq76-gmpg\nCVE-2026-147643\n",
   "assigner": "VulnCheck",
-  "epss": 0.27,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "8f66b492-1cea-35a1-806f-9e356c6d9d37",

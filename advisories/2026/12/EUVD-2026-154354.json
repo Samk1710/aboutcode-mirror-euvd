@@ -8,7 +8,7 @@
   "references": "https://metacpan.org/release/TODDR/XML-Parser-2.61/changes\nhttps://github.com/cpan-authors/XML-Parser/pull/307\nhttps://github.com/cpan-authors/XML-Parser/pull/295\nhttps://github.com/cpan-authors/XML-Parser/pull/271\n",
   "aliases": "GHSA-grm5-xq4c-rw33\nCVE-2026-149992\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

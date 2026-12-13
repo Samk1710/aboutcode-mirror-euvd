@@ -10,7 +10,7 @@
   "references": "https://github.com/kerberos-io/agent/security/advisories/GHSA-vf3v-hgxp-9rfh\nhttps://www.vulncheck.com/advisories/kerberos-io-agent-before-3.12.4-credential-leak-via-vault-upload-redirect\n",
   "aliases": "GHSA-7x77-976r-m5rj\nCVE-2026-147676\n",
   "assigner": "VulnCheck",
-  "epss": 0.33,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "b76298a9-c5b0-3d8d-aad2-660f9b71aff6",

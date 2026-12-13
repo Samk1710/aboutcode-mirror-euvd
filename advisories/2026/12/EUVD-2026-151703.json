@@ -10,7 +10,7 @@
   "references": "https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-p527-vjfp-c43p\nhttps://github.com/NationalSecurityAgency/skills-service/pull/3926\nhttps://github.com/NationalSecurityAgency/skills-service/commit/2f0dea22cf4c3cfa7fae07f09f8e40ee70081c9c\nhttps://github.com/NationalSecurityAgency/skills-service/releases/tag/4.5.1\n",
   "aliases": "CVE-2026-63014\n",
   "assigner": "GitHub_M",
-  "epss": 0.6,
+  "epss": 0.73,
   "enisaIdProduct": [
     {
       "id": "1273b60b-4efc-3a19-a8b7-98a3e2e0acbc",

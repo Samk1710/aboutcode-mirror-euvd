@@ -10,7 +10,7 @@
   "references": "https://github.com/wollomatic/socket-proxy/security/advisories/GHSA-c7vj-4cqh-8cv9\nhttps://github.com/wollomatic/socket-proxy/commit/09b112400119677df2c57b2f6b856d8a2d6823b5\nhttps://github.com/wollomatic/socket-proxy/commit/ab0d44e91120c0fb1add04eab12415f774542a3a\nhttps://github.com/wollomatic/socket-proxy/releases/tag/1.13.0\nhttps://github.com/wollomatic/socket-proxy/blob/1.12.3/cmd/socket-proxy/bindmount.go#L92-L110\nhttps://github.com/wollomatic/socket-proxy/blob/1.12.3/cmd/socket-proxy/bindmount.go#L113-L175\nhttps://www.vulncheck.com/advisories/wollomatic-socket-proxy-1.8.0-before-1.13.0-bind-mount-restriction-bypass-via-allowbindmountfrom\n",
   "aliases": "GHSA-7qjq-9c3g-cc8m\nCVE-2026-150514\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "ecf94dc2-9c54-3d14-882b-bb9b7b10f1a0",

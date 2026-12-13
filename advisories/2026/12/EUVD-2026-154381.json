@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-41437\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2597112\n",
   "aliases": "CVE-2026-41437\nGHSA-4wrp-2cgq-8vfr\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-6425\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2597099\n",
   "aliases": "GHSA-w59c-3vrg-4c9f\nCVE-2026-6425\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

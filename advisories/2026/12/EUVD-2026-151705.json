@@ -10,7 +10,7 @@
   "references": "https://github.com/RARgames/4gaBoards/security/advisories/GHSA-jmxf-h386-fm2h\nhttps://github.com/RARgames/4gaBoards/commit/0f02795c0c0fd4dd55e03d7f40040a3bce82abe2\nhttps://github.com/RARgames/4gaBoards/releases/tag/v3.3.13\n",
   "aliases": "CVE-2026-81502\n",
   "assigner": "GitHub_M",
-  "epss": 0.93,
+  "epss": 1.1,
   "enisaIdProduct": [
     {
       "id": "047566e2-5a24-3105-8a4b-046cba0b554a",

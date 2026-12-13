@@ -10,7 +10,7 @@
   "references": "https://github.com/imgproxy/imgproxy/security/advisories/GHSA-96f3-j94p-x9jv\nhttps://github.com/imgproxy/imgproxy/pull/1702\nhttps://github.com/imgproxy/imgproxy/commit/7196b819d7151f6575fe60c7ae49599baf4d1de1\nhttps://github.com/imgproxy/imgproxy/releases/tag/v4.0.12\n",
   "aliases": "GHSA-96f3-j94p-x9jv\nCVE-2026-115583\n",
   "assigner": "GitHub_M",
-  "epss": 0.28,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "a7c729e1-a68f-343a-a9e9-777963d99a8d",

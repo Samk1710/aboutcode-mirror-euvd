@@ -10,7 +10,7 @@
   "references": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-fhm4-hfg9-f3jm\nhttps://github.com/siyuan-note/siyuan/commit/7e4a4a4c11fdd0423af80befa0acf799bf389ec4\nhttps://www.vulncheck.com/advisories/siyuan-3.7.4-alpha.2-before-3.8.12-information-disclosure-via-published-tag-ordering\n",
   "aliases": "GHSA-v9fw-mqfr-j624\nCVE-2026-147624\n",
   "assigner": "VulnCheck",
-  "epss": 0.41,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "611ea35b-0c0b-3e44-86bd-7e89a8b9e4fb",

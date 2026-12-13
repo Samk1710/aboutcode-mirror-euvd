@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-150139\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2596969\nhttps://gitlab.freedesktop.org/gstreamer/gstreamer/-/merge_requests/13435\nhttps://gitlab.freedesktop.org/gstreamer/gstreamer/-/work_items/5394\nhttps://gstreamer.freedesktop.org/security/sa-2026-0114.html\n",
   "aliases": "CVE-2026-150139\nGHSA-q8xh-grv9-x44v\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.79,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

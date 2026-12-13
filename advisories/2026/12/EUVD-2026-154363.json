@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:110999\nhttps://access.redhat.com/security/cve/CVE-2026-96516\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2539368\nhttps://github.com/ComplianceAsCode/content/commit/a4362984e41f96b381d475d913162ba953960541\nhttps://github.com/ComplianceAsCode/content/pull/14808\nhttps://github.com/ComplianceAsCode/content/pull/15138\n",
   "aliases": "CVE-2026-96516\nGHSA-g27r-82f8-633m\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "9fb2524d-2a5d-334f-917d-aac8f79008e7",

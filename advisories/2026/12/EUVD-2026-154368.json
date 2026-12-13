@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/59960b3d-b81e-4180-b1ac-8c1ce6d2c3b2?source=cve\nhttps://plugins.trac.wordpress.org/browser/acf-openstreetmap-field/tags/1.6.1/include/ACFFieldOpenstreetmap/Field/OpenStreetMap.php#L553\nhttps://plugins.trac.wordpress.org/browser/acf-openstreetmap-field/tags/1.6.1/include/ACFFieldOpenstreetmap/Field/OpenStreetMap.php#L626\nhttps://plugins.trac.wordpress.org/browser/acf-openstreetmap-field/tags/1.6.1/include/ACFFieldOpenstreetmap/Field/OpenStreetMap.php#L279\nhttps://plugins.trac.wordpress.org/browser/acf-openstreetmap-field/tags/1.6.1/assets/js/acf-input-osm.js\nhttps://github.com/mcguffin/acf-openstreetmap-field/commit/a381ada4a0045a77246347e6d737d9b813ce3714\nhttps://plugins.trac.wordpress.org/browser/acf-openstreetmap-field/tags/1.6.2/include/ACFFieldOpenstreetmap/Field/OpenStreetMap.php\n",
   "aliases": "GHSA-m9xh-52f8-48qg\nCVE-2026-145345\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "cd305eeb-f455-35ac-a4a8-86a368df002f",

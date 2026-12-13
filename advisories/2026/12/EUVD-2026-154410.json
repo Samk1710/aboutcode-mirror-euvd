@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456667\nhttps://vuldb.com/vuln/456667/cti\nhttps://vuldb.com/cve/CVE-2026-150287\nhttps://vuldb.com/submit/1084286\nhttps://github.com/kkkk2222874/cve_ID_report/blob/main/IMOU_LC_TA4D/IMOU_LC_TA4D_4th/README.md\n",
   "aliases": "GHSA-8jxj-47q2-h5cc\nCVE-2026-150287\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "3a13808c-65b5-3fb4-863e-edd565bf14f2",

@@ -10,7 +10,7 @@
   "references": "https://github.com/traefik/traefik/security/advisories/GHSA-42x2-976f-ph52\nhttps://www.vulncheck.com/advisories/traefik-from-3.0.0-before-3.7.20-credential-exposure-via-unredacted-static-configuration-logs\n",
   "aliases": "CVE-2026-147639\nGHSA-c2rc-jhr4-f9r3\n",
   "assigner": "VulnCheck",
-  "epss": 0.15,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "70f1f685-26b9-3c6a-8466-488907ac0622",

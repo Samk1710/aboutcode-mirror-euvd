@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-150138\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2596967\nhttps://gitlab.freedesktop.org/gstreamer/gstreamer/-/merge_requests/13434\nhttps://gitlab.freedesktop.org/gstreamer/gstreamer/-/work_items/5386\nhttps://gstreamer.freedesktop.org/security/sa-2026-0113.html\n",
   "aliases": "GHSA-gp2g-vwvr-7j6m\nCVE-2026-150138\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://github.com/requarks/wiki/security/advisories/GHSA-x6q9-c4vx-rf3g\nhttps://github.com/requarks/wiki/commit/35f2971edf8ab9e690c3ba356db4a4513ebefa04\nhttps://github.com/requarks/wiki/releases/tag/3.3.1\nhttps://github.com/requarks/wiki/blob/3.3.0/backend/helpers/storageFiles.ts#L230-L236\nhttps://github.com/requarks/wiki/blob/3.3.0/backend/modules/storage/git/storage.ts#L436-L447\nhttps://github.com/requarks/wiki/blob/3.3.0/backend/modules/storage/git/storage.ts#L646-L655\nhttps://www.vulncheck.com/advisories/wiki-js-3.0.0-before-3.3.1-rce-via-git-storage-symlink-following\n",
   "aliases": "GHSA-fgxq-v8xw-qj95\nCVE-2026-150511\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.75,
   "enisaIdProduct": [
     {
       "id": "98a6d63e-fb3e-3366-92e5-151d01f528ad",

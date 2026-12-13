@@ -10,7 +10,7 @@
   "references": "https://github.com/kestra-io/kestra/security/advisories/GHSA-wq8c-j948-fxjx\nhttps://github.com/kestra-io/kestra/pull/18650\nhttps://github.com/kestra-io/kestra/commit/c51b88db6ada81c2ae974b5395bbcd7ffbd69fdc\nhttps://github.com/kestra-io/kestra/releases/tag/v2.0.0\n",
   "aliases": "CVE-2026-122262\nGHSA-wq8c-j948-fxjx\n",
   "assigner": "GitHub_M",
-  "epss": 0.37,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "523fa334-f8f3-3d90-b854-f61907a0e79f",

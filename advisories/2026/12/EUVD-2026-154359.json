@@ -10,7 +10,7 @@
   "references": "https://github.com/TandoorRecipes/recipes/security/advisories/GHSA-384v-q798-w4jp\nhttps://github.com/TandoorRecipes/recipes/commit/d9282c0cab5add50c3a952428049d907e228d69a\nhttps://github.com/TandoorRecipes/recipes/releases/tag/2.7.4\nhttps://github.com/TandoorRecipes/recipes/blob/2.7.3/cookbook/serializer.py#L243-L254\nhttps://github.com/TandoorRecipes/recipes/blob/2.7.3/cookbook/serializer.py#L1305-L1314\nhttps://www.vulncheck.com/advisories/tandoor-recipes-before-2.7.4-information-disclosure-via-recipe-share-link-created-by-field\n",
   "aliases": "CVE-2026-150512\nGHSA-x3v2-xjm8-cjm8\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "67dde8f0-149d-3216-a2a2-7ed57de8a0ec",

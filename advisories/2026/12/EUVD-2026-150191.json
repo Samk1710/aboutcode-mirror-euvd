@@ -10,7 +10,7 @@
   "references": "https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html\n",
   "aliases": "CVE-2026-132868\nGHSA-gg59-hf58-f8p9\n",
   "assigner": "adobe",
-  "epss": 1.63,
+  "epss": 1.41,
   "enisaIdProduct": [
     {
       "id": "2392566c-ac33-3a8a-bf21-29aeeb557110",
