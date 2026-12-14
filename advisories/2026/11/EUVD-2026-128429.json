@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:111512\nhttps://access.redhat.com/errata/RHSA-2026:112933\nhttps://access.redhat.com/errata/RHSA-2026:112936\nhttps://access.redhat.com/security/cve/CVE-2026-130644\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2574391\n",
   "aliases": "CVE-2026-130644\nGHSA-qvg5-6mh8-jpg9\n",
   "assigner": "redhat",
-  "epss": 0.42,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "21573c7c-c9d1-3873-9092-c478b0f8bf5e",

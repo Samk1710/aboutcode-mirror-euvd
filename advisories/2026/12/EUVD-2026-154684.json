@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26698\nhttps://github.com/FFmpeg/FFmpeg/commit/4ed89a0341adf4905114ac1505766377fe599a7f\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_v360.c#L4475\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "GHSA-p68h-whfx-rc8v\nCVE-2026-151020\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "e7dc0c6f-01a2-3280-94eb-6082a02a68ad",

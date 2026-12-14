@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26628\nhttps://github.com/FFmpeg/FFmpeg/commit/b417e46f5fe2a93c61ab7dcd52e08af8353b558a\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_removelogo.c#L210\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "GHSA-q5j7-26j9-6wwj\nCVE-2026-151035\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "52b36f53-2d11-3357-87ce-26c2390f1528",

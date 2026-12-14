@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/456965\nhttps://vuldb.com/vuln/456965/cti\nhttps://vuldb.com/cve/CVE-2026-150624\nhttps://vuldb.com/submit/1106386\nhttps://github.com/mackron/miniaudio/issues/1151\nhttps://www.compiledcuriosity.net/disclosures/Miniaudio-dr-wav-infinite-loop/\nhttps://github.com/mackron/miniaudio/commit/877ea4a7c2601c7b0f2a44e83dfac42e6470fea6\nhttps://github.com/mackron/miniaudio/releases/tag/0.11.26\nhttps://github.com/mackron/miniaudio/\n",
-  "aliases": "CVE-2026-150624\n",
+  "aliases": "CVE-2026-150624\nGHSA-mc4x-r4q7-m3fc\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "05ffb030-8f2b-3913-b9a8-facbf32b5582",

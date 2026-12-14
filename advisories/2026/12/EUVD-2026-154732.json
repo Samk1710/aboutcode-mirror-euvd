@@ -10,7 +10,7 @@
   "references": "https://github.com/zephyrproject-rtos/zephyr/commit/37a6803ed8da0307dfa5438208a6c3e4cfde8cf9\nhttps://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-qj3x-64vp-45c8\n",
   "aliases": "CVE-2026-108512\n",
   "assigner": "zephyr",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "b253013b-ec2b-3ce9-91a6-f928c5b18b6d",

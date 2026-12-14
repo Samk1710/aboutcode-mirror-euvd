@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456819\nhttps://vuldb.com/vuln/456819/cti\nhttps://vuldb.com/cve/CVE-2026-150470\nhttps://vuldb.com/submit/1093811\nhttps://github.com/CarolinaMalin/RedScan-Advisory-04-Stored-XSS\n",
   "aliases": "CVE-2026-150470\nGHSA-24f2-cg8h-c4x6\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "023fb463-d0e9-3df4-8ecb-1111e20722c5",

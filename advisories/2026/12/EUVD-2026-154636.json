@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456773\nhttps://vuldb.com/vuln/456773/cti\nhttps://vuldb.com/cve/CVE-2026-150437\nhttps://vuldb.com/submit/1093804\nhttps://github.com/douglasacademy7/security-advisories/blob/main/security-advisories/Security_Advisory_Time_Based_SQLi_Modified_Shop.md\nhttps://github.com/modified-shop/modified-shop/pull/3774\nhttps://github.com/modified-shop/modified-shop/commit/08aa9d6c43b4bff8d0b3b63f62c0c430d8afaf58\n",
   "aliases": "GHSA-hw38-r245-vg2j\nCVE-2026-150437\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "1807cd9f-39ba-3cce-bd04-8c6b0fc86da9",

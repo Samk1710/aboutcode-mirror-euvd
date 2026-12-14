@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/456996\nhttps://vuldb.com/vuln/456996/cti\nhttps://vuldb.com/cve/CVE-2026-150635\nhttps://vuldb.com/submit/1108962\nhttps://github.com/ngzxing/IntellectKindergarten_Managamenet_System/issues/5\nhttps://github.com/ngzxing/IntellectKindergarten_Managamenet_System/\n",
-  "aliases": "CVE-2026-150635\n",
+  "aliases": "GHSA-wc23-222w-rww2\nCVE-2026-150635\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "f1a47ec3-3c4b-3ceb-b563-638597249f95",

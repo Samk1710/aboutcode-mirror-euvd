@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456787\nhttps://vuldb.com/vuln/456787/cti\nhttps://vuldb.com/cve/CVE-2026-150465\nhttps://vuldb.com/submit/1104746\nhttps://sourceforge.net/p/freeimage/patches/202/\n",
   "aliases": "GHSA-2r29-qj36-wf4r\nCVE-2026-150465\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "7b34e535-6690-3069-8d28-ab4aa63bbe28",

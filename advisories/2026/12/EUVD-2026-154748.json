@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/456964\nhttps://vuldb.com/vuln/456964/cti\nhttps://vuldb.com/cve/CVE-2026-150623\nhttps://vuldb.com/submit/1106385\nhttps://github.com/django-files/django-files/security/advisories/GHSA-78q4-xvhj-c95c\nhttps://github.com/django-files/django-files/commit/517c6750aee65253ac5c8a2dff4947f1a71357c8\nhttps://github.com/django-files/django-files/releases/tag/0.18.4-beta.0\nhttps://github.com/django-files/django-files/\n",
-  "aliases": "CVE-2026-150623\n",
+  "aliases": "GHSA-5vfc-3w3c-fx2x\nCVE-2026-150623\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "0c382c87-9ece-32ad-a366-114f4701eabf",

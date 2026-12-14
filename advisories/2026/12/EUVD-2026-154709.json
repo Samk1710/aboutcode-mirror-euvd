@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26628\nhttps://github.com/FFmpeg/FFmpeg/commit/887f4aeb04ce588bcd717e85b52f8f905878b12d\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/src_movie.c#L199\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "GHSA-qh3c-73pc-9x8j\nCVE-2026-151045\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "bd3a7291-c5b7-34cd-b605-7dae9d5f8b72",

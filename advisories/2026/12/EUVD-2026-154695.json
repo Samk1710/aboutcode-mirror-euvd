@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26719\nhttps://github.com/FFmpeg/FFmpeg/commit/011baa89389d773827390f5daaa8abd046fae8db\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/textutils.c#L191\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "CVE-2026-151031\nGHSA-r9fc-2x5q-6684\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "4927b317-810b-3c9d-89a5-be74b298b02b",

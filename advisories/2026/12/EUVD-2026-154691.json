@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26719\nhttps://github.com/FFmpeg/FFmpeg/commit/45d62dcfadfb1b2f80a15215530f3359d36bc64b\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_drawvg.c#L1961\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "CVE-2026-151027\nGHSA-r9pr-6jx4-vhmj\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "6e72f245-c76a-35a6-8d15-f5344582f98c",

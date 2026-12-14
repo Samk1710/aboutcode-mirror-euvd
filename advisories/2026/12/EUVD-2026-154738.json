@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456959\nhttps://vuldb.com/vuln/456959/cti\nhttps://vuldb.com/cve/CVE-2026-150621\nhttps://vuldb.com/submit/1106358\nhttps://github.com/kaybi-gh/K7/security/advisories/GHSA-p4fh-487r-9cjc\nhttps://github.com/kaybi-gh/K7/commit/d352adacf0fc22281ea483d726172a02d75a7a8b\nhttps://github.com/kaybi-gh/K7/releases/tag/v1.9.1\nhttps://github.com/kaybi-gh/K7/\n",
   "aliases": "CVE-2026-150621\nGHSA-xfh3-jw29-26p9\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "4682f5ea-c5d8-3159-a5e0-735e888862ae",

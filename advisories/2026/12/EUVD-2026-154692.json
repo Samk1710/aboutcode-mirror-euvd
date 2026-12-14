@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26723\nhttps://github.com/FFmpeg/FFmpeg/commit/704f413cbb60f97b53ec8948cb2c6f59e245ee25\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_vaguedenoiser.c#L167\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "CVE-2026-151028\nGHSA-mf3j-fqv6-fhwr\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "a9b21293-4178-3be2-a19a-02c7dcebc487",

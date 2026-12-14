@@ -8,9 +8,9 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/456961\nhttps://vuldb.com/vuln/456961/cti\nhttps://vuldb.com/cve/CVE-2026-150622\nhttps://vuldb.com/submit/1106359\nhttps://www.compiledcuriosity.net/disclosures/extplorer-sendmail-path-rce/\nhttps://github.com/soerennb/extplorer/commit/731aa2d066963bf1a3be0f8f675df008c2c63729\nhttps://github.com/soerennb/extplorer/releases/tag/v3.1.2\nhttps://github.com/soerennb/extplorer/\n",
-  "aliases": "CVE-2026-150622\n",
+  "aliases": "GHSA-wgxm-mxpg-5cgc\nCVE-2026-150622\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 2.24,
   "enisaIdProduct": [
     {
       "id": "8856cb75-da23-31a4-8365-aa7605229021",

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:92861\nhttps://access.redhat.com/errata/RHSA-2026:95655\nhttps://access.redhat.com/errata/RHSA-2026:95657\nhttps://access.redhat.com/security/cve/CVE-2026-103869\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2544603\n",
   "aliases": "GHSA-c5vx-cvpm-2hf5\nCVE-2026-103869\n",
   "assigner": "redhat",
-  "epss": 0.28,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "0ad34cbd-0347-3e50-8a93-ec0cc48e818e",

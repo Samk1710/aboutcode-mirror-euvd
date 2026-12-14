@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26723\nhttps://github.com/FFmpeg/FFmpeg/commit/b7703db483449202fe7cfa2327e41af0ef77a339\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_removegrain.c#L550\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "CVE-2026-151038\nGHSA-3c47-gg2q-p5jh\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "87bc8efa-4939-39f1-a060-f5694dfed07e",

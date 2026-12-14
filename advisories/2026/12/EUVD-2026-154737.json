@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456958\nhttps://vuldb.com/vuln/456958/cti\nhttps://vuldb.com/cve/CVE-2026-150620\nhttps://vuldb.com/submit/1106357\nhttps://github.com/mattn/http-server/security/advisories/GHSA-6jm3-wmrf-frmh\nhttps://github.com/mattn/http-server/commit/a040611a4676d3444e56e0409459c36115bd1556\nhttps://github.com/mattn/http-server/\n",
   "aliases": "GHSA-c86w-f6rj-rj3x\nCVE-2026-150620\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "6871ff99-f292-3a7c-84bd-a52ab4cf3d95",

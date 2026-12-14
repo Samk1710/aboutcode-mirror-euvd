@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456945\nhttps://vuldb.com/vuln/456945/cti\nhttps://vuldb.com/cve/CVE-2026-150613\nhttps://vuldb.com/submit/1093928\nhttps://github.com/jrhateen/advisory/blob/main/Advisory_sqli.md\nhttps://github.com/modified-shop/modified-shop/pull/3764\nhttps://github.com/modified-shop/modified-shop/commit/1d18e24b9056775063758f1d48420e7900803301\n",
   "aliases": "CVE-2026-150613\nGHSA-3jx8-h7g3-mrxp\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "216afae7-983e-3592-ac11-689b04fccc50",

@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2024:4151\nhttps://access.redhat.com/errata/RHSA-2024:4156\nhttps://access.redhat.com/errata/RHSA-2024:4329\nhttps://access.redhat.com/errata/RHSA-2024:4484\nhttps://access.redhat.com/errata/RHSA-2024:5200\nhttps://access.redhat.com/security/cve/CVE-2024-5037\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2272339\nhttps://github.com/kubernetes/kubernetes/pull/123540\nhttps://github.com/openshift/telemeter/blob/a9417a6062c3a31ed78c06ea3a0613a52f2029b2/pkg/authorize/jwt/client_authorizer.go#L78\n",
   "aliases": "CVE-2024-5037\nGHSA-gc8r-pxj9-hhx3\n",
   "assigner": "redhat",
-  "epss": 0.81,
+  "epss": 0.82,
   "enisaIdProduct": [
     {
       "id": "3123a2fd-7781-38a6-8189-7cc8ed0b43c2",

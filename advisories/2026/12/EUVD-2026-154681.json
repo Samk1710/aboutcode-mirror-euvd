@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456821\nhttps://vuldb.com/vuln/456821/cti\nhttps://vuldb.com/cve/CVE-2026-150472\nhttps://vuldb.com/submit/1093814\nhttps://github.com/marcusvinisantos/Advisory/blob/main/advisory_modified_shop_stored_xss.md\nhttps://github.com/modified-shop/modified-shop/pull/3775\nhttps://github.com/modified-shop/modified-shop/commit/e0e82f95d3100bf0b730df009ebad8ca48cce921\n",
   "aliases": "CVE-2026-150472\nGHSA-pj45-42j3-cc46\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "5b278e63-0a58-3810-bedb-4677531f00f6",

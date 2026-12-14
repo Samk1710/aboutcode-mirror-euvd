@@ -10,7 +10,7 @@
   "references": "https://github.com/zephyrproject-rtos/zephyr/commit/395471c0aa49c0f8540feff3e8b8fd5e3a4441d4\nhttps://github.com/zephyrproject-rtos/zephyr/commit/41badc09d7ff2b97db7a7e9f1c93944846349e61\nhttps://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-v86r-5vw6-jvrg\n",
   "aliases": "CVE-2026-111176\n",
   "assigner": "zephyr",
-  "epss": 0.0,
+  "epss": 0.83,
   "enisaIdProduct": [
     {
       "id": "0a7f9e9a-0ade-30d5-bd54-247754bcb07b",

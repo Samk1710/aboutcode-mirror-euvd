@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26629\nhttps://github.com/FFmpeg/FFmpeg/commit/881632cc3fbd423662b61a84191d91b147219bf7\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/af_vibrato.c#L150\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "CVE-2026-151024\nGHSA-qrx5-5hpj-jvgp\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "77c353e2-dff0-39a5-a2a2-da0c617d92c1",

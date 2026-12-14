@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456788\nhttps://vuldb.com/vuln/456788/cti\nhttps://vuldb.com/cve/CVE-2026-150466\nhttps://vuldb.com/submit/1104789\nhttps://github.com/yangzongzhuan/RuoYi-Vue/commit/2bb73cf61ee564a44e37fdc664852edf7f876af2\nhttps://github.com/yangzongzhuan/RuoYi-Vue/\n",
   "aliases": "GHSA-w9p9-m5cq-6rc6\nCVE-2026-150466\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "1f139a1e-72e1-3882-9e7c-3cc424a6a69c",

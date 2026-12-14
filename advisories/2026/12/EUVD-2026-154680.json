@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456820\nhttps://vuldb.com/vuln/456820/cti\nhttps://vuldb.com/cve/CVE-2026-150471\nhttps://vuldb.com/submit/1093812\nhttps://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export\nhttps://github.com/modified-shop/modified-shop/pull/3438\nhttps://github.com/modified-shop/modified-shop/commit/0337f941e3db3d035f8d947d8bea86de80a75de3\n",
   "aliases": "CVE-2026-150471\nGHSA-xvx8-jh27-qcjm\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "464decb8-1571-375d-bf54-069508caff05",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456818\nhttps://vuldb.com/vuln/456818/cti\nhttps://vuldb.com/cve/CVE-2026-150469\nhttps://vuldb.com/submit/1093810\nhttps://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries\n",
   "aliases": "GHSA-x7x9-prhr-whp7\nCVE-2026-150469\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "08152ea0-67d4-31ac-8321-f6def22e20ad",

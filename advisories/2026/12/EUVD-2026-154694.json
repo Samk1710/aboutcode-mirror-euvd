@@ -10,7 +10,7 @@
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26716\nhttps://github.com/FFmpeg/FFmpeg/commit/9acd76886c31b7f6c080aec534466ca089c64191\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/af_headphone.c#L641\nhttps://github.com/FFmpeg/FFmpeg\n",
   "aliases": "GHSA-6xmc-c684-gm7c\nCVE-2026-151030\n",
   "assigner": "AISLE",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "a849430a-c759-35ef-b7ac-f838d820d73b",

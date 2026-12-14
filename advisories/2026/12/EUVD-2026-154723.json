@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456946\nhttps://vuldb.com/vuln/456946/cti\nhttps://vuldb.com/cve/CVE-2026-150614\nhttps://vuldb.com/submit/1093929\nhttps://github.com/modified-shop/modified-shop/security/advisories/GHSA-pr2x-pmq8-3fx4\n",
   "aliases": "GHSA-x8xx-q32v-jg2r\nCVE-2026-150614\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "68abb798-ece8-3c3b-8421-c2fff99efde5",

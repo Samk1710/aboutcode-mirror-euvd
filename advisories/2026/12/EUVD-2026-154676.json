@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/456789\nhttps://vuldb.com/vuln/456789/cti\nhttps://vuldb.com/cve/CVE-2026-150467\nhttps://vuldb.com/submit/1104790\nhttps://github.com/yangzongzhuan/RuoYi/commit/065fae54b008e9b7f0bbe05b6e8e6ba78f870f3f\nhttps://github.com/yangzongzhuan/RuoYi/releases/tag/v4.8.4\nhttps://github.com/yangzongzhuan/RuoYi/\n",
   "aliases": "CVE-2026-150467\nGHSA-83g3-38fc-pmg9\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "38e57898-3b32-30b7-8310-d4cbf2cf5682",
