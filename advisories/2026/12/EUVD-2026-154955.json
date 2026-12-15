@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457128\nhttps://vuldb.com/vuln/457128/cti\nhttps://vuldb.com/cve/CVE-2026-150775\nhttps://vuldb.com/submit/1119630\nhttps://github.com/rancher-sandbox/rancher-desktop/issues/11137\nhttps://github.com/rancher-sandbox/rancher-desktop/pull/11148\nhttps://github.com/rancher-sandbox/rancher-desktop/commit/b5ada452fd7bc7e463a9384c6b89c02be6d49a06\nhttps://github.com/rancher-sandbox/rancher-desktop/releases/tag/v1.25.0\nhttps://github.com/rancher-sandbox/rancher-desktop/\n",
   "aliases": "GHSA-44jh-gq5j-g2j7\nCVE-2026-150775\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "1a843613-a3fa-35a2-bce8-28d8ac9a056f",

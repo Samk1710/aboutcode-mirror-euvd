@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457142\nhttps://vuldb.com/vuln/457142/cti\nhttps://vuldb.com/cve/CVE-2026-150790\nhttps://vuldb.com/submit/1121937\nhttps://github.com/guillaumepotier/validator.js/issues/73\nhttps://github.com/guillaumepotier/validator.js/\n",
   "aliases": "CVE-2026-150790\nGHSA-fpx6-5cpv-j99f\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.67,
   "enisaIdProduct": [
     {
       "id": "0d4bdb43-098c-355e-9d3d-1412007422b1",

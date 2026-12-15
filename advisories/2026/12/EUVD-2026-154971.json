@@ -10,7 +10,7 @@
   "references": "https://github.com/alireza0/s-ui/commit/86deed97a86426610475b3f679079b3195e18bc5\nhttps://github.com/alireza0/s-ui/releases/tag/v1.6.11\nhttps://github.com/alireza0/s-ui/blob/v1.6.10/web/web.go#L33-L39\nhttps://github.com/alireza0/s-ui/blob/v1.6.10/web/web.go#L66-L74\nhttps://github.com/alireza0/s-ui/blob/v1.6.10/service/user.go#L55-L68\nhttps://www.vulncheck.com/advisories/s-ui-1.6.1-before-1.6.11-login-lockout-bypass-via-x-forwarded-for\n",
   "aliases": "GHSA-r66v-2pw8-vcp2\nCVE-2026-151177\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "70397663-a825-3935-9229-b325e18e18c3",

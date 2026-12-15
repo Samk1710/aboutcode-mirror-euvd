@@ -1,0 +1,124 @@
+{
+  "id": "EUVD-2026-155670",
+  "enisaUuid": "2002e53c-b7cb-3830-ab48-ab395c58790a",
+  "description": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00549997; Issue ID: MSV-12098.",
+  "datePublished": "Dec 14, 2026, 8:01:05 PM",
+  "dateUpdated": "Dec 15, 2026, 2:13:11 AM",
+  "baseScore": 6.4,
+  "baseScoreVersion": "3.1",
+  "baseScoreVector": "CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+  "references": "https://www.mediatek.com/product-security-bulletin/December-2026\n",
+  "aliases": "CVE-2026-79062\nGHSA-wwqf-23pg-f6w4\n",
+  "assigner": "mitre",
+  "epss": 0.0,
+  "enisaIdProduct": [
+    {
+      "id": "01133c42-ce84-39e0-803a-ae14cd6aa75d",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7986"
+    },
+    {
+      "id": "036ea85a-49e2-3f0d-8a79-f7b7bed77914",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7615"
+    },
+    {
+      "id": "2a051ce2-9138-32db-bd92-730dff673ccc",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7996"
+    },
+    {
+      "id": "3982fc8e-4dee-35b0-bcc1-81c1ec442e88",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7915"
+    },
+    {
+      "id": "3fc894b1-cb13-3a52-8e7c-cca147bbf079",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7629"
+    },
+    {
+      "id": "738afe31-6e2a-3143-867a-3e48832e5eb9",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7981"
+    },
+    {
+      "id": "9511d00a-b10d-3066-8706-3c4df5933557",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7990"
+    },
+    {
+      "id": "a2fb788e-b5ed-37fe-89ea-9e214ad6b934",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7916"
+    },
+    {
+      "id": "d2c7620b-82b6-3368-8a55-b96cce1e3704",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7613"
+    },
+    {
+      "id": "d51db3de-075b-37c8-bec2-acc3e68839be",
+      "product": {
+        "name": "MediaTek chipset",
+        "vendor": {
+          "name": "MediaTek, Inc."
+        }
+      },
+      "product_version": "MT7992"
+    }
+  ],
+  "enisaIdVendor": [
+    {
+      "id": "4007e25e-88cf-323f-8246-cd5c61739cf0",
+      "vendor": {
+        "name": "MediaTek, Inc."
+      }
+    }
+  ]
+}

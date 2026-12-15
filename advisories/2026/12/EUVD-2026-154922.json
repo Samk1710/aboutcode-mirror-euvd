@@ -8,7 +8,7 @@
   "references": "https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/diff/EXIFTOOL/Image-ExifTool-13.66#lib/Image/ExifTool.pm\nhttps://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes\n",
   "aliases": "GHSA-5w7m-q5vw-rhm2\nCVE-2026-151084\n",
   "assigner": "CPANSec",
-  "epss": 0.0,
+  "epss": 0.23,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://github.com/Yurunsoft/YurunHttp/commit/6eecc3b52401bd40ad19de78fd05ca3497fb8d65\nhttps://github.com/Yurunsoft/YurunHttp/commit/43cde7bd9ef345330e90eec95a83005b17c9c1f4\nhttps://github.com/Yurunsoft/YurunHttp/releases/tag/v5.2.0\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/HttpRequest.php#L82-L87\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Curl.php#L537-L550\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Swoole.php#L636-L650\nhttps://www.vulncheck.com/advisories/yurunhttp-before-5.2.0-improper-certificate-validation-via-isverifyca-default\n",
   "aliases": "GHSA-vv3f-9wjc-j775\nCVE-2026-151181\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "e94baf96-ae1c-3f90-9163-867ff4882de3",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457134\nhttps://vuldb.com/vuln/457134/cti\nhttps://vuldb.com/cve/CVE-2026-150782\nhttps://vuldb.com/submit/1121086\nhttps://github.com/py-vobject/vobject/pull/182\nhttps://github.com/py-vobject/vobject/commit/8acbb77ab3d6663af21700cb357d4bd2045c03ce\nhttps://github.com/py-vobject/vobject/releases/tag/v0.9.11\nhttps://github.com/py-vobject/vobject/\n",
   "aliases": "CVE-2026-150782\nGHSA-hh2h-v8gc-9257\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "34ad939b-80b4-35a6-8907-3e05af01a169",

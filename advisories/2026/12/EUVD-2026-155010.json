@@ -10,7 +10,7 @@
   "references": "https://github.com/vim/vim/security/advisories/GHSA-cgcr-vx5v-wf6q\nhttps://github.com/vim/vim/commit/188a790b05a282926b311503245f5119a5f6f3ed\nhttps://github.com/vim/vim/releases/tag/v9.2.1346\nhttps://github.com/vim/vim/blob/v9.2.1345/runtime/ftplugin/ps1.vim#L55-L61\nhttps://www.vulncheck.com/advisories/vim-9.2.0839-before-9.2.1346-os-command-injection-via-powershell-ftplugin-gethelp\n",
   "aliases": "CVE-2026-151185\nGHSA-3f7h-492j-vhv8\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 1.05,
   "enisaIdProduct": [
     {
       "id": "80ee834a-fc3d-389d-a7a4-351be2968f50",

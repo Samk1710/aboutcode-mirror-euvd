@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457138\nhttps://vuldb.com/vuln/457138/cti\nhttps://vuldb.com/cve/CVE-2026-150786\nhttps://vuldb.com/submit/1121313\nhttps://github.com/LyricTian/gin-admin/issues/172\nhttps://github.com/LyricTian/gin-admin/\n",
   "aliases": "CVE-2026-150786\nGHSA-2cr4-m2q3-vvmr\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "3670e984-3d17-3165-ab11-ec39f8eeed0b",

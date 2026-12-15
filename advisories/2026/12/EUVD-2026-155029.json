@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457158\nhttps://vuldb.com/vuln/457158/cti\nhttps://vuldb.com/cve/CVE-2026-150803\nhttps://vuldb.com/submit/1122355\nhttps://github.com/OrchestratorInc/agent-orchestrator/issues/6687\nhttps://github.com/OrchestratorInc/agent-orchestrator/pull/7077\nhttps://github.com/OrchestratorInc/agent-orchestrator/commit/c2722b7e7725c510aabb414c800288d4534b324c\nhttps://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.14.6\nhttps://github.com/OrchestratorInc/agent-orchestrator/\n",
   "aliases": "CVE-2026-150803\nGHSA-m2jh-f7v5-5wf7\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.48,
   "enisaIdProduct": [
     {
       "id": "2bf7e65d-944e-38fb-9730-906aa0b85e55",

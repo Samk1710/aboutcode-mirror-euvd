@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/security/cve/CVE-2026-145195\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2592395\nhttps://gitlab.freedesktop.org/gstreamer/gstreamer/-/issues/5382\nhttps://gstreamer.freedesktop.org/security/sa-2026-0111.html\n",
   "aliases": "CVE-2026-145195\nGHSA-48gg-m28x-xr38\n",
   "assigner": "redhat",
-  "epss": 0.0,
+  "epss": 0.88,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

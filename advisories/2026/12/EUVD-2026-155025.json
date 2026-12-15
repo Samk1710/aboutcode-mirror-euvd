@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457147\nhttps://vuldb.com/vuln/457147/cti\nhttps://vuldb.com/cve/CVE-2026-150795\nhttps://vuldb.com/submit/1122215\nhttps://github.com/nenghun/IoT/blob/main/TOTOLINK%20A950RG/TOTOLINK%20A950RG_DOS.md\nhttps://www.totolink.net/\n",
   "aliases": "GHSA-932x-978v-v8g8\nCVE-2026-150795\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 1.02,
   "enisaIdProduct": [
     {
       "id": "1cf9ba17-81ab-330d-9934-b4ad4b24c35e",

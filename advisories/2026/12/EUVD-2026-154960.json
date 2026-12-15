@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457131\nhttps://vuldb.com/vuln/457131/cti\nhttps://vuldb.com/cve/CVE-2026-150779\nhttps://vuldb.com/submit/1119760\nhttps://github.com/jshemas/openGraphScraper/issues/270\nhttps://github.com/jshemas/openGraphScraper/pull/271\nhttps://github.com/jshemas/openGraphScraper/commit/42cbdf43327efab0a3a4b11e54929b29b80c1473\nhttps://github.com/jshemas/openGraphScraper\nhttps://github.com/jshemas/openGraphScraper/\n",
   "aliases": "GHSA-pj25-56g7-5q6w\nCVE-2026-150779\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "00944075-126e-3979-bd3a-97096f98b4a1",

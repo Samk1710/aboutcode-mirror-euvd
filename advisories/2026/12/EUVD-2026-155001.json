@@ -10,7 +10,7 @@
   "references": "https://github.com/pypiserver/pypiserver/issues/761\nhttps://github.com/pypiserver/pypiserver/pull/766\nhttps://github.com/pypiserver/pypiserver/blob/v2.4.3/pypiserver/_app.py#L206-L219\nhttps://github.com/pypiserver/pypiserver/blob/v2.4.3/pypiserver/_app.py#L139-L153\nhttps://github.com/pypiserver/pypiserver/blob/v2.4.3/pypiserver/_app.py#L51-L68\nhttps://www.vulncheck.com/advisories/pypiserver-through-2.4.3-cross-site-request-forgery-via-remove-pkg-action\n",
   "aliases": "CVE-2026-151152\nGHSA-h5g2-ffc7-c94f\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "4fb52f38-777f-366d-b876-c1ef78cc56ce",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457164\nhttps://vuldb.com/vuln/457164/cti\nhttps://vuldb.com/cve/CVE-2026-150808\nhttps://vuldb.com/submit/1122389\nhttps://github.com/hooram/ownphotos/issues/179\n",
   "aliases": "CVE-2026-150808\nGHSA-c9cj-984m-5g7q\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "b3f258f1-0a9b-30b7-936e-df3813ee0d90",

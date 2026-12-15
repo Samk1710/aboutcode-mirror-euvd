@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457163\nhttps://vuldb.com/vuln/457163/cti\nhttps://vuldb.com/cve/CVE-2026-150807\nhttps://vuldb.com/submit/1122381\nhttps://github.com/lxf746/any-auto-register/issues/74\nhttps://github.com/lxf746/any-auto-register/\n",
   "aliases": "CVE-2026-150807\nGHSA-3h24-wv8j-3c7h\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "83e1dcd2-5a01-3ff3-b52b-3d1d2a78255b",

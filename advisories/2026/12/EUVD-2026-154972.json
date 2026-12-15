@@ -10,7 +10,7 @@
   "references": "https://github.com/foliojs/fontkit/commit/f42d8ebc3622d92d53e4074100a7c5df86a7b6cc\nhttps://github.com/foliojs/fontkit/blob/v3.0.0/src/glyph/CFFGlyph.js#L146-L158\nhttps://github.com/foliojs/fontkit/blob/v3.0.0/src/glyph/CFFGlyph.js#L320-L332\nhttps://www.vulncheck.com/advisories/fontkit-through-3.0.0-denial-of-service-via-unbounded-cff-subroutine-nesting\n",
   "aliases": "CVE-2026-151176\nGHSA-p7r4-3gwc-vp3q\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.63,
   "enisaIdProduct": [
     {
       "id": "12ab99db-1778-3c5e-8a88-ccb0e416a835",

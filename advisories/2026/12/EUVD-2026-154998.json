@@ -10,7 +10,7 @@
   "references": "https://github.com/nasa/SBN-Client/issues/11\nhttps://github.com/nasa/SBN-Client/commit/0ae2373375d46b7348e1c861d255616f6eadaa75\nhttps://bugcrowd.com/disclosures/757bcc0b-fe6e-4eb0-b914-1bbbf8a3f057/sbn-client-stack-buffer-overflow-recv_msg-and-ingest_app_message\nhttps://github.com/nasa/SBN-Client/blob/v1.0_cfe_6.7/fsw/src/sbn_client.c#L86-L124\nhttps://github.com/nasa/SBN-Client/blob/v1.0_cfe_6.7/fsw/src/sbn_client_ingest.c#L27-L34\nhttps://github.com/nasa/SBN-Client/blob/v1.0_cfe_6.7/fsw/src/sbn_client_utils.c#L69-L79\nhttps://www.vulncheck.com/advisories/nasa-sbn-client-through-v1-0-cfe-6-7-stack-buffer-overflow-via-msgsz\n",
   "aliases": "GHSA-mr53-v568-jqcc\nCVE-2026-151155\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "1caaf607-ff62-3903-b75b-f68820262c60",

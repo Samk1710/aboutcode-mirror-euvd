@@ -3,14 +3,14 @@
   "enisaUuid": "9c90a1f1-9ea4-36ce-9535-5ee318b97425",
   "description": "A vulnerability was detected in itsourcecode Laundry Management System 1.0. This affects an unknown part of the file /manage_inv.php. Performing a manipulation of the argument ID results in sql injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
   "datePublished": "Dec 13, 2026, 7:15:16 PM",
-  "dateUpdated": "Dec 13, 2026, 7:15:16 PM",
+  "dateUpdated": "Dec 14, 2026, 6:42:25 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/457108\nhttps://vuldb.com/vuln/457108/cti\nhttps://vuldb.com/cve/CVE-2026-150746\nhttps://vuldb.com/submit/1118006\nhttps://github.com/qwuih/submit/issues/1\nhttps://itsourcecode.com/\n",
   "aliases": "GHSA-m7gh-hf7q-f97h\nCVE-2026-150746\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "66a0b817-8c6d-3bc5-8c2a-f5ebc82085c0",

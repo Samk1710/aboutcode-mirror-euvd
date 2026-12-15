@@ -3,14 +3,14 @@
   "enisaUuid": "20972bca-ed98-3f78-b0af-e650a4e211bc",
   "description": "The NGFW/MHG/UTM/NFW Firewall developed by Nusoft System has a Reflected Cross-site Scripting vulnerability. Unauthenticated remote attackers can execute arbitrary JavaScript code in user's browser through phishing attacks.",
   "datePublished": "Dec 14, 2026, 6:44:39 AM",
-  "dateUpdated": "Dec 14, 2026, 6:44:39 AM",
+  "dateUpdated": "Dec 14, 2026, 4:35:05 PM",
   "baseScore": 5.1,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
   "references": "https://www.twcert.org.tw/tw/cp-132-11582-ab171-1.html\nhttps://www.twcert.org.tw/en/cp-139-11583-fb80c-2.html\n",
   "aliases": "CVE-2026-151199\nGHSA-3h55-x8m3-6rpp\n",
   "assigner": "twcert",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "05e63c75-671e-3d82-9ab6-8efc98501e92",

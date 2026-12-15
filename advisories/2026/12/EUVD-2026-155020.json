@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457143\nhttps://vuldb.com/vuln/457143/cti\nhttps://vuldb.com/cve/CVE-2026-150791\nhttps://vuldb.com/submit/1121958\nhttps://github.com/zhangbw409/library_manager_system/issues/19\nhttps://github.com/zhangbw409/library_manager_system/\n",
   "aliases": "GHSA-5f6c-r3q9-49r7\nCVE-2026-150791\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "835093b3-4f6c-32a1-8269-c71368ec7a79",

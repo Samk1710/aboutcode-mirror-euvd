@@ -3,14 +3,14 @@
   "enisaUuid": "1a9bf082-9c02-30c5-bfd7-2e25a6054168",
   "description": "A vulnerability has been found in Kinode Sovereign OS up to 0.2.6. Affected by this issue is some unknown functionality of the component Built-in Browser. The manipulation leads to origin validation error. The attack may be initiated remotely. Upgrading to version 0.2.28 can resolve this issue. The identifier of the patch is 226. It is advisable to upgrade the affected component. This CVE was requested by the vendor.",
   "datePublished": "Dec 13, 2026, 3:30:15 PM",
-  "dateUpdated": "Dec 13, 2026, 3:30:15 PM",
+  "dateUpdated": "Dec 14, 2026, 6:26:11 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X",
   "references": "https://vuldb.com/vuln/457074\nhttps://vuldb.com/vuln/457074/cti\nhttps://vuldb.com/cve/CVE-2026-150722\nhttps://vuldb.com/submit/1113608\nhttps://os.usekinode.app/security/advisories/KSA-2026-0062\nhttps://os.usekinode.app/download\n",
   "aliases": "GHSA-frq8-jc36-hg3p\nCVE-2026-150722\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "111624f2-9073-321e-a46e-63f4f8f133b9",

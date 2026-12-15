@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457130\nhttps://vuldb.com/vuln/457130/cti\nhttps://vuldb.com/cve/CVE-2026-150778\nhttps://vuldb.com/submit/1119635\nhttps://github.com/reticlehq/reticle/issues/2512\nhttps://github.com/reticlehq/reticle/pull/2642\nhttps://github.com/reticlehq/reticle/\n",
   "aliases": "GHSA-4j55-g923-c227\nCVE-2026-150778\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "8f60021e-0dcc-38b8-8b1c-dc1b4da45763",

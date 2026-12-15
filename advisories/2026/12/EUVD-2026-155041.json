@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457168\nhttps://vuldb.com/vuln/457168/cti\nhttps://vuldb.com/cve/CVE-2026-150811\nhttps://vuldb.com/submit/1122415\nhttps://github.com/piupuer/gin-web/issues/23\nhttps://github.com/piupuer/gin-web/\n",
   "aliases": "CVE-2026-150811\nGHSA-4r5x-3g7x-6rp4\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.66,
   "enisaIdProduct": [
     {
       "id": "1ae5dab3-bfc2-32a6-a896-e00556cb9623",

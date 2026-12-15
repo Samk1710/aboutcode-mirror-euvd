@@ -10,7 +10,7 @@
   "references": "https://backdropcms.org/security/backdrop-sa-contrib-2026-030\nhttps://d7es.tag1.com/security-advisories/colorbox-moderately-critical-cross-site-scripting\n",
   "aliases": "CVE-2026-151194\nGHSA-6hq9-r64r-3gr9\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "f200a51d-dd04-3c8e-bc84-af21cd377673",

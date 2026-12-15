@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457146\nhttps://vuldb.com/vuln/457146/cti\nhttps://vuldb.com/cve/CVE-2026-150794\nhttps://vuldb.com/submit/1122158\nhttps://github.com/nenghun/IoT/blob/main/D-Link%20DIR%20X1860/D-Link%20DIR-X1860%20Unauthenticated%20File%20Write.md\nhttps://www.dlink.com/\n",
   "aliases": "CVE-2026-150794\nGHSA-3346-pcrj-x8ff\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.82,
   "enisaIdProduct": [
     {
       "id": "227da763-d950-3351-b60d-b586051e850b",

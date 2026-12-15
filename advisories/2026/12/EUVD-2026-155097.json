@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/457248\nhttps://vuldb.com/vuln/457248/cti\nhttps://vuldb.com/cve/CVE-2026-151101\nhttps://vuldb.com/submit/1093837\nhttps://vuldb.com/submit/1093838\nhttps://vuldb.com/submit/1093839\nhttps://vuldb.com/submit/1093840\nhttps://github.com/opaquevector/advisories/blob/main/2026/modified/ADV-01-stored-xss-banner-manager-admin.md\n",
-  "aliases": "CVE-2026-151101\n",
+  "aliases": "CVE-2026-151101\nGHSA-5vjg-ffgm-4492\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

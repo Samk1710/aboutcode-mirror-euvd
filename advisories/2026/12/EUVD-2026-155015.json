@@ -10,7 +10,7 @@
   "references": "https://github.com/Yurunsoft/YurunHttp/commit/43cde7bd9ef345330e90eec95a83005b17c9c1f4\nhttps://github.com/Yurunsoft/YurunHttp/releases/tag/v5.1.1\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Traits/THandler.php#L18-L50\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Curl.php#L231-L244\nhttps://github.com/Yurunsoft/YurunHttp/blob/v5.1.0/src/YurunHttp/Handler/Curl.php#L825-L836\nhttps://www.vulncheck.com/advisories/yurunhttp-before-5.1.1-ssrf-via-non-http-redirect-schemes\n",
   "aliases": "GHSA-qwhx-94q6-475r\nCVE-2026-151180\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.65,
   "enisaIdProduct": [
     {
       "id": "ac2ef95a-02c4-3d48-ab5e-ce53ac612c53",

@@ -10,7 +10,7 @@
   "references": "https://github.com/CodesWhat/drydock/commit/207fac2f24b9ca1b32dcadb4d6a6eb77e522d3db\nhttps://github.com/CodesWhat/drydock/releases/tag/v1.9.0-rc.12\nhttps://github.com/CodesWhat/drydock/blob/v1.9.0-rc.11/app/watchers/providers/docker/image-label-provenance.ts#L13-L42\nhttps://github.com/CodesWhat/drydock/blob/v1.9.0-rc.11/app/watchers/providers/docker/container-init.ts#L1366-L1376\nhttps://www.vulncheck.com/advisories/codeswhat-drydock-before-1.9.0-rc.12-untrusted-input-via-dd-registry-lookup-image-label\n",
   "aliases": "CVE-2026-151148\nGHSA-3xpq-5jx4-7g4w\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "231c9d12-5b75-3df6-a228-d869237ac3ff",

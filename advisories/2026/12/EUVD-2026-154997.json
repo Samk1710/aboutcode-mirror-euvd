@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457135\nhttps://vuldb.com/vuln/457135/cti\nhttps://vuldb.com/cve/CVE-2026-150783\nhttps://vuldb.com/submit/1121256\nhttps://github.com/JamesMason1306/Submit/issues/1\nhttps://itsourcecode.com/\n",
   "aliases": "CVE-2026-150783\nGHSA-2h53-m8jv-3jfh\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "6750cd72-83ea-3006-8f17-176f493af130",
