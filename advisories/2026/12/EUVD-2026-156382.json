@@ -10,7 +10,7 @@
   "references": "https://cna.erlef.org/cves/CVE-2026-135638.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-135638\nhttps://github.com/arekinath/esaml/commit/deeb84378d5c82153b470e99d24f77c38afca14a\nhttps://github.com/dropbox/esaml/commit/deeb84378d5c82153b470e99d24f77c38afca14a\nhttps://github.com/handnot2/esaml/commit/deeb84378d5c82153b470e99d24f77c38afca14a\n",
   "aliases": "GHSA-5rx8-5jw2-wp52\nCVE-2026-135638\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "2623a1de-e307-3b08-87cd-d01f8f30f1a3",

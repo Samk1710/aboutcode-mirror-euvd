@@ -10,7 +10,7 @@
   "references": "https://github.com/hyodotdev/openiap/commit/82a82682182ac2707880d08222241d2c708cb267\nhttps://github.com/hyodotdev/openiap/pull/537\nhttps://secur0.com/en/cna/cve-list/cve-2026-148697-iapkit-subscription-bind-user-missing-authorization\n",
   "aliases": "GHSA-w9m8-5pqg-h3pm\nCVE-2026-148697\n",
   "assigner": "Secur0",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "f8f0a957-b134-3dd3-aa7d-84e661d773b0",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/3120fa74-35c7-4be4-b1ab-2a2496e02a05?source=cve\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/classes/em-booking.php#L2215\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/classes/em-booking.php#L2102\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/classes/em-booking.php#L1433\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/em-functions.php#L533\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/classes/em-event.php#L3622\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/classes/em-person.php#L188\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.7.1/em-actions.php#L382\nhttps://plugins.trac.wordpress.org/changeset?old_path=/events-manager/tags/7.8&new_path=/events-manager/tags/7.9\n",
   "aliases": "CVE-2026-139940\nGHSA-mp9p-px22-2j4m\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "85a31df8-85c3-30d8-a4c8-99bbc42a90ea",

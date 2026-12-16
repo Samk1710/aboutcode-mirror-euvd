@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457480\nhttps://vuldb.com/vuln/457480/cti\nhttps://vuldb.com/cve/CVE-2026-151617\nhttps://vuldb.com/submit/1126288\nhttps://github.com/limou89/vul/blob/main/D-Link_DIR-300_B1_docs_config.bin_Unauthenticated_Configuration_Download.md\nhttps://www.dlink.com/\n",
   "aliases": "CVE-2026-151617\nGHSA-wx8q-57hr-c4p3\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.9,
   "enisaIdProduct": [
     {
       "id": "bd2c6224-4268-3821-bc47-803f21f5ba7c",

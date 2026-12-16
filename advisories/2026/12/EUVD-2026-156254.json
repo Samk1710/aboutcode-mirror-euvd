@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/68e46754-c1e0-46f2-bc27-ee3656824fdd?source=cve\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-checkout-page.php#L139\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-checkout-page.php#L127\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L159\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L413\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/common/class-functions.php#L525\nhttps://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-price-handler.php#L677\nhttps://wordpress.org/plugins/product-addons/#developers\nhttps://plugins.trac.wordpress.org/changeset/3864956/product-addons/trunk/includes/order/class-checkout-page.php\n",
   "aliases": "CVE-2026-144258\nGHSA-7frp-pp3q-6hwh\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.49,
   "enisaIdProduct": [
     {
       "id": "628d1a0f-f9ae-3d8d-b4e1-21ba34d5f644",

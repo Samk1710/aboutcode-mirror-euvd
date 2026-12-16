@@ -10,7 +10,7 @@
   "references": "https://security.netapp.com/advisory/NTAP-20261214-0021\n",
   "aliases": "CVE-2026-22057\nGHSA-v4pj-vjh8-3jx9\n",
   "assigner": "netapp",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "2b1ace38-a62f-32e2-9e6f-28b31a178293",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/5be96c08-7fbe-41a6-bb4d-83e0a60912db?source=cve\nhttps://codecanyon.net/item/userpro-user-profiles-with-social-login/5958681\n",
   "aliases": "CVE-2026-120523\nGHSA-c277-jf5v-xv7f\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.64,
   "enisaIdProduct": [
     {
       "id": "1bd8e341-9b94-38c8-8bdf-90f397951239",

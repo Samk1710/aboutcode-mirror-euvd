@@ -10,7 +10,7 @@
   "references": "https://support.trellix.com/s/article/000015975\n",
   "aliases": "GHSA-9mrc-fp4p-23ph\nCVE-2026-13403\n",
   "assigner": "trellix",
-  "epss": 0.0,
+  "epss": 0.56,
   "enisaIdProduct": [
     {
       "id": "924f805c-e66a-3471-893b-9408f07acd5c",

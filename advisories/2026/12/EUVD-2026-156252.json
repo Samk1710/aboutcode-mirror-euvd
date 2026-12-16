@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457459\nhttps://vuldb.com/vuln/457459/cti\nhttps://vuldb.com/cve/CVE-2026-151557\nhttps://vuldb.com/submit/1124004\nhttps://github.com/AllskyTeam/allsky/issues/5685\nhttps://github.com/AllskyTeam/allsky/pull/5686\nhttps://github.com/Evil-Squirt1e/security-advisories/blob/main/allsky-displayallskyconfig-cmdi/README.md\nhttps://github.com/AllskyTeam/allsky/commit/87e375d286f8bb9069574f07aac0b5e3fdca67bf\nhttps://github.com/AllskyTeam/allsky/\n",
   "aliases": "CVE-2026-151557\nGHSA-7gpj-hhrp-83fq\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 2.57,
   "enisaIdProduct": [
     {
       "id": "c3ef36f7-2409-3c5a-9ebb-49711fddcc8a",

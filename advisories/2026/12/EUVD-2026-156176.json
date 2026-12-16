@@ -3,14 +3,14 @@
   "enisaUuid": "b1b28b65-7bf4-3483-8d34-e69c74198e14",
   "description": "A vulnerability was identified in BlueBubblesApp bluebubbles-server up to 1.9.9. The impacted element is the function validateCreateWebhook of the file packages/server/src/server/api/http/api/v1/validators/webhookValidator.ts of the component Webhook Registration API. The manipulation of the argument url leads to server-side request forgery. It is possible to initiate the attack remotely. The exploit is publicly available and might be used. Upgrading to version 1.9.11 is sufficient to resolve this issue. The identifier of the patch is 8449c25d75e7f5bd5567e5a68b22bfc83e137f7e. It is advisable to upgrade the affected component.",
   "datePublished": "Dec 15, 2026, 1:30:29 AM",
-  "dateUpdated": "Dec 15, 2026, 1:30:29 AM",
+  "dateUpdated": "Dec 15, 2026, 9:41:03 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/457410\nhttps://vuldb.com/vuln/457410/cti\nhttps://vuldb.com/cve/CVE-2026-151439\nhttps://vuldb.com/submit/1123095\nhttps://github.com/BlueBubblesApp/bluebubbles-server/issues/863\nhttps://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e\nhttps://github.com/BlueBubblesApp/bluebubbles-server/releases/tag/v1.9.10\nhttps://github.com/BlueBubblesApp/bluebubbles-server/\n",
   "aliases": "CVE-2026-151439\nGHSA-w7fh-fxfr-xh3w\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "20acb493-360f-3245-9a62-23adeb75ae1e",

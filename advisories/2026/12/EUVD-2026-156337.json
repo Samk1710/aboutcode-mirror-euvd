@@ -10,7 +10,7 @@
   "references": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-037\n",
   "aliases": "CVE-2026-149825\n",
   "assigner": "TYPO3",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "1765044d-8ea0-36af-9887-04f74ade809b",

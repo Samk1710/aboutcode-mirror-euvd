@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457455\nhttps://vuldb.com/vuln/457455/cti\nhttps://vuldb.com/cve/CVE-2026-151540\nhttps://vuldb.com/submit/1123531\nhttps://github.com/Yxuan18/vul/tree/main/2026/dlink-r15-hnap-login-dos\nhttps://www.dlink.com/\n",
   "aliases": "GHSA-m7q7-j84w-m2qg\nCVE-2026-151540\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 1.43,
   "enisaIdProduct": [
     {
       "id": "9b253124-6d9d-33b3-acc8-9f6a6b245095",

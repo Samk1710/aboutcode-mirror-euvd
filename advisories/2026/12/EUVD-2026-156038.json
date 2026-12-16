@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-3vq4-8vww-6v2r\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-asset-interception-block-rule-bypass-via-non-canonical-spellings\n",
   "aliases": "GHSA-r5rf-gv3c-8443\nCVE-2026-151921\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "ed1d195a-1b93-396d-a96a-354e43ae51f6",

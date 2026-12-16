@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/sirv/vulnerability/wordpress-sirv-plugin-8-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve\n",
   "aliases": "CVE-2026-150918\nGHSA-rgvf-24qh-95fx\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "f4adc239-8196-3c54-9ade-dae637bf1275",

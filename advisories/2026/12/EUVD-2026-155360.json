@@ -10,7 +10,7 @@
   "references": "https://github.com/valkey-io/valkey/security/advisories/GHSA-wf58-8gqv-r8gc\nhttps://github.com/valkey-io/valkey/pull/5825\n",
   "aliases": "CVE-2026-125943\n",
   "assigner": "Akrites",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "799cf778-9f7d-305f-a603-ecad3978a235",

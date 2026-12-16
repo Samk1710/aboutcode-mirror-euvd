@@ -10,7 +10,7 @@
   "references": "https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-7cx2-h582-jmh3\nhttps://github.com/xwikisas/xwiki-pro-macros/commit/dde8dfd7875f8947bc3dd1ccd2982b18924b4609\nhttps://github.com/xwikisas/xwiki-pro-macros/issues/783\n",
   "aliases": "CVE-2026-151668\n",
   "assigner": "XWiki",
-  "epss": 0.0,
+  "epss": 0.84,
   "enisaIdProduct": [
     {
       "id": "df9fe6eb-05a7-3e48-bd5c-548c07fa2cf7",

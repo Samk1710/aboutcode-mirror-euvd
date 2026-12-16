@@ -10,7 +10,7 @@
   "references": "https://github.com/zephyrproject-rtos/zephyr/commit/34a773a6049a01e273514f3f675cf1283be4d66d\nhttps://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-jq99-9864-8c8v\n",
   "aliases": "CVE-2026-112929\n",
   "assigner": "zephyr",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "575283b4-f4f4-3b6f-aa48-4f2793dab195",

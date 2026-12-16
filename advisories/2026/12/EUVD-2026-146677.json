@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:113907\nhttps://access.redhat.com/errata/RHSA-2026:113912\nhttps://access.redhat.com/errata/RHSA-2026:113913\nhttps://access.redhat.com/security/cve/CVE-2026-135214\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2581908\nhttps://gstreamer.freedesktop.org/security/sa-2026-0106.html\n",
   "aliases": "GHSA-h6w8-4xcf-wqf7\nCVE-2026-135214\n",
   "assigner": "redhat",
-  "epss": 1.0,
+  "epss": 1.06,
   "enisaIdProduct": [
     {
       "id": "2eca6826-635f-3215-bfdf-ddfc339e93a4",

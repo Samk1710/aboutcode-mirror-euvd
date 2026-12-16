@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457453\nhttps://vuldb.com/vuln/457453/cti\nhttps://vuldb.com/cve/CVE-2026-151538\nhttps://vuldb.com/submit/1123350\nhttps://github.com/codeigniter4/CodeIgniter4/issues/10813\nhttps://github.com/codeigniter4/CodeIgniter4/pull/10832\nhttps://github.com/codeigniter4/CodeIgniter4/commit/d4ff236caf8120cb6c8b9a330de9e03848027e88\nhttps://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7\n",
   "aliases": "GHSA-pqh5-g623-pwpj\nCVE-2026-151538\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.5,
   "enisaIdProduct": [
     {
       "id": "03097625-327f-3e63-8c5b-88d499906361",

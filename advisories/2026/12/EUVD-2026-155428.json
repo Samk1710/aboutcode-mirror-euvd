@@ -10,7 +10,7 @@
   "references": "https://community.openvpn.net/Security%20Announcements/CVE-2026-142125\n",
   "aliases": "CVE-2026-142125\nGHSA-3p53-m396-qg4c\n",
   "assigner": "OpenVPN",
-  "epss": 0.0,
+  "epss": 0.13,
   "enisaIdProduct": [
     {
       "id": "9758200d-da6c-3e09-aa5e-af1286743c4c",

@@ -10,7 +10,7 @@
   "references": "https://aws.amazon.com/security/security-bulletins/2026-215-aws/\n",
   "aliases": "CVE-2026-150272\nGHSA-5r8x-w8v2-2mqp\n",
   "assigner": "AMZN",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "ab2a371d-1cc3-39fd-bd7e-ae71e61f36c4",

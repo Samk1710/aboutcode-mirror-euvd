@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457408\nhttps://vuldb.com/vuln/457408/cti\nhttps://vuldb.com/cve/CVE-2026-151435\nhttps://vuldb.com/submit/1123092\nhttps://github.com/BlueBubblesApp/bluebubbles-server/issues/861\nhttps://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e\nhttps://github.com/BlueBubblesApp/bluebubbles-server/releases/tag/v1.9.10\nhttps://github.com/BlueBubblesApp/bluebubbles-server/\n",
   "aliases": "GHSA-q3gw-3wrx-r2rc\nCVE-2026-151435\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "248e823d-5eb4-3fd7-9929-6301ec11c86d",

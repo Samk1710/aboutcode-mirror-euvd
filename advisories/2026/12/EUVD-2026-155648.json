@@ -10,7 +10,7 @@
   "references": "https://www.solidigm.com/support-page/support-security.html\n",
   "aliases": "CVE-2026-151798\nGHSA-fvf6-vc7q-69fg\n",
   "assigner": "Solidigm",
-  "epss": 0.0,
+  "epss": 0.16,
   "enisaIdProduct": [
     {
       "id": "2b0f2e9a-e454-33ea-b8b1-951eed5a44d9",

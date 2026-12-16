@@ -10,7 +10,7 @@
   "references": "https://github.com/inaka/katana-code/issues/116\nhttps://cna.erlef.org/cves/CVE-2026-131910.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-131910\nhttps://github.com/inaka/katana-code/commit/ad4922cdbbb8253614c416d1ad2cae7105c73d14\nhttps://github.com/inaka/katana-code/commit/812320131345cf32743babfa04a700b31f261a71\n",
   "aliases": "CVE-2026-131910\nGHSA-7qwm-2ghw-854w\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "7d973d3b-f2f5-3a67-bc33-d8dde59a1bdb",

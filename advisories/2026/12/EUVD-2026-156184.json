@@ -10,7 +10,7 @@
   "references": "https://github.com/cisagov/CSAF/blob/develop/csaf_files/VA/white/2026/va-26-344-01.json\n",
   "aliases": "CVE-2026-127228\nGHSA-3g9g-cjf2-v4hm\n",
   "assigner": "icscert",
-  "epss": 0.0,
+  "epss": 0.11,
   "enisaIdProduct": [
     {
       "id": "02f2e21c-33fd-368f-a3b3-38e9b8c424d1",

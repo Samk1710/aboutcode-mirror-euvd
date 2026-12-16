@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-53wc-rf5h-fgpx\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-task-scope-widening-via-add-task-scope\n",
   "aliases": "GHSA-5xc8-h59p-mv2g\nCVE-2026-151925\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.54,
   "enisaIdProduct": [
     {
       "id": "f437f0ce-5709-354a-aa23-ead28857ce52",

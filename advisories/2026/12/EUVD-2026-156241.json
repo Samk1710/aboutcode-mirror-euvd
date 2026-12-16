@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f91fd24f-dd09-4fbe-9946-69b361bed587?source=cve\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/classes/em-event.php#L3269\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/classes/em-object.php#L1957\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/classes/em-event.php#L3808\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/em-shortcode.php#L145\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/classes/em-event.php#L983\nhttps://plugins.trac.wordpress.org/browser/events-manager/tags/7.9/em-actions.php#L174\nhttps://plugins.trac.wordpress.org/changeset?old_path=/events-manager/tags/7.9&new_path=/events-manager/tags/7.10\n",
   "aliases": "CVE-2026-145346\nGHSA-4xjm-6xpr-wfhx\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "1fb0d2ff-3039-36ec-a311-04e432bdc8e1",

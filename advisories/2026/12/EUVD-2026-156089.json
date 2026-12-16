@@ -10,7 +10,7 @@
   "references": "https://github.com/nasa-jpl/ION-DTN/pull/162\nhttps://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/ltp/library/libltpP.c#L6393-L6424\nhttps://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/ltp/library/libltpP.c#L5730-L5739\nhttps://www.vulncheck.com/advisories/ion-dtn-through-4.2.1-a.2-denial-of-service-via-ltp-red-segment-integer-overflow\n",
   "aliases": "CVE-2026-151971\nGHSA-9jmm-fxv6-3rvh\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.79,
   "enisaIdProduct": [
     {
       "id": "ac084c4e-b090-3177-9226-19cc5f84281d",

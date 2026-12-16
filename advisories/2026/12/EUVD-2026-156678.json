@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/gelenmedya/rustyfiles/security/advisories/GHSA-cpwj-5mfr-c9v8\nhttps://github.com/gelenmedya/rustyfiles/commit/ebd3d795d296b2b72e03a1f197eef4b44c8f9296\nhttps://github.com/gelenmedya/rustyfiles/releases/tag/v1.1.6\nhttps://github.com/gelenmedya/rustyfiles/blob/v1.1.5/crates/rf-archive/src/edit.rs#L283-L383\nhttps://www.vulncheck.com/advisories/rustyfiles-before-1.1.6-symlink-following-via-raced-part-file\n",
-  "aliases": "CVE-2026-152624\n",
+  "aliases": "GHSA-28fh-45xw-rgpv\nCVE-2026-152624\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

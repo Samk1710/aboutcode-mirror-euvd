@@ -10,7 +10,7 @@
   "references": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0058.md\n",
   "aliases": "CVE-2026-141533\nGHSA-cp47-22xq-xrj3\n",
   "assigner": "Mandiant",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "075623e4-8547-3e6b-93d1-7e31d2f00220",

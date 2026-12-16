@@ -10,7 +10,7 @@
   "references": "https://support.apple.com/en-us/149521\nhttps://support.apple.com/en-us/150144\nhttps://support.apple.com/en-us/150145\n",
   "aliases": "CVE-2026-112420\nGHSA-5r6h-hw6j-f4fv\n",
   "assigner": "apple",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "712ae16b-3ede-3c84-a69b-2580deb8eed4",

@@ -10,7 +10,7 @@
   "references": "https://github.com/nasa-jpl/ION-DTN/pull/161\nhttps://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/cfdp/library/libcfdpP.c#L4271-L4278\nhttps://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/cfdp/library/libcfdpP.c#L4580-L4584\nhttps://www.vulncheck.com/advisories/ion-dtn-through-4.2.1-a.2-dos-via-cfdp-large-file-offset-integer-overflow\n",
   "aliases": "GHSA-r637-334f-q323\nCVE-2026-151970\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.63,
   "enisaIdProduct": [
     {
       "id": "3a64989c-bb56-3b94-96c9-15066f117dfb",

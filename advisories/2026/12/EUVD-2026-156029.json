@@ -10,7 +10,7 @@
   "references": "https://www.ni.com/en/support/security/available-critical-and-security-updates-for-ni-software/2026/heap-based-buffer-overflow-vulnerability-in-ni-grpc-sideband.html\n",
   "aliases": "CVE-2026-129920\n",
   "assigner": "NI",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "67e11119-7dff-3742-95d1-94714f6c1370",

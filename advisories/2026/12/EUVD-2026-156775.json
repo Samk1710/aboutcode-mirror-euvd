@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
   "references": "https://access.redhat.com/security/cve/CVE-2026-133354\nhttps://access.redhat.com/security/cve/CVE-2026-152213\nhttps://access.redhat.com/security/vulnerabilities/RHSB-2026-022\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2596807\n",
-  "aliases": "CVE-2026-152213\n",
+  "aliases": "GHSA-4c4f-4gr6-45rj\nCVE-2026-152213\n",
   "assigner": "redhat",
   "epss": 0.0,
   "enisaIdProduct": [],

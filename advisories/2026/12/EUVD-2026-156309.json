@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/radius-booking/vulnerability/wordpress-radius-booking-booking-calendar-for-appointments-services-plugin-1-0-25-broken-access-control-vulnerability?_s_id=cve\n",
   "aliases": "CVE-2026-150900\nGHSA-4mrq-cr9q-43rw\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "f28e3f9c-3a66-35e3-b4c9-608a2a12cae2",

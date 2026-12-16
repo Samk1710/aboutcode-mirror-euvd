@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/dc6443a3-0fbe-48aa-b97a-aa03abc44498?source=cve\nhttps://plugins.trac.wordpress.org/browser/acf-extended/tags/0.9.2.8/includes/modules/dev/module-dev.php#L582\nhttps://plugins.trac.wordpress.org/browser/acf-extended/tags/0.9.2.8/includes/modules/dev/module-dev.php#L506\nhttps://plugins.trac.wordpress.org/browser/acf-extended/tags/0.9.2.8/includes/modules/dev/module-dev.php#L172\nhttps://plugins.trac.wordpress.org/browser/acf-extended/tags/0.9.3\n",
   "aliases": "GHSA-55m3-mxhf-rc7m\nCVE-2026-136216\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "cd8c3441-a62d-38c4-9ebd-2db132cade61",

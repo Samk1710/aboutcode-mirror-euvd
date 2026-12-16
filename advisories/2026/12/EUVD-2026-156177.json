@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457411\nhttps://vuldb.com/vuln/457411/cti\nhttps://vuldb.com/cve/CVE-2026-151441\nhttps://vuldb.com/submit/1123096\nhttps://github.com/BlueBubblesApp/bluebubbles-server/issues/864\nhttps://github.com/BlueBubblesApp/bluebubbles-server/\n",
   "aliases": "CVE-2026-151441\nGHSA-2cc4-rrc6-rmqw\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.2,
   "enisaIdProduct": [
     {
       "id": "06556749-fc7e-3c44-8919-f2008c7bcf42",

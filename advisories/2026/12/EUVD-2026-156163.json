@@ -10,7 +10,7 @@
   "references": "https://github.com/rpgp/rpgp/security/advisories/GHSA-9v57-3fq5-48cg\nhttps://github.com/rpgp/rpgp/releases/tag/v0.22.0\n",
   "aliases": "GHSA-4vxg-2w9c-g4c9\nCVE-2026-152081\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.13,
   "enisaIdProduct": [
     {
       "id": "ac08dd37-a977-31f8-9227-86d963e3cabd",

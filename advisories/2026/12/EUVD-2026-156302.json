@@ -10,7 +10,7 @@
   "references": "https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-5w55-f739-wf89\nhttps://github.com/xwikisas/xwiki-pro-macros/commit/10bc15a3e49bcea89a99b79344350766293c2544\nhttps://github.com/xwikisas/xwiki-pro-macros/issues/732\n",
   "aliases": "CVE-2026-152115\n",
   "assigner": "XWiki",
-  "epss": 0.0,
+  "epss": 0.67,
   "enisaIdProduct": [
     {
       "id": "cab29a71-03f7-3b53-8b9b-b57206359c00",

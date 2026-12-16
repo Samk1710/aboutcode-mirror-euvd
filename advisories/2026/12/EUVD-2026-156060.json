@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-5m26-hpxm-c3jq\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-asset-block-rule-bypass-via-ipv6-spellings\n",
   "aliases": "CVE-2026-151895\nGHSA-67pr-6rg6-3xrr\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "6520451c-d866-3402-b70b-250f0f93b50b",

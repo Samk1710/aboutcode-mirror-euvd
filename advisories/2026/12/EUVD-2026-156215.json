@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-x2qv-hgrp-f2hh\nhttps://cna.erlef.org/cves/CVE-2026-146411.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-146411\nhttps://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3\nhttps://github.com/ash-project/ash/commit/215e647bb50d4c9bdd8a85805d5a2c0e3ed54e1f\n",
   "aliases": "CVE-2026-146411\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "11031639-e558-3529-b31d-31aa730f5fd1",

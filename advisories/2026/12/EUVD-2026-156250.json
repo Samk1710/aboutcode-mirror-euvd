@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash_graphql/security/advisories/GHSA-j7wg-rpxf-4prp\nhttps://cna.erlef.org/cves/CVE-2026-149191.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-149191\nhttps://github.com/ash-project/ash_graphql/commit/442dc13cee9da3792018e6c09e0e8ed3f0437643\nhttps://github.com/ash-project/ash_graphql/commit/3143d67b751c3ff372be2e0f36d14ddea9330451\n",
   "aliases": "CVE-2026-149191\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.43,
   "enisaIdProduct": [
     {
       "id": "6762a85c-855d-38e1-b035-946f89a23fa8",

@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/restrict-user-access/vulnerability/wordpress-restrict-user-access-membership-plugin-with-force-plugin-2-8-5-broken-access-control-vulnerability?_s_id=cve\n",
   "aliases": "CVE-2026-144018\nGHSA-4cm8-rx42-w5gg\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "80b8ab05-24ac-3945-9794-e0f99c6aba81",

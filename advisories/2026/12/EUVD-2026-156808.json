@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 15, 2026, 4:42:49 PM",
   "baseScore": 0.0,
   "references": "https://lists.apache.org/thread.html/w09fr7bl10hbmd08x0vw5xhvcn3y5khg\n",
-  "aliases": "CVE-2026-94232\n",
+  "aliases": "GHSA-gx6g-pp2q-f47r\nCVE-2026-94232\n",
   "assigner": "apache",
   "epss": 0.0,
   "enisaIdProduct": [

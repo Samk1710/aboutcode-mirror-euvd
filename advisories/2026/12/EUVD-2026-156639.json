@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
   "references": "https://cert.pl/posts/2026/12/CVE-2026-151669\nhttps://github.com/CERT-Polska/mailgoose\nhttps://github.com/CERT-Polska/mailgoose/pull/287\n",
-  "aliases": "CVE-2026-151669\n",
+  "aliases": "GHSA-g2hf-xphv-mghq\nCVE-2026-151669\n",
   "assigner": "CERT-PL",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-mrv3-x6wx-g4w2\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-information-disclosure-via-chatbridge-safetext-nested-fences\n",
   "aliases": "GHSA-c5rv-6vr9-36h4\nCVE-2026-151894\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.44,
   "enisaIdProduct": [
     {
       "id": "a3cbf2a6-6306-3bf2-92e7-dc1eb7fab039",

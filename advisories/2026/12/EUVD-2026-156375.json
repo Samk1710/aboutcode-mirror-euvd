@@ -10,7 +10,7 @@
   "references": "https://pandorafms.com/en/security/common-vulnerabilities-and-exposures/\n",
   "aliases": "CVE-2026-107110\nGHSA-crq5-h4m6-v78w\n",
   "assigner": "PandoraFMS",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "caf026cd-3d8d-360d-acd5-d9e2352f3273",

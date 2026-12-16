@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/9a49eeb2-b915-4ab8-a752-dda6380eaff1?source=cve\nhttps://plugins.trac.wordpress.org/browser/shutter-reloaded/tags/2.5/shutter-reloaded.dev.js#L155\nhttps://plugins.trac.wordpress.org/browser/shutter-reloaded/tags/2.5/shutter-reloaded.dev.js#L54\nhttps://plugins.trac.wordpress.org/browser/shutter-reloaded/tags/2.5/shutter-reloaded.php#L63\n",
   "aliases": "GHSA-54qf-xjgc-rvf6\nCVE-2026-116521\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "9013e2f3-456e-3f04-8783-986b742737c8",

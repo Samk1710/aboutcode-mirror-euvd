@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58a841ed-e83c-4b6b-9f82-802cd14fc456?source=cve\nhttps://theme.co/blog/cs11\n",
   "aliases": "GHSA-h7pj-7gxv-7hrm\nCVE-2026-77796\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.8,
   "enisaIdProduct": [
     {
       "id": "4564a6b0-772a-368c-ad76-dfcfb38a6c2d",

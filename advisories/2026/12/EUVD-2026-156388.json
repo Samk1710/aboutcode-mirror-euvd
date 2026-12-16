@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f395367e-33f6-4e32-ab07-a9e8f832f9a6?source=cve\nhttps://themes.trac.wordpress.org/browser/hotel-booking-lite/2.5.0/functions.php#L650\nhttps://themes.trac.wordpress.org/browser/hotel-booking-lite/2.5.0/functions.php#L599\nhttps://themes.trac.wordpress.org/browser/hotel-booking-lite/2.5.0/functions.php#L667\nhttps://themes.trac.wordpress.org/browser/hotel-booking-lite/2.5.0/functions.php#L681\nhttps://themes.trac.wordpress.org/browser/hotel-booking-lite/2.5.0/functions.php#L572\n",
   "aliases": "CVE-2026-111743\nGHSA-p428-cgx8-v2q8\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.03,
   "enisaIdProduct": [
     {
       "id": "b7687a2a-8e95-343d-9352-89a0ec863a15",

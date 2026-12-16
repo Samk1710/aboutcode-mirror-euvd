@@ -10,7 +10,7 @@
   "references": "https://support.trellix.com/s/article/000015975\n",
   "aliases": "GHSA-vcqv-6jg5-2f3m\nCVE-2026-107101\n",
   "assigner": "trellix",
-  "epss": 0.0,
+  "epss": 0.58,
   "enisaIdProduct": [
     {
       "id": "a8c75167-e425-327e-b000-99cf6f8e40f5",

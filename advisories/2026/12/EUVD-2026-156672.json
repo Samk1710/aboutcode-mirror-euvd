@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
   "references": "https://github.com/fosrl/pangolin/security/advisories/GHSA-jrw8-9wwj-v598\nhttps://github.com/fosrl/pangolin/commit/8419370e5b60e48ccacfe5d91c56394361f6b1fe\nhttps://github.com/fosrl/pangolin/commit/98e4824b18ae6295f666ee29b649490dfb5c2e18\nhttps://github.com/fosrl/pangolin/releases/tag/1.27.2\nhttps://github.com/fosrl/pangolin/blob/1.27.1/server/routers/site/createSite.ts#L29-L53\nhttps://github.com/fosrl/pangolin/blob/1.27.1/server/routers/internal.ts#L26\nhttps://www.vulncheck.com/advisories/pangolin-before-1.27.2-ssrf-via-local-site-targets-exposing-internal-api\n",
-  "aliases": "CVE-2026-152628\n",
+  "aliases": "CVE-2026-152628\nGHSA-rf9j-4xrx-92g3\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/embed-privacy/vulnerability/wordpress-embed-privacy-plugin-1-14-1-cross-site-scripting-xss-vulnerability?_s_id=cve\n",
   "aliases": "CVE-2026-150852\nGHSA-2452-j6p2-2q87\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.22,
   "enisaIdProduct": [
     {
       "id": "3b5776a8-6d71-3aa1-b699-bfa9ad9b24de",

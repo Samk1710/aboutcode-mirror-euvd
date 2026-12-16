@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457378\nhttps://vuldb.com/vuln/457378/cti\nhttps://vuldb.com/cve/CVE-2026-151342\nhttps://vuldb.com/submit/1122995\nhttps://github.com/dujiaode/D-Link/tree/main/dir-600l_revb/2.17b02/DIR600L-F8\nhttps://www.dlink.com/\n",
   "aliases": "CVE-2026-151342\nGHSA-g9qp-25g7-jh2m\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 4.27,
   "enisaIdProduct": [
     {
       "id": "5ad29a3c-1f62-317a-9a15-da13ad6468b9",

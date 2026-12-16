@@ -10,7 +10,7 @@
   "references": "https://github.com/axoflow/axosyslog/commit/692dab91bd26689437587be6088b2d5dd4797c2b\nhttps://github.com/axoflow/axosyslog/pull/1409\nhttps://github.com/axoflow/axosyslog/releases/tag/axosyslog-4.31.0\n",
   "aliases": "CVE-2026-152067\nGHSA-q63c-jgp3-jr4m\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.65,
   "enisaIdProduct": [
     {
       "id": "5ece9324-c418-32c2-b578-261b466968ac",

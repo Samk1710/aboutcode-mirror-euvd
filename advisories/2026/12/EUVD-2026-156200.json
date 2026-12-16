@@ -10,7 +10,7 @@
   "references": "https://web.mit.edu/kerberos/krb5-1.22/\nhttps://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt\nhttps://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4\n",
   "aliases": "CVE-2026-71199\nGHSA-p9cx-vmq6-rv43\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.32,
   "enisaIdProduct": [
     {
       "id": "bf3353c2-355a-3489-9700-886c48f31804",

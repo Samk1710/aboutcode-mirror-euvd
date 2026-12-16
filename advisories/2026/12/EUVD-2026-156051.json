@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-g68q-fv54-w5x3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-information-exposure-via-dns-enrichment-proxy-bypass\n",
   "aliases": "CVE-2026-151908\nGHSA-h8mr-qmcc-2cwm\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "34d161f4-ba0b-3e75-8089-9d04d937998e",

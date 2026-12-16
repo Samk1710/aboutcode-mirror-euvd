@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/74e53d51-6e92-49cf-b9d5-e85f6cc3ffee?source=cve\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/includes/frontend/rewrites.php#L572\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/includes/frontend/rewrites.php#L563\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/includes/classes/base-object-with-meta.php#L71\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/includes/classes/contact.php#L259\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/api/v4/base-object-api.php#L970\nhttps://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/includes/classes/contact.php#L1584\nhttps://github.com/groundhoggwp/groundhogg/commit/aa7063674b9cf7bc9a869cc05ce3267530a4b838\nhttps://plugins.trac.wordpress.org/changeset?reponame=&new=3863987%40groundhogg%2Ftags%2F4.14.1&old=3853117%40groundhogg%2Ftags%2F4.14\n",
   "aliases": "GHSA-84pp-9g6w-9hw9\nCVE-2026-149586\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.73,
   "enisaIdProduct": [
     {
       "id": "81c4a7b0-c9ee-376a-94bb-fbdaefc16bf7",

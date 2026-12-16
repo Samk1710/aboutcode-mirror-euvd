@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/845f56d2-44f3-4a14-9855-3d4ef63a944b?source=cve\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.0/includes/class-easyopt-unused-css.php#L2416\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.0/includes/class-easyopt-unused-css.php#L3480\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.0/includes/class-easyopt-unused-css.php#L578\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.0/includes/class-easyopt-unused-css.php#L703\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.0/includes/class-easyopt-unused-css.php#L310\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.1/includes/class-easyopt-unused-css.php#L3609\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.1/includes/class-easyopt-unused-css.php#L3245\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.1/includes/class-easyopt-unused-css.php#L655\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.1/includes/class-easyopt-unused-css.php#L162\nhttps://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.9.1/includes/class-easyopt-unused-css.php#L3256\nhttps://plugins.trac.wordpress.org/changeset/3861257/easy-optimizer/trunk\nhttps://plugins.trac.wordpress.org/changeset/3861257/easy-optimizer/trunk/includes/class-easyopt-unused-css.php\n",
   "aliases": "CVE-2026-149745\nGHSA-qm7j-77jw-2376\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.0,
   "enisaIdProduct": [
     {
       "id": "ac3158c0-6ad1-3e2c-bbba-86ad731d8129",

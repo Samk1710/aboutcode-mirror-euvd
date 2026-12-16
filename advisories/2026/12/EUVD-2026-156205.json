@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457452\nhttps://vuldb.com/vuln/457452/cti\nhttps://vuldb.com/cve/CVE-2026-151537\nhttps://vuldb.com/submit/1123294\nhttps://github.com/vraj404/Criminal-Management-System/issues/7\nhttps://github.com/vraj404/Criminal-Management-System/\n",
   "aliases": "CVE-2026-151537\nGHSA-9cxh-69fj-ppc9\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "881d36c6-2229-345a-914a-95fdfe0fbe42",

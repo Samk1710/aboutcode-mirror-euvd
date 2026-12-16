@@ -10,7 +10,7 @@
   "references": "https://github.com/apache/cxf/commit/bfb81ca9f977f5ba8d63fdb94d3812730d257c4b\nhttps://lists.apache.org/thread.html/5hv4h87ym0f9c3mx4gksk2obkpfob6m6\n",
   "aliases": "CVE-2026-135912\nGHSA-ccff-jjgr-crxf\n",
   "assigner": "apache",
-  "epss": 0.0,
+  "epss": 1.04,
   "enisaIdProduct": [
     {
       "id": "41e70cf9-d559-37f6-94cb-0cbe862ab11b",

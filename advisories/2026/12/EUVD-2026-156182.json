@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457415\nhttps://vuldb.com/vuln/457415/cti\nhttps://vuldb.com/cve/CVE-2026-151464\nhttps://vuldb.com/submit/1123100\nhttps://github.com/rhysmorgan134/react-carplay/issues/111\nhttps://github.com/rhysmorgan134/react-carplay/\n",
   "aliases": "GHSA-p3f7-w75r-h2pp\nCVE-2026-151464\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "56cde5b9-8bcd-3b5b-9ba8-b1fe7d2b5a5d",

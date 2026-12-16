@@ -10,7 +10,7 @@
   "references": "https://www.incibe.es/en/incibe-cert/notices/aviso/disclosure-confidential-information-kubysoft-api\n",
   "aliases": "CVE-2026-132146\nGHSA-3g75-7mwr-c28w\n",
   "assigner": "INCIBE",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "5412f15d-8875-38ce-81b5-7c03335bce51",

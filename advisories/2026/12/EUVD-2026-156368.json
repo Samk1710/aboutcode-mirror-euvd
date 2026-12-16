@@ -10,7 +10,7 @@
   "references": "https://github.com/eclipse-ee4j/mojarra/commit/00f52351df6eb08b207d7a96e8da9398e575a08b\nhttps://github.com/eclipse-ee4j/mojarra/commit/014dc642675ac243da6628b4fe7a699ca6184e08\nhttps://github.com/eclipse-ee4j/mojarra/commit/fd0c0b7472d54c6a5457b2bb9fb370ca8d528262\nhttps://gitlab.eclipse.org/security/cve-assignment/-/work_items/726\n",
   "aliases": "GHSA-8p8g-xgr2-9mm4\nCVE-2026-139969\n",
   "assigner": "eclipse",
-  "epss": 0.0,
+  "epss": 0.52,
   "enisaIdProduct": [
     {
       "id": "1d5cf982-e1db-374b-a646-e3ab13d63ebe",

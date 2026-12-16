@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-qmj4-g995-rwcp\nhttps://cna.erlef.org/cves/CVE-2026-137151.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-137151\nhttps://github.com/ash-project/ash/commit/67eb3628a557686831d0d1e30562a21f1d67d6fd\nhttps://github.com/ash-project/ash/commit/3e27aa58545b77b9707eb9fb4efed06a2eb81a45\n",
   "aliases": "CVE-2026-137151\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "2b0b526f-9a24-3a2b-a247-6f1f2ec6d99c",

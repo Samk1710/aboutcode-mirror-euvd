@@ -10,7 +10,7 @@
   "references": "https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135198\n",
   "aliases": "GHSA-m2qh-rvv7-x87p\nCVE-2026-135198\n",
   "assigner": "3DS",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "7133c0ac-802d-30b0-af86-e1c1563d7537",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/Elgg/Elgg/pull/15239\nhttps://github.com/Elgg/Elgg/commit/9a699cae354497413167006ef7959796b1fac772\nhttps://github.com/Elgg/Elgg/releases/tag/6.3.12\nhttps://github.com/Elgg/Elgg/releases/tag/7.1.5\nhttps://github.com/Elgg/Elgg/blob/7.1.4/actions/widgets/save.php#L23-L29\nhttps://github.com/Elgg/Elgg/blob/6.3.11/actions/widgets/save.php#L23-L29\nhttps://www.vulncheck.com/advisories/elgg-before-6.3.12-and-7.1.5-mass-assignment-via-widgets-save-action\n",
-  "aliases": "CVE-2026-152631\n",
+  "aliases": "GHSA-4x8c-rwqq-rfqw\nCVE-2026-152631\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

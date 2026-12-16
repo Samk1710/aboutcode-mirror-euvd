@@ -10,7 +10,7 @@
   "references": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04\n",
   "aliases": "CVE-2026-125938\nGHSA-p2qm-86w6-7hg5\n",
   "assigner": "icscert",
-  "epss": 0.63,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "4cdf80f7-a1df-3a82-9f74-03ade6bcb1c5",

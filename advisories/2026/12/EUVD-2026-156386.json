@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e86bebdb-56fa-4738-8350-6e48f8e6b79f?source=cve\nhttps://themes.trac.wordpress.org/browser/construction-services-company/6.4.4/functions.php#L182\nhttps://themes.trac.wordpress.org/browser/construction-services-company/6.4.4/functions.php#L207\nhttps://themes.trac.wordpress.org/browser/construction-services-company/6.4.4/functions.php#L191\n",
   "aliases": "GHSA-h77m-3467-h3p2\nCVE-2026-124219\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.34,
   "enisaIdProduct": [
     {
       "id": "dac44328-f2dc-3743-a595-396da7db9d52",

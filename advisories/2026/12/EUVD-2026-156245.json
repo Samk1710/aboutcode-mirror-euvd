@@ -10,7 +10,7 @@
   "references": "https://illumos.org\nhttps://github.com/illumos/illumos-gate/commit/0de9a40dacc39b827c7e89483fa6fa523a1e4776\n",
   "aliases": "CVE-2026-35384\nGHSA-h7wr-6fpr-f4v2\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [
     {
       "id": "f38848c0-4a07-307f-8468-d46f7160f45a",

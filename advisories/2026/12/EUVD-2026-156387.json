@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ef499afe-51b0-4d6a-b470-845b43a5ec6c?source=cve\nhttps://themes.trac.wordpress.org/browser/kids-online-store/0.9.8/functions.php#L591\nhttps://themes.trac.wordpress.org/browser/kids-online-store/0.9.8/functions.php#L633\nhttps://themes.trac.wordpress.org/browser/kids-online-store/0.9.8/functions.php#L659\nhttps://themes.trac.wordpress.org/browser/kids-online-store/0.9.8/functions.php#L673\nhttps://themes.trac.wordpress.org/browser/kids-online-store/0.9.8/functions.php#L564\n",
   "aliases": "CVE-2026-110006\nGHSA-r5gw-j6mm-2xwp\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 1.03,
   "enisaIdProduct": [
     {
       "id": "6f21f8c5-2fab-39bf-a8e4-aa7df34e6dbf",

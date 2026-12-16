@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1019/\n",
-  "aliases": "CVE-2026-146958\n",
+  "aliases": "GHSA-9vcv-2wp4-75mq\nCVE-2026-146958\n",
   "assigner": "TV",
   "epss": 0.0,
   "enisaIdProduct": [

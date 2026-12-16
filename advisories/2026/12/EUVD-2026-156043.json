@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-ph8r-37v4-qqmq\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-idor-via-update-finding-report-agent-tool\n",
   "aliases": "GHSA-x72q-h84j-x884\nCVE-2026-151916\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "4eea89a9-f385-3c5d-a534-6a770aaa629d",

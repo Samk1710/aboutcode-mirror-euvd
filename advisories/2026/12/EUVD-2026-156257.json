@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b9224fda-b3ae-417a-b120-967dbbd4d376?source=cve\nhttps://plugins.trac.wordpress.org/browser/hezarfen-for-woocommerce/tags/2.15.0/includes/contracts/core/class-template-processor.php#L156\nhttps://plugins.trac.wordpress.org/browser/hezarfen-for-woocommerce/tags/2.15.0/includes/contracts/core/class-template-processor.php#L180\nhttps://plugins.trac.wordpress.org/browser/hezarfen-for-woocommerce/tags/2.15.0/includes/contracts/core/class-post-order-processor.php#L37\nhttps://plugins.trac.wordpress.org/browser/hezarfen-for-woocommerce/tags/2.15.0/includes/contracts/core/class-post-order-processor.php#L203\nhttps://plugins.trac.wordpress.org/browser/hezarfen-for-woocommerce/tags/2.15.0/includes/contracts/admin/class-order-agreements.php#L204\nhttps://github.com/intensesoftware/hezarfen-for-woocommerce/pull/205\nhttps://plugins.trac.wordpress.org/changeset/3862571/hezarfen-for-woocommerce/trunk/includes/contracts/admin/class-order-agreements.php\n",
   "aliases": "GHSA-3246-8jqr-mg89\nCVE-2026-142483\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "75640590-1452-3b8f-a65d-90b789cc9a17",

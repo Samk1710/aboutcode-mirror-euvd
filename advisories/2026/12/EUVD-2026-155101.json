@@ -10,7 +10,7 @@
   "references": "https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135196\n",
   "aliases": "GHSA-qpgf-96mx-v77w\nCVE-2026-135196\n",
   "assigner": "3DS",
-  "epss": 0.0,
+  "epss": 0.19,
   "enisaIdProduct": [
     {
       "id": "103d2eb6-2491-3dc6-b18e-e7607f502b10",

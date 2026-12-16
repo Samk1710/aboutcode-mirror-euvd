@@ -10,7 +10,7 @@
   "references": "https://github.com/open-eid/SiVa/security/advisories/GHSA-qxw9-xr9x-rgh3\n",
   "aliases": "CVE-2026-141189\n",
   "assigner": "ENISA",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "6503751e-41e7-36d2-a0d6-cbb179702788",

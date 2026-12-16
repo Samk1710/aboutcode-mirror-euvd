@@ -10,7 +10,7 @@
   "references": "https://web.mit.edu/kerberos/krb5-1.22/\nhttps://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt\n",
   "aliases": "CVE-2026-71200\nGHSA-627v-699p-p9q3\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "35732e15-1e22-3a9e-9db0-ec6fffdf7bc0",

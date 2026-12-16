@@ -10,7 +10,7 @@
   "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
   "aliases": "CVE-2026-151781\nGHSA-rp32-wj4f-h82c\n",
   "assigner": "JetBrains",
-  "epss": 0.0,
+  "epss": 0.15,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

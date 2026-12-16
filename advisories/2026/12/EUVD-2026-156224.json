@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/414eb840-f603-4b4a-a920-d71b06b534ec?source=cve\nhttps://plugins.trac.wordpress.org/browser/appointment-hour-booking/tags/1.6.16/cp-main-class.inc.php#L5523\nhttps://plugins.trac.wordpress.org/browser/appointment-hour-booking/tags/1.6.16/cp-main-class.inc.php#L5528\nhttps://plugins.trac.wordpress.org/browser/appointment-hour-booking/tags/1.6.16/cp-main-class.inc.php#L1941\nhttps://plugins.trac.wordpress.org/browser/appointment-hour-booking/tags/1.6.16/cp-main-class.inc.php#L5522\nhttps://plugins.trac.wordpress.org/browser/appointment-hour-booking/tags/1.6.16/cp-admin-int-message-list.inc.php#L235\nhttps://plugins.trac.wordpress.org/log/appointment-hour-booking/\nhttps://plugins.trac.wordpress.org/changeset/3862802/appointment-hour-booking/trunk/cp-main-class.inc.php\n",
   "aliases": "CVE-2026-150450\nGHSA-x5xx-27qr-vffh\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "492150dd-68b3-3d6d-a109-9aa33803919a",

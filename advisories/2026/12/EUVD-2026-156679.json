@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N",
   "references": "https://github.com/NeptuneHub/AudioMuse-AI/security/advisories/GHSA-fhmm-37vm-29wp\nhttps://github.com/NeptuneHub/AudioMuse-AI/commit/9d96d2c9cf79b4592606e555cb4754dccfaaba46\nhttps://github.com/NeptuneHub/AudioMuse-AI/releases/tag/v3.8.1\nhttps://github.com/NeptuneHub/AudioMuse-AI/blob/v3.8.0/tasks/ai/api.py#L119-L145\nhttps://github.com/NeptuneHub/AudioMuse-AI/blob/v3.8.0/app_chat.py#L562-L570\nhttps://www.vulncheck.com/advisories/audiomuse-ai-3.7.0-before-3.8.1-ssrf-via-ollama-server-url-in-chat-playlist-api\n",
-  "aliases": "CVE-2026-152623\n",
+  "aliases": "CVE-2026-152623\nGHSA-m6xp-3c58-9hgq\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

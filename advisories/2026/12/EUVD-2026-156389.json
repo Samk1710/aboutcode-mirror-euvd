@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457482\nhttps://vuldb.com/vuln/457482/cti\nhttps://vuldb.com/cve/CVE-2026-151619\nhttps://vuldb.com/submit/1126290\nhttps://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_cfg_op.ccp_Read-Only_User_Configuration_Download_Restore.md\nhttps://www.dlink.com/\n",
   "aliases": "GHSA-7345-836f-3ff7\nCVE-2026-151619\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.82,
   "enisaIdProduct": [
     {
       "id": "0b779df8-c216-356f-988d-051e1028093d",

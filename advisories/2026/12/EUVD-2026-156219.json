@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2b4b10af-7172-4020-a04f-261338d71ec3?source=cve\nhttps://themeforest.net/item/elessi-woocommerce-ajax-wordpress-theme/20968615\n",
   "aliases": "CVE-2026-137353\nGHSA-6rv5-38hx-2pjx\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.3,
   "enisaIdProduct": [
     {
       "id": "74c3e640-93d7-3649-9517-3b6be4b36b30",

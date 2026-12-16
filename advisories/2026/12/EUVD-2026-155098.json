@@ -10,7 +10,7 @@
   "references": "https://docs.azul.com/payara/release-notes/release-notes-7.7.0.html\nhttps://docs.azul.com/payara-community/release-notes/release-notes-7.2026.12.html\nhttps://docs.azul.com/payara/version/6/release-notes/release-notes-6.45.0.html\nhttps://docs.azul.com/payara/version/5/release-notes/release-notes-5.94.0.html\nhttps://docs.azul.com/payara/version/4/release-notes/release-notes-4.1.2.191.62.html\n",
   "aliases": "CVE-2026-121002\nGHSA-8hcm-qhvx-ccpw\n",
   "assigner": "Payara",
-  "epss": 0.0,
+  "epss": 0.51,
   "enisaIdProduct": [
     {
       "id": "1b78cdff-88d7-3326-8048-5330b486b857",

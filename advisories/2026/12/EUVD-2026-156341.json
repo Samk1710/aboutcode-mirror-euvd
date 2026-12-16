@@ -10,7 +10,7 @@
   "references": "https://github.com/eclipse-ee4j/mojarra/commit/bd203ce117876e3552cd89d0db94a60c605e20e5\nhttps://github.com/eclipse-ee4j/mojarra/commit/014dc642675ac243da6628b4fe7a699ca6184e08\nhttps://github.com/eclipse-ee4j/mojarra/commit/fd0c0b7472d54c6a5457b2bb9fb370ca8d528262\nhttps://gitlab.eclipse.org/security/cve-assignment/-/work_items/731\n",
   "aliases": "CVE-2026-137662\nGHSA-vrf5-h62v-mf7h\n",
   "assigner": "eclipse",
-  "epss": 0.0,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "42eee79e-d924-3483-a3eb-720627054615",

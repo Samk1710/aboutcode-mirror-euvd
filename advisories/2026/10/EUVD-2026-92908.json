@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/413619\nhttps://vuldb.com/vuln/413619/cti\nhttps://vuldb.com/cve/CVE-2026-105484\nhttps://vuldb.com/submit/984434\nhttps://github.com/xiaobai718-ab/CVE-2026-105484\nhttps://www.totolink.net/\n",
   "aliases": "GHSA-34j5-jp28-25g9\nCVE-2026-105484\n",
   "assigner": "VulDB",
-  "epss": 3.5,
+  "epss": 3.68,
   "enisaIdProduct": [
     {
       "id": "7617786e-09d2-3dc1-8120-988dac04de7c",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e1270aa2-08e4-49c0-9236-6144304c2b46?source=cve\nhttps://plugins.trac.wordpress.org/browser/stripe-payments/tags/2.1.6/includes/shortcodes/class-shortcode-asp.php#L518\nhttps://plugins.trac.wordpress.org/browser/stripe-payments/tags/2.1.6/includes/shortcodes/class-shortcode-asp.php#L939\nhttps://plugins.trac.wordpress.org/browser/stripe-payments/tags/2.1.6/includes/class-asp-process-ipn-ng.php#L594\nhttps://plugins.trac.wordpress.org/browser/stripe-payments/tags/2.1.6/includes/class-asp-product-item.php#L614\nhttps://plugins.trac.wordpress.org/browser/stripe-payments/tags/2.1.6/includes/session-handler-class.php#L52\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3865284%40stripe-payments&new=3865284%40stripe-payments\n",
   "aliases": "CVE-2026-147713\nGHSA-7p99-m292-vm2g\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "fa2d73da-a641-32b4-890e-d1bf35ebab08",

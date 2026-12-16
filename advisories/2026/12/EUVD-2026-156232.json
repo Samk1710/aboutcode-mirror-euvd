@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/86c040cc-b5b5-486a-b99b-3d0723ed6e4e?source=cve\nhttps://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/classes/class-fields.php#L475\nhttps://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L205\nhttps://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L322\nhttps://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L437\nhttps://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.6/includes/classes/class-fields.php\n",
   "aliases": "GHSA-hf54-5xmp-8p8h\nCVE-2026-141368\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.45,
   "enisaIdProduct": [
     {
       "id": "c9a3e8d5-735c-3136-bca3-fb9e4d57ac89",

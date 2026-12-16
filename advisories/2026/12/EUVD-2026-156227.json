@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6a5813f3-4d69-46e4-87f7-98b187fdfabe?source=cve\nhttps://plugins.trac.wordpress.org/browser/custom-twitter-feeds/tags/2.7.0/inc/CTF_Parse.php#L437\nhttps://plugins.trac.wordpress.org/browser/custom-twitter-feeds/tags/2.7.0/templates/feed.php#L13\nhttps://plugins.trac.wordpress.org/browser/custom-twitter-feeds/tags/2.7.0/inc/CTF_Settings.php#L357\nhttps://plugins.trac.wordpress.org/browser/custom-twitter-feeds/tags/2.7.0/custom-twitter-feed.php#L432\nhttps://plugins.trac.wordpress.org/browser/custom-twitter-feeds/tags/2.7.0/inc/CtfFeed.php#L167\nhttps://plugins.trac.wordpress.org/changeset?reponame=&new=3665650%40custom-twitter-feeds&old=3619075%40custom-twitter-feeds\nhttps://plugins.trac.wordpress.org/changeset/3640518/custom-twitter-feeds/trunk/templates/feed.php\n",
   "aliases": "CVE-2026-16803\nGHSA-m599-2wr9-xmv8\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "e9dbb1fe-0c5a-3599-b3ba-1af72baaef71",

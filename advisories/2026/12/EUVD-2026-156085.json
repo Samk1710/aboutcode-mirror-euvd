@@ -10,7 +10,7 @@
   "references": "https://github.com/gpac/gpac/issues/4144\nhttps://github.com/gpac/gpac/commit/e2a3ecb7b3c0d58a074915e735f40b91ae196c81\nhttps://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_session.c#L3663-L3686\nhttps://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter.c#L3655-L3675\nhttps://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_session.c#L763-L769\nhttps://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-use-after-free-in-gf-filter-packet-destroy\n",
   "aliases": "GHSA-7c69-mw2g-gxrh\nCVE-2026-151975\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "eb984263-ecf1-3f3f-b8e1-5c4368b49c66",

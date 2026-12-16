@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/235be497-cbbf-4ef5-b966-17d64a032a4b?source=cve\nhttps://plugins.trac.wordpress.org/browser/real-estate-listing-realtyna-wpl/tags/5.6.0/libraries/services/sef.php#L229\nhttps://plugins.trac.wordpress.org/browser/real-estate-listing-realtyna-wpl/tags/5.6.0/libraries/html.php#L245\nhttps://plugins.trac.wordpress.org/browser/real-estate-listing-realtyna-wpl/tags/5.6.0/global.php#L1471\nhttps://plugins.trac.wordpress.org/browser/real-estate-listing-realtyna-wpl/tags/5.6.0/libraries/request.php#L71\nhttps://plugins.trac.wordpress.org/changeset/3860928/real-estate-listing-realtyna-wpl/trunk/global.php\nhttps://plugins.trac.wordpress.org/changeset/3860928/real-estate-listing-realtyna-wpl/trunk/libraries/services/sef.php\n",
   "aliases": "GHSA-h5w5-69fr-g6mh\nCVE-2026-145150\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.38,
   "enisaIdProduct": [
     {
       "id": "32425df6-f2f0-32fe-ad09-6138412f9715",

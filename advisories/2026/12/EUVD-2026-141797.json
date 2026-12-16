@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:111330\nhttps://access.redhat.com/errata/RHSA-2026:114385\nhttps://access.redhat.com/security/cve/CVE-2026-142450\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2588742\nhttps://github.com/netty/netty/security/advisories/GHSA-2p3h-phr9-jf38\n",
   "aliases": "CVE-2026-142450\n",
   "assigner": "redhat",
-  "epss": 1.19,
+  "epss": 1.21,
   "enisaIdProduct": [
     {
       "id": "6544a86d-e9eb-390f-9c48-fbce0ceee609",

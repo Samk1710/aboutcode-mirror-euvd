@@ -10,7 +10,7 @@
   "references": "https://github.com/awslabs/DefectDetectionApplication/commit/69b8cb32\nhttps://aws.amazon.com/security/security-bulletins/2026-216-aws/\nhttps://github.com/awslabs/DefectDetectionApplication/security/advisories/GHSA-c5j3-v9p6-23g2\n",
   "aliases": "CVE-2026-150290\n",
   "assigner": "AMZN",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "e9885016-1ea0-3253-8b39-75525eec0fa3",

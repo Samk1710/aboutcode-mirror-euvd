@@ -10,7 +10,7 @@
   "references": "https://help.sharegate.com/en/articles/13775949-sharegate-migrate-release-notes#h_26_11_4\nhttps://github.com/NCSC-Assess/Advisories/blob/main/advisories/2026/CVE-2026-149520/advisory.md\n",
   "aliases": "GHSA-wf36-8hcq-qfpw\nCVE-2026-149520\n",
   "assigner": "NCSC",
-  "epss": 0.0,
+  "epss": 0.1,
   "enisaIdProduct": [
     {
       "id": "519eb210-5d97-387c-b5f5-fa37dd5a658e",

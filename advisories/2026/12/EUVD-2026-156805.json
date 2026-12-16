@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://teaching.doc.ic.ac.uk/wacc_compiler/\nhttps://www.vulncheck.com/advisories/imperial-college-london-wacc-reference-compiler-unsandboxed-emulation-rce-via-compile-plain\n",
-  "aliases": "CVE-2026-112349\n",
+  "aliases": "GHSA-q3vq-cm77-xqjr\nCVE-2026-112349\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

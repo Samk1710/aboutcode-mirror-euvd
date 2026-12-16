@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-7c4v-2522-f6rj\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-world-readable-traffic-sqlite-index-exposes-credentials\n",
   "aliases": "GHSA-39rq-rjg7-hrjj\nCVE-2026-151885\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "07da3c8a-ae23-3547-94b3-1304093e437b",

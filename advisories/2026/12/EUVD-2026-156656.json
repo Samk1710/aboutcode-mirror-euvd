@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/contao/contao/security/advisories/GHSA-fj86-px8h-j53h\nhttps://github.com/contao/contao/commit/71ca95a9f9c4dda33e44ffef587b6666708edfb3\nhttps://github.com/contao/contao/commit/e97182c01f558640a81bcdbf8361a53de62dd7e9\nhttps://github.com/contao/contao/releases/tag/5.7.19\nhttps://github.com/contao/contao/releases/tag/6.0.9\nhttps://github.com/contao/contao/blob/5.7.18/core-bundle/contao/drivers/DC_Table.php#L1033-L1046\nhttps://www.vulncheck.com/advisories/contao-5.7.0-before-5.7.19-and-6.0.0-before-6.0.9-incorrect-authorization-via-page-copy\n",
-  "aliases": "CVE-2026-152642\n",
+  "aliases": "GHSA-qqv8-3vx3-c58f\nCVE-2026-152642\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

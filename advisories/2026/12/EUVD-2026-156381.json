@@ -10,7 +10,7 @@
   "references": "https://cna.erlef.org/cves/CVE-2026-150250.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-150250\nhttps://github.com/arekinath/esaml/commit/b6f3a918ac935d789f93c956548dce1ace0182c4\nhttps://github.com/dropbox/esaml/commit/b6f3a918ac935d789f93c956548dce1ace0182c4\nhttps://github.com/handnot2/esaml/commit/b6f3a918ac935d789f93c956548dce1ace0182c4\n",
   "aliases": "GHSA-xhmq-33j4-p82x\nCVE-2026-150250\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "10df61cb-4613-305f-93a3-bd50300ae1d9",

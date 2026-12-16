@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-9hqh-w9xc-xhr6\nhttps://cna.erlef.org/cves/CVE-2026-146747.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-146747\nhttps://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3\nhttps://github.com/ash-project/ash/commit/96ce8ec1002dae68355a9acba46dfe76b3629f68\n",
   "aliases": "CVE-2026-146747\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "9b137995-d29a-351d-ba1c-16491fb639fc",

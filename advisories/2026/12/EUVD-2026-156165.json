@@ -10,7 +10,7 @@
   "references": "https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md\n",
   "aliases": "CVE-2026-152084\nGHSA-p33j-v5c9-4x3q\n",
   "assigner": "mitre",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "d0a33fb6-8393-355d-b68b-fdbbf30650a4",

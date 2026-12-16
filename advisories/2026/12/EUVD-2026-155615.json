@@ -10,7 +10,7 @@
   "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
   "aliases": "CVE-2026-151790\nGHSA-c3wm-vc68-pjpm\n",
   "assigner": "JetBrains",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

@@ -10,7 +10,7 @@
   "references": "https://github.com/AllenInstitute/bmtk/issues/499\nhttps://github.com/AllenInstitute/bmtk/commit/e2ca76f7c09e4416adec430d9176addb2078a968\nhttps://github.com/AllenInstitute/bmtk/blob/v1.2.0/bmtk/simulator/core/modules/ecephys_module.py#L400-L418\nhttps://www.vulncheck.com/advisories/bmtk-through-1.2.0-code-injection-via-ecephys-units-filter-eval\n",
   "aliases": "CVE-2026-151897\nGHSA-w88f-xf3p-4hhq\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.23,
   "enisaIdProduct": [
     {
       "id": "c11716ee-f06f-3f3e-ac40-e5adf77ed2e2",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/97510125-9f9b-4433-9637-aeee8d3d089a?source=cve\nhttps://plugins.trac.wordpress.org/browser/custom-facebook-feed/tags/4.9.0/inc/CFF_Shortcode_Display.php#L660\nhttps://plugins.trac.wordpress.org/browser/custom-facebook-feed/tags/4.9.0/templates/item/shared-link.php#L33\nhttps://plugins.trac.wordpress.org/browser/custom-facebook-feed/tags/4.9.0/inc/CFF_FB_Settings.php#L59\nhttps://plugins.trac.wordpress.org/changeset?reponame=&new=3640517%40custom-facebook-feed&old=3619079%40custom-facebook-feed\nhttps://plugins.trac.wordpress.org/changeset?reponame=&new=3640514%40custom-facebook-feed%2Ftags%2F4.10.0&old=3619078%40custom-facebook-feed%2Ftags%2F4.9.0\n",
   "aliases": "GHSA-jr65-5757-xj78\nCVE-2026-17174\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "0dc1b391-0d2c-3a16-8b53-47ec1d52f447",

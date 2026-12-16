@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457469\nhttps://vuldb.com/vuln/457469/cti\nhttps://vuldb.com/cve/CVE-2026-151568\nhttps://vuldb.com/submit/1124760\nhttps://github.com/limou89/vul/blob/main/D-Link_DIR-505L_A1_HNAP1_Unauthenticated_Administrative_Actions.md\nhttps://www.dlink.com/\n",
   "aliases": "GHSA-2x6c-582f-72q6\nCVE-2026-151568\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 1.27,
   "enisaIdProduct": [
     {
       "id": "4e895f94-c692-35b5-9ee0-8f1de8be1344",

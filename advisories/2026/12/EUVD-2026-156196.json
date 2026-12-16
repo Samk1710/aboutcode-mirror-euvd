@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457418\nhttps://vuldb.com/vuln/457418/cti\nhttps://vuldb.com/cve/CVE-2026-151472\nhttps://vuldb.com/submit/1123291\nhttps://github.com/oretnom23/php-travel-agency-system/issues/14\nhttps://github.com/oretnom23/php-travel-agency-system/\n",
   "aliases": "CVE-2026-151472\nGHSA-x29h-gggw-7cf5\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.47,
   "enisaIdProduct": [
     {
       "id": "15d16b80-cc43-35e0-9a30-cb96940a2fa9",

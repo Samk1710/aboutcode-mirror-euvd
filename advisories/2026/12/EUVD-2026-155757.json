@@ -10,7 +10,7 @@
   "references": "https://support.apple.com/en-us/150141\nhttps://support.apple.com/en-us/150142\nhttps://support.apple.com/en-us/150143\nhttps://support.apple.com/en-us/150144\nhttps://support.apple.com/en-us/150145\nhttps://support.apple.com/en-us/150148\n",
   "aliases": "GHSA-gwj4-h6g6-2q5q\nCVE-2026-132436\n",
   "assigner": "apple",
-  "epss": 0.0,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "0c7d2318-0ee1-3a59-b92a-80027af1c9f6",

@@ -10,7 +10,7 @@
   "references": "https://github.com/RhetTbull/osxphotos/issues/2339\nhttps://github.com/RhetTbull/osxphotos/commit/a26af51168f7fb4c9eba50aeff7673182556536f\nhttps://github.com/RhetTbull/osxphotos/blob/v0.78.3/osxphotos/exiftool.py#L404-L426\nhttps://www.vulncheck.com/advisories/osxphotos-through-0.78.3-argument-injection-via-exiftool-file-names\n",
   "aliases": "GHSA-7p3r-7gjw-3xq9\nCVE-2026-151931\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "29538ea6-b95d-308e-86f3-d1f182c27e57",

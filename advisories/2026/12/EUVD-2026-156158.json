@@ -3,14 +3,14 @@
   "enisaUuid": "375f07d8-bc70-3e6b-8c80-34b6e544235f",
   "description": "A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. This issue affects the function sendMessage of the file packages/server/src/server/api/apple/scripts.ts of the component REST API. Such manipulation of the argument chatGuid leads to os command injection. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 1.9.10 is capable of addressing this issue. The name of the patch is 8449c25d75e7f5bd5567e5a68b22bfc83e137f7e. Upgrading the affected component is recommended.",
   "datePublished": "Dec 15, 2026, 12:45:26 AM",
-  "dateUpdated": "Dec 15, 2026, 12:45:26 AM",
+  "dateUpdated": "Dec 15, 2026, 8:19:06 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/457407\nhttps://vuldb.com/vuln/457407/cti\nhttps://vuldb.com/cve/CVE-2026-151434\nhttps://vuldb.com/submit/1123091\nhttps://github.com/BlueBubblesApp/bluebubbles-server/issues/860\nhttps://github.com/BlueBubblesApp/bluebubbles-server/commit/8449c25d75e7f5bd5567e5a68b22bfc83e137f7e\nhttps://github.com/BlueBubblesApp/bluebubbles-server/releases/tag/v1.9.10\nhttps://github.com/BlueBubblesApp/bluebubbles-server/\n",
   "aliases": "GHSA-w9h2-cf8q-5qr7\nCVE-2026-151434\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 1.86,
   "enisaIdProduct": [
     {
       "id": "034aebeb-8443-3edd-b1e8-1eaa48c50969",

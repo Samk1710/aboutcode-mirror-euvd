@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/directorist/\nhttps://plugins.trac.wordpress.org/browser/directorist/tags/8.7.3/includes/rest-api/filter-functions.php#L22\nhttps://plugins.trac.wordpress.org/browser/directorist/tags/8.7.3/includes/rest-api/Version1/class-users-controller.php#L144\n",
   "aliases": "CVE-2026-152134\nGHSA-gfvc-8ggw-rg6j\n",
   "assigner": "CIRCL",
-  "epss": 0.0,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "c8bdbef3-e935-353c-905b-67826bacd2f9",

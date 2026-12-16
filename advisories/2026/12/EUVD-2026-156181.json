@@ -3,14 +3,14 @@
   "enisaUuid": "d7bab956-61ca-32d8-94bb-0e4bd08c1f9b",
   "description": "A vulnerability was detected in rhysmorgan134 react-carplay up to 4.0.5. Affected by this vulnerability is the function saveSettings of the file src/main/Socket.ts of the component Main Process Socket.IO Service. Performing a manipulation results in missing authentication. The attack may be initiated remotely. The exploit is now public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
   "datePublished": "Dec 15, 2026, 2:30:20 AM",
-  "dateUpdated": "Dec 15, 2026, 2:30:20 AM",
+  "dateUpdated": "Dec 15, 2026, 9:40:46 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/457414\nhttps://vuldb.com/vuln/457414/cti\nhttps://vuldb.com/cve/CVE-2026-151463\nhttps://vuldb.com/submit/1123099\nhttps://github.com/rhysmorgan134/react-carplay/issues/110\nhttps://github.com/rhysmorgan134/react-carplay/\n",
   "aliases": "GHSA-43c8-9x34-f4j9\nCVE-2026-151463\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.69,
   "enisaIdProduct": [
     {
       "id": "1ead78f7-8c6b-31c2-ab3b-8ae9e5cb7408",

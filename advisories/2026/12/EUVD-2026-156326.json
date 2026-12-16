@@ -10,7 +10,7 @@
   "references": "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-r2xf-cq29-rx4m\nhttps://github.com/xwiki/xwiki-platform/commit/afde76cf496d76338019264e601a87bd52fcebc1\nhttps://jira.xwiki.org/browse/XWIKI-24364\n",
   "aliases": "CVE-2026-152155\n",
   "assigner": "XWiki",
-  "epss": 0.0,
+  "epss": 0.62,
   "enisaIdProduct": [
     {
       "id": "33115383-336d-300e-a019-62c1a9b860ad",

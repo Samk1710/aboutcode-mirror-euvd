@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/e2pdf/vulnerability/wordpress-e2pdf-plugin-2-02-00-content-injection-vulnerability?_s_id=cve\n",
   "aliases": "GHSA-7gj7-2p8p-8jg3\nCVE-2026-150575\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "4d09aab0-416a-3f84-8ae4-85ae34b2cbf3",

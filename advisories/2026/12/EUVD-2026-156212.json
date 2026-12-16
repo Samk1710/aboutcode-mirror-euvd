@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-59wq-hgrm-hw43\nhttps://cna.erlef.org/cves/CVE-2026-140442.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-140442\nhttps://github.com/ash-project/ash/commit/45e6b4ec7b2dc076afe614aa7aef7e1f15b5e335\nhttps://github.com/ash-project/ash/commit/ad9bbf4669ab70c75245374cfbe2ba1931f356d5\n",
   "aliases": "CVE-2026-140442\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.17,
   "enisaIdProduct": [
     {
       "id": "4356599a-e90f-3b16-963b-2c7315734592",

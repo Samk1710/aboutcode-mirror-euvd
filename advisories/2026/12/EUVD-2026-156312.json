@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f4fd8613-d24e-4d45-9d4c-a802b4c7a8ca?source=cve\nhttps://plugins.trac.wordpress.org/browser/educavo/trunk/learnpress/archive-course.php#L119\n",
   "aliases": "CVE-2026-12563\nGHSA-m7vg-p79x-q7xf\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "ed45e435-1099-3785-9ed0-8d3607cd3450",

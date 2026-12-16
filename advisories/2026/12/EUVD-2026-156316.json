@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/directorist/\nhttps://plugins.trac.wordpress.org/browser/directorist/tags/8.7.3/includes/classes/class-tools.php#L815\n",
   "aliases": "CVE-2026-152130\nGHSA-8qvw-25vw-v698\n",
   "assigner": "CIRCL",
-  "epss": 0.0,
+  "epss": 0.87,
   "enisaIdProduct": [
     {
       "id": "5ccebc98-af9e-35af-a5ff-6597a64628c5",

@@ -10,7 +10,7 @@
   "references": "https://patchstack.com/database/wordpress/plugin/restrict-content/vulnerability/wordpress-restrict-content-plugin-4-0-8-cross-site-request-forgery-csrf-vulnerability?_s_id=cve\n",
   "aliases": "CVE-2026-150911\nGHSA-c6cc-9mhv-9xmr\n",
   "assigner": "Patchstack",
-  "epss": 0.0,
+  "epss": 0.14,
   "enisaIdProduct": [
     {
       "id": "7d15a833-9e77-3f21-aa66-0afd80ab6275",

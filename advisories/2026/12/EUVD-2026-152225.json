@@ -3,12 +3,14 @@
   "enisaUuid": "aec93c62-32a1-325f-ba4c-37897d4af98a",
   "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Webform allows Stored XSS. This issue affects Webform versions: from 0.0.0 to 6.2.13, from 6.3.0 to 6.3.2.",
   "datePublished": "Dec 9, 2026, 11:57:45 PM",
-  "dateUpdated": "Dec 9, 2026, 11:57:45 PM",
-  "baseScore": 0.0,
+  "dateUpdated": "Dec 15, 2026, 6:30:08 PM",
+  "baseScore": 5.4,
+  "baseScoreVersion": "3.1",
+  "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
   "references": "https://www.drupal.org/sa-contrib-2026-0411\n",
   "aliases": "CVE-2026-148984\nGHSA-g9gv-j3fr-q779\n",
   "assigner": "drupal",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "168575b6-1914-322f-ace4-2af582c8c4a5",

@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b9beb000-b9fc-4ee4-9cfc-ab72b779a9b2?source=cve\nhttps://drive.google.com/file/d/1aZ4ypYmAv1UQCs8-SJnzoiWIf9G0WdnS/view?usp=sharing\nhttps://themeforest.net/item/roneous-creative-multipurpose-wordpress-theme/16202433\n",
   "aliases": "GHSA-m4jg-fw86-v7vq\nCVE-2025-12179\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.94,
   "enisaIdProduct": [
     {
       "id": "10ac5de3-06dc-3d56-9626-cccba9f72260",

@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457471\nhttps://vuldb.com/vuln/457471/cti\nhttps://vuldb.com/cve/CVE-2026-151570\nhttps://vuldb.com/submit/1124763\nhttps://github.com/limou89/vul/blob/main/Linksys_WRT320N_tmUnblock.cgi_Authentication_Bypass.md\nhttps://www.linksys.com/\n",
   "aliases": "GHSA-ffmj-j939-m5gv\nCVE-2026-151570\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 1.2,
   "enisaIdProduct": [
     {
       "id": "a0ea5fff-6cf7-3bf7-a139-08481d857ba5",

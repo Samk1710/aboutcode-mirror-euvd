@@ -10,7 +10,7 @@
   "references": "https://github.com/ash-project/ash/security/advisories/GHSA-845f-ww94-j6c2\nhttps://cna.erlef.org/cves/CVE-2026-149518.html\nhttps://osv.dev/vulnerability/EEF-CVE-2026-149518\nhttps://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3\nhttps://github.com/ash-project/ash/commit/401102eebc5e03c1f151a996ae2dbf5abb37d5d4\n",
   "aliases": "CVE-2026-149518\n",
   "assigner": "EEF",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "00c69518-4606-37c1-b3a7-be002622fb33",

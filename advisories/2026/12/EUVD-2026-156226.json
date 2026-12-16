@@ -10,7 +10,7 @@
   "references": "https://www.wordfence.com/threat-intel/vulnerabilities/id/68819a4a-d889-4eb1-9e0e-ae0e89fa469b?source=cve\nhttps://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.4/addons/media/ma-advanced-image/ma-advanced-image.php#L1789\nhttps://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.4/inc/classes/base/master-widget.php#L274\nhttps://plugins.trac.wordpress.org/changeset?reponame=&old=3861653%40master-addons&new=3861653%40master-addons\n",
   "aliases": "GHSA-6rwv-mw87-2jp3\nCVE-2026-149591\n",
   "assigner": "Wordfence",
-  "epss": 0.0,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "66cacad1-b469-3034-a2d8-63840695fbfe",

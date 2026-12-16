@@ -10,7 +10,7 @@
   "references": "https://support.apple.com/en-us/149521\n",
   "aliases": "GHSA-668j-fm97-grmx\nCVE-2026-112448\n",
   "assigner": "apple",
-  "epss": 0.0,
+  "epss": 0.18,
   "enisaIdProduct": [
     {
       "id": "1f2d2f8b-b597-3b89-a95c-09504fdfad63",

@@ -10,7 +10,7 @@
   "references": "https://support.sharefile.com/s/article/Security-vulnerability-fix-for-ShareFile-Storage-Zones-Controller-5-x-and-6-x-November-2026\n",
   "aliases": "CVE-2026-130607\nGHSA-25fq-c7hr-jpf2\n",
   "assigner": "ProgressSoftware",
-  "epss": 0.0,
+  "epss": 0.94,
   "enisaIdProduct": [
     {
       "id": "36cbcef2-2e57-3fc0-bed4-211a7e83c888",

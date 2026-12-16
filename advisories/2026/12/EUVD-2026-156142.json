@@ -10,7 +10,7 @@
   "references": "https://vuldb.com/vuln/457402\nhttps://vuldb.com/vuln/457402/cti\nhttps://vuldb.com/cve/CVE-2026-151412\nhttps://vuldb.com/submit/1123025\nhttps://github.com/Yxuan18/vul/blob/main/2026/weison-yii2cms-indexcontroller-stale-acl/README.md\n",
   "aliases": "GHSA-9j4p-h7p3-c35r\nCVE-2026-151412\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "1c5e0f33-100e-39f5-b7cf-3a9b24aee319",

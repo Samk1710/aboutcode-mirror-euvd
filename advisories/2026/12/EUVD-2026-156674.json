@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/0xERR0R/blocky/security/advisories/GHSA-x89x-9x44-rqv9\nhttps://github.com/0xERR0R/blocky/commit/bd98e738947ba8392ce571f0e5244a02fa7f72c8\nhttps://github.com/0xERR0R/blocky/releases/tag/v0.38.0\nhttps://github.com/0xERR0R/blocky/blob/v0.37.0/util/http.go#L140-L172\nhttps://www.vulncheck.com/advisories/blocky-before-0.38.0-client-ip-spoofing-via-x-forwarded-for-header\n",
-  "aliases": "CVE-2026-152626\n",
+  "aliases": "GHSA-fx2g-crv2-25xf\nCVE-2026-152626\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

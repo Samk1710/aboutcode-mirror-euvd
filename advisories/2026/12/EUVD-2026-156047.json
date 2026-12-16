@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-67c6-gwmg-5crq\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-improper-authorization-via-chat-bridge-approval-callbacks\n",
   "aliases": "GHSA-gvh3-jc5p-w5x4\nCVE-2026-151912\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "53084102-f70a-3202-b029-05aa72b61ed4",

@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-3gwj-65c8-f7f3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-tool-approval-gate-bypass-via-ungated-default-tools\n",
   "aliases": "GHSA-5g64-gp48-473g\nCVE-2026-151926\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "5c846295-0f07-34b3-9d6c-75310d71fa43",

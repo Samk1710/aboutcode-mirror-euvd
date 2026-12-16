@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:104700\nhttps://access.redhat.com/errata/RHSA-2026:113988\nhttps://access.redhat.com/security/cve/CVE-2026-80186\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2524132\nhttps://github.com/bluez/bluez/security/advisories/GHSA-68h6-5qgp-3975\n",
   "aliases": "CVE-2026-80186\nGHSA-f784-6479-v89p\n",
   "assigner": "redhat",
-  "epss": 0.64,
+  "epss": 0.8,
   "enisaIdProduct": [
     {
       "id": "45791848-7aa9-36b1-8ceb-cefcd34214b1",

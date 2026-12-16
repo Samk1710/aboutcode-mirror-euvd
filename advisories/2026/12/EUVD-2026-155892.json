@@ -10,7 +10,7 @@
   "references": "https://github.com/luben/zstd-jni/security/advisories/GHSA-6mmm-m5x8-3f7x\nhttps://github.com/luben/zstd-jni/security/advisories/GHSA-gr85-4c6v-vhc8\nhttps://github.com/luben/zstd-jni/security/advisories/GHSA-pr6c-c2f2-pxrx\nhttps://github.com/luben/zstd-jni/security/advisories/GHSA-v978-3rf5-3qqw\nhttps://github.com/luben/zstd-jni/commit/c7904ee5b7c14e3eea84e097c41b9de1f68ac8ab\nhttps://github.com/luben/zstd-jni/releases/tag/v1.6.0-2\nhttps://github.com/luben/zstd-jni/blob/v1.6.0-1/src/main/java/com/github/luben/zstd/ZstdCompressCtx.java#L308-L331\nhttps://github.com/luben/zstd-jni/blob/v1.6.0-1/src/main/java/com/github/luben/zstd/ZstdCompressCtx.java#L424-L444\nhttps://github.com/luben/zstd-jni/blob/v1.6.0-1/src/main/java/com/github/luben/zstd/ZstdDecompressCtx.java#L92-L112\nhttps://github.com/luben/zstd-jni/blob/v1.6.0-1/src/main/java/com/github/luben/zstd/AutoCloseBase.java#L27-L56\nhttps://www.vulncheck.com/advisories/zstd-jni-before-1.6.0-2-use-after-free-via-concurrent-zstdcompressctx-operations\n",
   "aliases": "CVE-2026-150713\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "8990e0eb-81ce-33fa-bbdd-4e1348df6eac",

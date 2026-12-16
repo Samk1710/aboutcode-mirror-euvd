@@ -10,7 +10,7 @@
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-hqrc-f9r3-vvh9\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-docker-sandbox-egress-proxy-missing-never-list-ssrf\n",
   "aliases": "CVE-2026-151886\nGHSA-jq9j-h5r7-42wp\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.31,
   "enisaIdProduct": [
     {
       "id": "3e384b10-8988-38f9-9135-47eeddd4a3df",

@@ -10,7 +10,7 @@
   "references": "https://www.jetbrains.com/privacy-security/issues-fixed/\n",
   "aliases": "GHSA-w4wr-r6rf-v6g9\nCVE-2026-151789\n",
   "assigner": "JetBrains",
-  "epss": 0.0,
+  "epss": 0.42,
   "enisaIdProduct": [
     {
       "id": "e7475681-36bd-3bd0-8cf4-e1c72231b0e9",

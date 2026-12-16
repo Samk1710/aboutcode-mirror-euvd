@@ -10,7 +10,7 @@
   "references": "https://wordpress.org/plugins/directorist/\nhttps://plugins.trac.wordpress.org/browser/directorist/tags/8.7.3/includes/rest-api/Version1/class-orders-controller.php\n",
   "aliases": "GHSA-fp29-2493-ch42\nCVE-2026-152132\n",
   "assigner": "CIRCL",
-  "epss": 0.0,
+  "epss": 0.35,
   "enisaIdProduct": [
     {
       "id": "c2a26d9b-103f-3d49-80a8-4876235ff38f",
