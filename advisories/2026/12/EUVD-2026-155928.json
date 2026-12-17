@@ -1,14 +1,16 @@
 {
   "id": "EUVD-2026-155928",
   "enisaUuid": "2945733a-6110-380e-8838-0175c7cdcf23",
-  "description": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination.",
+  "description": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination.",
   "datePublished": "Dec 14, 2026, 9:21:54 PM",
-  "dateUpdated": "Dec 14, 2026, 9:21:54 PM",
-  "baseScore": 0.0,
+  "dateUpdated": "Dec 16, 2026, 11:57:03 PM",
+  "baseScore": 5.5,
+  "baseScoreVersion": "3.1",
+  "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
   "references": "https://support.apple.com/en-us/150141\nhttps://support.apple.com/en-us/150142\nhttps://support.apple.com/en-us/150143\nhttps://support.apple.com/en-us/150144\nhttps://support.apple.com/en-us/150145\nhttps://support.apple.com/en-us/150146\nhttps://support.apple.com/en-us/150148\nhttps://support.apple.com/en-us/150186\n",
   "aliases": "CVE-2026-132485\nGHSA-qh9h-jmq6-3wf3\n",
   "assigner": "apple",
-  "epss": 0.0,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "134c30ef-d688-3907-8595-73d7a8d12a1a",
@@ -29,6 +31,16 @@
         }
       },
       "product_version": "0 <27.3"
+    },
+    {
+      "id": "73a66f75-9b2d-3289-8126-243488f2e684",
+      "product": {
+        "name": "iPadOS",
+        "vendor": {
+          "name": "Apple"
+        }
+      },
+      "product_version": "0 <26.7.4"
     },
     {
       "id": "8aa185c0-dbec-3b6e-85c3-5c62e384c95a",
@@ -69,16 +81,6 @@
         }
       },
       "product_version": "0 <27.3"
-    },
-    {
-      "id": "f515f913-52a8-3ccd-9a65-0939269e8941",
-      "product": {
-        "name": "iOS and iPadOS",
-        "vendor": {
-          "name": "Apple"
-        }
-      },
-      "product_version": "0 <26.7.4"
     },
     {
       "id": "f888e6db-28d6-3458-973d-053211f8225b",
