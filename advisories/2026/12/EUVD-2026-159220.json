@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/remix-run/remix/security/advisories/GHSA-2q5r-7ggr-9fwf\nhttps://github.com/remix-run/remix/commit/594392f9d39632b43aef74c4a850606dc2b730aa\nhttps://github.com/remix-run/remix/releases/tag/data-table%401.1.0\nhttps://github.com/remix-run/remix/blob/data-table%401.0.0/packages/data-table/src/lib/sql.ts#L26-L68\nhttps://www.vulncheck.com/advisories/remix-run-data-table-before-1.1.0-sql-injection-via-sql-tagged-template\n",
-  "aliases": "CVE-2026-154719\n",
+  "aliases": "CVE-2026-154719\nGHSA-mq2h-gppf-hx62\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

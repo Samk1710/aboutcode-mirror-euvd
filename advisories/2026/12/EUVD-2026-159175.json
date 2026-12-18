@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24470\nhttps://github.com/FFmpeg/FFmpeg/commit/6cf8bfb57dece3f932d5275be8e810de6042838b\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/rtpenc_latm.c#L42-L57\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavformat/rtpenc.c#L160-L164\nhttps://www.vulncheck.com/advisories/ffmpeg-before-5.1.11-6.1.7-7.1.6-8.0.4-8.1.4-and-9.0.3-heap-overflow-via-ff-rtp-send-latm\n",
-  "aliases": "CVE-2026-154764\n",
+  "aliases": "CVE-2026-154764\nGHSA-3qgq-gv6v-f3r3\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

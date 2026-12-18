@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/dotnetcore/BootstrapBlazor/issues/9007\nhttps://github.com/dotnetcore/BootstrapBlazor/commit/f4743dbea3028494cb4f5dfa7c36d9919c3559dd\nhttps://github.com/dotnetcore/BootstrapBlazor/releases/tag/v11.2.3\nhttps://github.com/dotnetcore/BootstrapBlazor/blob/v11.2.0/src/BootstrapBlazor/Components/Button/LinkButton.cs#L95-L108\nhttps://www.vulncheck.com/advisories/bootstrapblazor-before-11.2.3-xss-via-linkbutton-text-and-icon\n",
-  "aliases": "CVE-2026-154732\n",
+  "aliases": "CVE-2026-154732\nGHSA-jx44-q888-8469\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

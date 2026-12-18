@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/krcb197/PeakRDL-python/security/advisories/GHSA-ppw6-g54f-vfwm\nhttps://github.com/krcb197/PeakRDL-python/commit/b232ea903cd2040fe4223e2de611af1c286b6b52\nhttps://github.com/krcb197/PeakRDL-python/releases/tag/4.0.1\nhttps://github.com/krcb197/PeakRDL-python/blob/4.0.0/src/peakrdl_python/templates/field_enums.py.jinja#L34\nhttps://www.vulncheck.com/advisories/peakrdl-python-2.0.0-before-4.0.1-code-injection-via-multi-line-enum-desc\n",
-  "aliases": "CVE-2026-154723\n",
+  "aliases": "CVE-2026-154723\nGHSA-4xcp-qgr4-3q77\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

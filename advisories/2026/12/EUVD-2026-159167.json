@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X",
   "references": "https://vuldb.com/vuln/459862\nhttps://vuldb.com/vuln/459862/cti\nhttps://vuldb.com/cve/CVE-2026-154420\nhttps://vuldb.com/submit/1131164\nhttps://github.com/langgenius/dify/pull/47608\nhttps://github.com/langgenius/dify/\n",
-  "aliases": "CVE-2026-154420\n",
+  "aliases": "CVE-2026-154420\nGHSA-whwh-ph8w-g6m4\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

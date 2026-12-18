@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
   "references": "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/24510\nhttps://github.com/FFmpeg/FFmpeg/commit/b8b8d4393548b9bd1cbbced220131b81e268a821\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/h274.c#L916-L927\nhttps://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/vvc/dec.c#L1107-L1114\nhttps://www.vulncheck.com/advisories/ffmpeg-before-8.0.4-8.1.4-and-9.0.3-use-after-free-via-ff-h274-hash-freep\n",
-  "aliases": "CVE-2026-154768\n",
+  "aliases": "GHSA-g37q-g6xc-v77q\nCVE-2026-154768\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

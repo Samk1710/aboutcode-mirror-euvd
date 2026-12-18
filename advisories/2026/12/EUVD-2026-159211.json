@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/bvdr/familywell/security/advisories/GHSA-f28p-pgph-9jx4\nhttps://github.com/bvdr/familywell/commit/58caa3a408d000e82ec46152d938e799d257b9dc\nhttps://github.com/bvdr/familywell/releases/tag/v1.3.1\nhttps://github.com/bvdr/familywell/blob/v1.3.0/modules/projects/ProjectsController.php#L505-L518\nhttps://github.com/bvdr/familywell/blob/v1.3.0/modules/projects/ProjectsController.php#L433-L446\nhttps://www.vulncheck.com/advisories/familywell-before-1.3.1-authorization-bypass-via-project-linknote-and-linklist\n",
-  "aliases": "CVE-2026-154728\n",
+  "aliases": "GHSA-r2p6-m4jp-69rf\nCVE-2026-154728\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [
