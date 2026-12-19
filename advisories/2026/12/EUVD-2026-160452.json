@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 18, 2026, 12:01:53 AM",
   "baseScore": 0.0,
   "references": "https://github.com/abw/Template2/commit/7d83b3282ba84a5091c7d8e55c8c7c2d30dde55a.patch\nhttps://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes\n",
-  "aliases": "CVE-2026-155042\n",
+  "aliases": "CVE-2026-155042\nGHSA-2f49-wmcg-f4gj\n",
   "assigner": "CPANSec",
   "epss": 0.0,
   "enisaIdProduct": [],

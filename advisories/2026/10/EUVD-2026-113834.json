@@ -3,24 +3,34 @@
   "enisaUuid": "f5e5998b-641e-395c-9e01-c151af9855db",
   "description": "SQLite command-line shell through 3.54.1 contains a command injection vulnerability in the .recover command that emits attacker-planted dot-commands stored in sqlite_schema.sql values verbatim. Attackers can craft a database whose schema holds a valid CREATE statement followed by a .shell or .system line, executing OS commands when victims pipe .recover output into sqlite3.",
   "datePublished": "Oct 30, 2026, 11:31:15 AM",
-  "dateUpdated": "Oct 30, 2026, 4:19:09 PM",
+  "dateUpdated": "Dec 18, 2026, 11:40:09 PM",
   "baseScore": 8.5,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/sqlite/sqlite/blob/version-3.54.1/ext/recover/sqlite3recover.c#L1221-L1223\nhttps://github.com/sqlite/sqlite/blob/version-3.54.1/src/shell.c.in#L7877-L7891\nhttps://abraxaslabs.tech/research/sqlite-cli-recover\nhttps://github.com/sqlite/sqlite\nhttps://www.vulncheck.com/advisories/sqlite-cli-through-3.54.1-command-injection-via-recover-output\n",
   "aliases": "GHSA-2h5x-4qp8-353h\nCVE-2026-119586\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 1.58,
   "enisaIdProduct": [
     {
-      "id": "a3a8cf75-6262-3bd2-9d8c-1b0e5e28526a",
+      "id": "4aa14309-6244-3ae5-b700-5cfff7ec6e80",
       "product": {
         "name": "SQLite",
         "vendor": {
           "name": "SQLite"
         }
       },
-      "product_version": "0 \u22643.54.1"
+      "product_version": "3.53.1 \u22643.54.1"
+    },
+    {
+      "id": "783ff8f3-02fc-39b1-be69-72a236506b56",
+      "product": {
+        "name": "SQLite",
+        "vendor": {
+          "name": "SQLite"
+        }
+      },
+      "product_version": "3.29.0 <3.40.0"
     }
   ],
   "enisaIdVendor": [

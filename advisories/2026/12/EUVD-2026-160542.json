@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 18, 2026, 1:35:08 AM",
   "baseScore": 0.0,
   "references": "https://issues.chromium.org/issues/598308171\n",
-  "aliases": "CVE-2026-155412\n",
+  "aliases": "CVE-2026-155412\nGHSA-ph6m-6h35-7w33\n",
   "assigner": "Chrome",
   "epss": 0.0,
   "enisaIdProduct": [
