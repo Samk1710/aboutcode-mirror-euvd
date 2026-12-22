@@ -3,7 +3,7 @@
   "enisaUuid": "cf290243-3ed5-3e25-9f0c-45b74dc60e5a",
   "description": "A race condition flaw was found in sssd where the GPO policy is not consistently applied for authenticated users. This may lead to improper authorization issues, granting or denying access to resources inappropriately.",
   "datePublished": "Apr 18, 2024, 7:06:44 PM",
-  "dateUpdated": "Nov 7, 2026, 11:32:43 AM",
+  "dateUpdated": "Dec 21, 2026, 11:17:21 PM",
   "baseScore": 7.1,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",

@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 21, 2026, 12:11:22 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/RJBS/Cache-Cache-2.00/changes\n",
-  "aliases": "CVE-2026-151779\n",
+  "aliases": "GHSA-gq8x-37xv-8f42\nCVE-2026-151779\n",
   "assigner": "CPANSec",
   "epss": 0.0,
   "enisaIdProduct": [],

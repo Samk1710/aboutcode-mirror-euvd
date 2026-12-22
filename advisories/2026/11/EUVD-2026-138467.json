@@ -3,7 +3,7 @@
   "enisaUuid": "5a1d2174-c4c4-3559-ad5c-0af99b7dc70e",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/packet: check TX_RING fragments before memory accounting\n\ntpacket_fill_skb() adds the full non-linear payload length to\nskb->truesize and sk_wmem_alloc before checking MAX_SKB_FRAGS. With\nPACKET_VNET_HDR, userspace can submit a ring-sized frame even when it\ngreatly exceeds the device MTU.\n\nA near-INT_MAX frame can saturate sk_wmem_alloc before the fragment\nloop rejects it. A subsequent refcount_add(0x40000001) can temporarily\nturn REFCOUNT_SATURATED into 1. A concurrent TX completion can then\ndrop that apparent last reference and free the still-live packet\nsocket before refcount_warn_saturate() restores the counter.\n\nCheck that the remaining payload fits in MAX_SKB_FRAGS pages before\naccounting it. Include the initial page offset in the calculation,\nand move the existing -EFAULT handling out of the fragment loop.\nThis preserves the accepted packet sizes and error code while\npreventing an invalid frame from injecting an oversized byte charge.\n\n[edumazet: use net_warn_ratelimited() instead of pr_err(), add a Fixes: tag]",
   "datePublished": "Nov 30, 2026, 1:17:29 PM",
-  "dateUpdated": "Dec 1, 2026, 5:43:40 AM",
+  "dateUpdated": "Dec 21, 2026, 8:59:30 AM",
   "baseScore": 7.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -83,16 +83,6 @@
       "product_version": "patch: 7.3.4"
     },
     {
-      "id": "4c6cf39c-d3e8-3a91-ab1b-9f702a283876",
-      "product": {
-        "name": "Linux",
-        "vendor": {
-          "name": "Linux"
-        }
-      },
-      "product_version": "patch: 7.4-rc1"
-    },
-    {
       "id": "54dab75f-3d9d-36cc-96eb-6e5c0f1e2b31",
       "product": {
         "name": "Linux",
@@ -141,6 +131,16 @@
         }
       },
       "product_version": "patch: 6.1.193"
+    },
+    {
+      "id": "7c96d5a8-25fd-3934-956d-f82c6880ccb4",
+      "product": {
+        "name": "Linux",
+        "vendor": {
+          "name": "Linux"
+        }
+      },
+      "product_version": "patch: 7.4"
     },
     {
       "id": "80ff12ea-854f-3a86-bdaa-0f1bda92a38c",

@@ -3,7 +3,7 @@
   "enisaUuid": "d050c4b0-efc8-3d6e-8add-e7ac87cbccab",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: line6: Reject capture buffers smaller than two packets\n\nline6_capture_copy() splits the copy into the ALSA ring buffer once at\nthe buffer end and wraps pos_done once, which is only correct when one\npacket holds at most buffer_size frames. The packet size comes from the\ndevice's endpoint, and the per-device hw structs allow 64-byte periods\nwith periods_min 1, so a packet can be larger than the whole buffer.\naudio_in_callback() logs an oversized packet and then copies it anyway.\n\nThe packet size is known at probe time, so constrain\nSNDRV_PCM_HW_PARAM_BUFFER_BYTES in snd_line6_capture_open() to at least\ntwice the larger of the two endpoints' packet sizes. Two rather than\none, because pos_done advances by the packet and wraps once, so a buffer\nof exactly one packet leaves the position unchanged after every packet.\nhw_params then rejects a buffer that cannot hold two packets, and the\nsingle wrap is valid for every configuration that gets through. Keep a\nguard in line6_capture_copy() that drops an oversized packet with a\nratelimited error, for the case that should no longer be reachable.\n\nReproduced on 7.3-rc7 with a USB/IP device presenting the GuitarPort\ninterface layout and 1024-byte packets into a 128-byte buffer: ALSA\nlogged \"invalid position: pos = 224, buffer size = 32\" and the driver\nlogged \"driver bug: len\" on every following packet. With this patch a\n1024-byte buffer is refused at hw_params, and a 2048-byte buffer streams\nfor 30 s with no report and with the position moving inside the buffer.",
   "datePublished": "Nov 20, 2026, 5:49:34 AM",
-  "dateUpdated": "Nov 23, 2026, 8:05:06 AM",
+  "dateUpdated": "Dec 21, 2026, 8:55:42 AM",
   "baseScore": 7.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -63,14 +63,14 @@
       "product_version": "705ececd1c60d0f5d6ef2a719008847883516970 <78cf1c93eaa13f1cd4ebdfdcc3a410f63590c539"
     },
     {
-      "id": "21ef2250-1062-35e2-9116-1f763c4f13d7",
+      "id": "29772aca-ba87-373e-9494-4f63abfc2ae2",
       "product": {
         "name": "Linux",
         "vendor": {
           "name": "Linux"
         }
       },
-      "product_version": "patch: 7.4-rc2"
+      "product_version": "patch: 7.4"
     },
     {
       "id": "327b171d-9928-3e96-ab3e-290da4444d56",

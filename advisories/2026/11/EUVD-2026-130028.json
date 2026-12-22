@@ -3,7 +3,7 @@
   "enisaUuid": "01069f10-1d81-3e5f-846d-3ea1fcc8a771",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nNFSD: copy SETXATTR data from all XDR buffer segments\n\nnfsd4_vbuf_from_vector() manually copies the head followed by whole\npages starting at offset zero. This assumes that all remaining data\nstarts at the beginning of the page array and that no data is stored\nin the tail.\n\nHowever, nfsd4_decode_setxattr() passes an xdr_buf returned by\nxdr_stream_subsegment(). Such a sub-buffer can have a nonzero\npage_base and can span its page and tail segments. Ignoring that\nlayout can copy the wrong bytes into the value passed to\nvfs_setxattr().\n\nUse read_bytes_from_xdr_buf(), which observes the complete xdr_buf\nlayout.",
   "datePublished": "Nov 19, 2026, 2:23:06 PM",
-  "dateUpdated": "Nov 23, 2026, 8:02:02 AM",
+  "dateUpdated": "Dec 21, 2026, 8:51:47 AM",
   "baseScore": 9.4,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H",
@@ -113,6 +113,16 @@
       "product_version": "patch: 5.15.226"
     },
     {
+      "id": "a1c87900-1472-3509-a29d-788381cf14e7",
+      "product": {
+        "name": "Linux",
+        "vendor": {
+          "name": "Linux"
+        }
+      },
+      "product_version": "patch: 7.4"
+    },
+    {
       "id": "a8a2c263-c746-3b57-834b-ae5c8d73b431",
       "product": {
         "name": "Linux",
@@ -191,16 +201,6 @@
         }
       },
       "product_version": "patch: 7.3.2"
-    },
-    {
-      "id": "ecbe5045-08cb-3415-8213-3f1da0bec08b",
-      "product": {
-        "name": "Linux",
-        "vendor": {
-          "name": "Linux"
-        }
-      },
-      "product_version": "patch: 7.4-rc1"
     }
   ],
   "enisaIdVendor": [

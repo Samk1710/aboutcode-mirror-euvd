@@ -3,23 +3,13 @@
   "enisaUuid": "b04fd4cb-f45e-3463-b552-cc2c04cff366",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: dwc3: gadget: Recover from End Transfer timeout\n\nIf the End Transfer command times out, the endpoint resource is never\nreleased and every subsequent Start Transfer to the endpoint fails with\n\"No Resource\". Schedule an error recovery to reset the controller.",
   "datePublished": "Dec 3, 2026, 9:17:14 AM",
-  "dateUpdated": "Dec 6, 2026, 11:50:36 PM",
+  "dateUpdated": "Dec 21, 2026, 8:31:22 AM",
   "baseScore": 0.0,
   "references": "https://git.kernel.org/stable/c/779d1f7cb9498066dc11e616f02806a46a079f03\nhttps://git.kernel.org/stable/c/24fcc4d4c4a591952cc57399939b6b89fdb00351\nhttps://git.kernel.org/stable/c/9a682d7e8131d5546466b75048044f6135a671df\nhttps://git.kernel.org/stable/c/178318b25bc145a41ea9294e8c6b8bcdb233bb5d\nhttps://git.kernel.org/stable/c/cb77cf17a170608517b3abea8bbd103313f20858\nhttps://git.kernel.org/stable/c/61575534fb05d52d36979f38976ece74649f091a\n",
   "aliases": "GHSA-98v3-23h4-4x94\nCVE-2026-142983\n",
   "assigner": "Linux",
-  "epss": 0.17,
+  "epss": 0.21,
   "enisaIdProduct": [
-    {
-      "id": "01d37a20-4f2d-3d31-b271-84219fd1c5d6",
-      "product": {
-        "name": "Linux",
-        "vendor": {
-          "name": "Linux"
-        }
-      },
-      "product_version": "patch: 7.4-rc4"
-    },
     {
       "id": "2040ebfa-ea5c-3e4b-b3fa-2c0bb3941d6d",
       "product": {
@@ -39,6 +29,16 @@
         }
       },
       "product_version": "3.2"
+    },
+    {
+      "id": "49ac669b-fa1f-30c7-8734-4098274b8874",
+      "product": {
+        "name": "Linux",
+        "vendor": {
+          "name": "Linux"
+        }
+      },
+      "product_version": "patch: 7.4"
     },
     {
       "id": "5dfefe27-93c4-33b8-aafa-333c48223e22",

@@ -1,0 +1,34 @@
+{
+  "id": "EUVD-2026-137246",
+  "enisaUuid": "de1a85c3-e6ab-325c-b555-5b4f85b1b672",
+  "description": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+  "datePublished": "Dec 22, 2026, 12:26:04 AM",
+  "dateUpdated": "Dec 22, 2026, 12:26:05 AM",
+  "baseScore": 5.7,
+  "baseScoreVersion": "4.0",
+  "baseScoreVector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+  "references": "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9\nhttps://github.com/python-pillow/Pillow\nhttps://nvd.nist.gov/vuln/detail/CVE-2026-137940\nhttps://github.com/python-pillow/Pillow/pull/10641\nhttps://github.com/python-pillow/Pillow/commit/f1d7ae17507a9131ee5f7599dd045a6ef4d40e08\n",
+  "aliases": "GHSA-rr9w-vmjp-9cg9\nGHSA-fmhg-jj2c-g77v\nCVE-2026-137940\n",
+  "assigner": "AISLE",
+  "epss": 0.24,
+  "enisaIdProduct": [
+    {
+      "id": "e89d043c-ef4a-335a-af8f-bdcf49431c48",
+      "product": {
+        "name": "Pillow",
+        "vendor": {
+          "name": "python-pillow"
+        }
+      },
+      "product_version": "0 <13.1.0"
+    }
+  ],
+  "enisaIdVendor": [
+    {
+      "id": "d69cb298-5ce2-36f9-a92e-0d03d462e3e2",
+      "vendor": {
+        "name": "python-pillow"
+      }
+    }
+  ]
+}

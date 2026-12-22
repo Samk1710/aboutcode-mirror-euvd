@@ -3,7 +3,7 @@
   "enisaUuid": "08061faa-b2b8-3492-babd-5b7d2b55613d",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbatman-adv: tt: ignore ROAM flag of received ADD changes\n\nA received TT change (OGM diff or full table response) with the ROAM flag\nbut without DEL is handled by batadv_tt_global_add() like a ROAMING_ADV:\n\n* a newly created global entry gets BATADV_TT_CLIENT_ROAM and is\n  therefore excluded from the global CRC. The sender has it in its local\n  CRC and the receiver has to request the full table again\n* batadv_tt_global_purge_local() removes the local entry of the\n  receiver. The receiver's own client is considered as roamed to the sender\n  and frames for it are rerouted\n\nThe ROAM flag only has a meaning together with DEL. Drop it on reception to\nkeep it from populating the global table with a temporary ROAMING entry\nwhich is not part of the CRC - and therefore causing a CRC mismatch.",
   "datePublished": "Nov 20, 2026, 5:51:28 AM",
-  "dateUpdated": "Nov 23, 2026, 8:07:07 AM",
+  "dateUpdated": "Dec 21, 2026, 8:58:12 AM",
   "baseScore": 7.6,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
@@ -71,16 +71,6 @@
         }
       },
       "product_version": "3.8"
-    },
-    {
-      "id": "6cf4b143-ccfe-382b-a347-19a31f85ebf3",
-      "product": {
-        "name": "Linux",
-        "vendor": {
-          "name": "Linux"
-        }
-      },
-      "product_version": "patch: 7.4-rc2"
     },
     {
       "id": "70b4e676-65db-3d25-a0be-668a88350298",
@@ -181,6 +171,16 @@
         }
       },
       "product_version": "068ee6e204e1f48ba24ec91ce40f5ca833a57a81 <352e29de27141a3794a23550a34d67b00249056d"
+    },
+    {
+      "id": "d6f2fb13-f26b-389f-b900-bc0b8020716a",
+      "product": {
+        "name": "Linux",
+        "vendor": {
+          "name": "Linux"
+        }
+      },
+      "product_version": "patch: 7.4"
     },
     {
       "id": "ef9e8802-2c0c-38d3-8647-e5e054e7e795",

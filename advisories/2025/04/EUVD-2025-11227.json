@@ -3,14 +3,14 @@
   "enisaUuid": "2f800f9d-b75e-3f8e-917e-01028e85af0c",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nublk: make sure ubq->canceling is set when queue is frozen\n\nNow ublk driver depends on `ubq->canceling` for deciding if the request\ncan be dispatched via uring_cmd & io_uring_cmd_complete_in_task().\n\nOnce ubq->canceling is set, the uring_cmd can be done via ublk_cancel_cmd()\nand io_uring_cmd_done().\n\nSo set ubq->canceling when queue is frozen, this way makes sure that the\nflag can be observed from ublk_queue_rq() reliably, and avoids\nuse-after-free on uring_cmd.",
   "datePublished": "Apr 16, 2025, 2:12:21 PM",
-  "dateUpdated": "Aug 5, 2026, 11:56:29 AM",
+  "dateUpdated": "Dec 21, 2026, 11:29:28 PM",
   "baseScore": 7.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://git.kernel.org/stable/c/7e3497d7dacb5aee69dd9be842b778083cae0e75\nhttps://git.kernel.org/stable/c/5491400589e7572c2d2627ed6384302f7672aa1d\nhttps://git.kernel.org/stable/c/9158359015f0eda00e521e35b7bc7ebce176aebf\nhttps://git.kernel.org/stable/c/8741d0737921ec1c03cf59aebf4d01400c2b461a\n",
   "aliases": "CVE-2025-22068\nGHSA-5vwg-96q8-mm82\n",
   "assigner": "Linux",
-  "epss": 0.19,
+  "epss": 0.21,
   "enisaIdProduct": [
     {
       "id": "03206dd3-229d-3f4e-b155-21ad3897b24c",

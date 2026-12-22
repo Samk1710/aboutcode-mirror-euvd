@@ -3,7 +3,7 @@
   "enisaUuid": "4bb45f1d-29cd-3bfe-b655-5d5366dfec47",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nx86/mm: Ensure write visibility during LDT installation\n\nDuring LDT installation, the intent is to overwrite the old per-mm\nLDT value, then send an IPI to the mm user CPUs to have each load\nthe new value.\n\nBut there is an ordering problem: a new mm user CPU sets itself in\nmm_cpumask() and then reads mm->context.ldt. The LDT-installing CPU\nwrites mm->context.ldt and then reads mm_cpumask(). But, there is\nnothing which orders the LDT installation side actions. The CPU\ncan read mm_cpumask() before its write becomes visible.\n\nEnsure that new mm user CPUs see the new mm->context.ldt. Make\nmm->context.ldt visible before reading mm_cpumask().\n\nAlso convert the smp_store_release() over to a WRITE_ONCE().\nsmp_store_release() has an internal barrier which is weaker than\nthe new smp_mb(). Avoid an extra barrier by converting it to\nWRITE_ONCE().\n\nAlso refresh/correct misleading comments. READ/WRITE_ONCE() do not\n\"synchronize\" anything themselves.",
   "datePublished": "Dec 3, 2026, 9:19:14 AM",
-  "dateUpdated": "Dec 6, 2026, 11:50:47 PM",
+  "dateUpdated": "Dec 21, 2026, 8:33:09 AM",
   "baseScore": 7.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -71,16 +71,6 @@
         }
       },
       "product_version": "patch: 6.6.164"
-    },
-    {
-      "id": "2546b70f-2fe1-3913-87a9-2ce9e32085f8",
-      "product": {
-        "name": "Linux",
-        "vendor": {
-          "name": "Linux"
-        }
-      },
-      "product_version": "patch: 7.4-rc3"
     },
     {
       "id": "273ca89a-fd55-3a13-8a2e-49d5c65f067e",
@@ -281,6 +271,16 @@
         }
       },
       "product_version": "patch: 6.18.66"
+    },
+    {
+      "id": "f9aa5e41-dc36-340b-84b5-a412f265acae",
+      "product": {
+        "name": "Linux",
+        "vendor": {
+          "name": "Linux"
+        }
+      },
+      "product_version": "patch: 7.4"
     },
     {
       "id": "ff70b3da-202b-3ecc-a84a-8fa2ea9c2311",

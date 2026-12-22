@@ -3,14 +3,14 @@
   "enisaUuid": "54f60711-4ec4-3933-a65c-1af0da5e8659",
   "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nrapidio: fix an API misues when rio_add_net() fails\n\nrio_add_net() calls device_register() and fails when device_register()\nfails.  Thus, put_device() should be used rather than kfree().  Add\n\"mport->net = NULL;\" to avoid a use after free issue.",
   "datePublished": "Apr 1, 2025, 3:41:02 PM",
-  "dateUpdated": "Aug 5, 2026, 11:55:27 AM",
+  "dateUpdated": "Dec 21, 2026, 11:27:57 PM",
   "baseScore": 7.8,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://git.kernel.org/stable/c/d4ec862ce80f64db923a1d942b5d11cf6fc87d36\nhttps://git.kernel.org/stable/c/88ddad53e4cfb6de861c6d4fb7b25427f46baed5\nhttps://git.kernel.org/stable/c/cdd9f58f7fe41a55fae4305ea51fc234769fd466\nhttps://git.kernel.org/stable/c/a5f5e520e8fbc6294020ff8afa36f684d92c6e6a\nhttps://git.kernel.org/stable/c/2537f01d57f08c527e40bbb5862aa6ff43344898\nhttps://git.kernel.org/stable/c/22e4977141dfc6d109bf29b495bf2187b4250990\nhttps://git.kernel.org/stable/c/f0aa4ee1cbbf7789907e5a3f6810de01c146c211\nhttps://git.kernel.org/stable/c/b2ef51c74b0171fde7eb69b6152d3d2f743ef269\n",
   "aliases": "CVE-2025-21934\nGHSA-p2xq-87xh-464r\n",
   "assigner": "Linux",
-  "epss": 0.2,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "14addd80-dd4e-39d7-9bc2-360fb99f376d",
