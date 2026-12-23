@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/462555\nhttps://vuldb.com/vuln/462555/cti\nhttps://vuldb.com/cve/CVE-2026-156594\nhttps://vuldb.com/submit/1143751\nhttps://github.com/sgl-project/sglang/pull/53894\nhttps://github.com/sgl-project/sglang/\n",
-  "aliases": "CVE-2026-156594\n",
+  "aliases": "GHSA-4922-mc7x-q2mj\nCVE-2026-156594\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

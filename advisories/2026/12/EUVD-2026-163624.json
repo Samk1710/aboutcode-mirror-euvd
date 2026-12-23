@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/462557\nhttps://vuldb.com/vuln/462557/cti\nhttps://vuldb.com/cve/CVE-2026-156596\nhttps://vuldb.com/submit/1143962\nhttps://github.com/axiomatic-systems/Bento4/issues/1066\nhttps://github.com/axiomatic-systems/Bento4/pull/1073\nhttps://github.com/axiomatic-systems/Bento4/commit/1dc8093ef78e1f997b87661661ff9b99d5e6bc45\n",
-  "aliases": "CVE-2026-156596\n",
+  "aliases": "CVE-2026-156596\nGHSA-xpgm-6mc5-5p67\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
