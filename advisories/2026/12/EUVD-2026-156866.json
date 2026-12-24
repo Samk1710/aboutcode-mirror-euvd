@@ -10,7 +10,7 @@
   "references": "https://access.redhat.com/errata/RHSA-2026:120604\nhttps://access.redhat.com/security/cve/CVE-2026-147407\nhttps://bugzilla.redhat.com/show_bug.cgi?id=2593148\nhttps://github.com/netty/netty/security/advisories/GHSA-7w5q-wxx8-vfjx\n",
   "aliases": "CVE-2026-147407\n",
   "assigner": "redhat",
-  "epss": 0.46,
+  "epss": 0.57,
   "enisaIdProduct": [],
   "enisaIdVendor": []
 }

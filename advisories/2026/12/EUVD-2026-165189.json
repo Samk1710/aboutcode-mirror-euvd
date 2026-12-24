@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/463076\nhttps://vuldb.com/vuln/463076/cti\nhttps://vuldb.com/cve/CVE-2026-157171\nhttps://vuldb.com/submit/1119804\nhttps://github.com/nasa/CryptoLib/pull/560\nhttps://github.com/nasa/CryptoLib/commit/36062d759f5460a89dbc35749f721c8ae5a21312\nhttps://github.com/nasa/CryptoLib/releases/tag/v1.5.2\nhttps://github.com/nasa/CryptoLib/\n",
-  "aliases": "CVE-2026-157171\n",
+  "aliases": "GHSA-jvw2-vj5x-3pf8\nCVE-2026-157171\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

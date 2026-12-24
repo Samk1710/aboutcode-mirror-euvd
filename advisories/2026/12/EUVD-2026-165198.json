@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/463078\nhttps://vuldb.com/vuln/463078/cti\nhttps://vuldb.com/cve/CVE-2026-157173\nhttps://vuldb.com/submit/1119910\nhttps://github.com/b1uerry/cves/blob/main/Draytek/Vigor2960/details.md\n",
-  "aliases": "CVE-2026-157173\n",
+  "aliases": "CVE-2026-157173\nGHSA-rwhj-jxx4-vf4f\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
