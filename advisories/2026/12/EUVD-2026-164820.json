@@ -10,7 +10,7 @@
   "references": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903\nhttps://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029\n",
   "aliases": "GHSA-87m2-8g6c-c7vh\nCVE-2026-155099\n",
   "assigner": "mongodb",
-  "epss": 0.0,
+  "epss": 0.36,
   "enisaIdProduct": [
     {
       "id": "adb1a6ed-d182-3cf0-a993-167e06a5211f",

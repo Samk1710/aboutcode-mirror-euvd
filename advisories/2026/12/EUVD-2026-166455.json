@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 24, 2026, 12:59:43 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes\n",
-  "aliases": "CVE-2026-149380\n",
+  "aliases": "GHSA-25fq-rvw8-xw26\nCVE-2026-149380\n",
   "assigner": "CPANSec",
   "epss": 0.0,
   "enisaIdProduct": [],

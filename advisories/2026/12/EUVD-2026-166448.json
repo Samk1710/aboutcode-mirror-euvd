@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 24, 2026, 3:06:54 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/JDEGUEST/HTTP-Promise-v0.8.0/changes\n",
-  "aliases": "CVE-2026-149924\n",
+  "aliases": "CVE-2026-149924\nGHSA-79f8-4x29-w9x2\n",
   "assigner": "CPANSec",
   "epss": 0.0,
   "enisaIdProduct": [],
