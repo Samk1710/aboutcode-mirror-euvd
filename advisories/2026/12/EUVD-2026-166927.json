@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://www.keyence.com/mi26120702\nhttps://jvn.jp/en/vu/JVNVU92853521/\n",
-  "aliases": "CVE-2026-156479\n",
+  "aliases": "GHSA-rpf8-mv9r-cv97\nCVE-2026-156479\n",
   "assigner": "jpcert",
   "epss": 0.0,
   "enisaIdProduct": [

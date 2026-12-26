@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/464972\nhttps://vuldb.com/vuln/464972/cti\nhttps://vuldb.com/cve/CVE-2026-159342\nhttps://vuldb.com/submit/1160067\nhttps://github.com/PENTAMIS/MIS-Final-Project/issues/4\nhttps://github.com/PENTAMIS/MIS-Final-Project/\n",
-  "aliases": "CVE-2026-159342\n",
+  "aliases": "CVE-2026-159342\nGHSA-4qjf-c5w6-m474\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

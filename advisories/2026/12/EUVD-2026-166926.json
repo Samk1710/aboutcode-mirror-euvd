@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/464968\nhttps://vuldb.com/vuln/464968/cti\nhttps://vuldb.com/cve/CVE-2026-159338\nhttps://vuldb.com/submit/1159732\nhttps://github.com/Kr1smi1e/submit/issues/24\nhttps://itsourcecode.com/\n",
-  "aliases": "CVE-2026-159338\n",
+  "aliases": "CVE-2026-159338\nGHSA-8827-96jq-4jp7\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

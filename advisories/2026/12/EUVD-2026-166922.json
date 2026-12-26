@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L/E:P",
   "references": "https://vuldb.com/vuln/464964\nhttps://vuldb.com/vuln/464964/cti\nhttps://vuldb.com/cve/CVE-2026-159334\nhttps://vuldb.com/submit/1159692\nhttps://github.com/HarnessRouter/harnessrouter/issues/878\nhttps://github.com/HarnessRouter/harnessrouter/security/advisories/GHSA-r37g-f5m3-523c\nhttps://github.com/HarnessRouter/harnessrouter/commit/ad67abb6357ef8d1699845cbda12c8692899539d\nhttps://github.com/HarnessRouter/harnessrouter/releases/tag/v0.44.5\nhttps://github.com/HarnessRouter/harnessrouter/\n",
-  "aliases": "CVE-2026-159334\n",
+  "aliases": "GHSA-wgg9-9qhc-7v8j\nCVE-2026-159334\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

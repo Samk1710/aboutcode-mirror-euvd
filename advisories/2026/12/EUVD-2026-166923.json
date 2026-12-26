@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/464965\nhttps://vuldb.com/vuln/464965/cti\nhttps://vuldb.com/cve/CVE-2026-159335\nhttps://vuldb.com/submit/1159693\nhttps://github.com/Anil-matcha/Open-Generative-AI/issues/447\nhttps://github.com/Anil-matcha/Open-Generative-AI/pull/449\nhttps://github.com/Anil-matcha/Open-Generative-AI/commit/8bfae0d4dafe8fd9d10b422b5da294746190d259\nhttps://github.com/Anil-matcha/Open-Generative-AI/\n",
-  "aliases": "CVE-2026-159335\n",
+  "aliases": "GHSA-v9q3-8vvw-wqvx\nCVE-2026-159335\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

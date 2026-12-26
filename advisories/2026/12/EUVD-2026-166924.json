@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/464966\nhttps://vuldb.com/vuln/464966/cti\nhttps://vuldb.com/cve/CVE-2026-159336\nhttps://vuldb.com/submit/1159725\nhttps://github.com/Kr1smi1e/submit/issues/22\nhttps://itsourcecode.com/\n",
-  "aliases": "CVE-2026-159336\n",
+  "aliases": "GHSA-mp82-92jq-4mwh\nCVE-2026-159336\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/464969\nhttps://vuldb.com/vuln/464969/cti\nhttps://vuldb.com/cve/CVE-2026-159339\nhttps://vuldb.com/submit/1159796\nhttps://github.com/Kr1smi1e/submit/issues/25\n",
-  "aliases": "CVE-2026-159339\n",
+  "aliases": "CVE-2026-159339\nGHSA-w25p-f548-qc7m\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
