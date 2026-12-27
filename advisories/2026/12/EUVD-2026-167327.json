@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/team-charls/charls/security/advisories/GHSA-2c27-3j98-j5g9\nhttps://github.com/team-charls/charls/commit/fb40d6ac021f86f1dc6151fcbc8a3993b54b3e0a\nhttps://github.com/team-charls/charls/releases/tag/2.4.6\nhttps://github.com/team-charls/charls/blob/2.4.5/src/jpegls.cpp#L144-L163\nhttps://www.vulncheck.com/advisories/charls-1.0-before-2.4.6-heap-buffer-over-read-via-non-default-reset-value\n",
-  "aliases": "CVE-2026-160089\n",
+  "aliases": "GHSA-4vgx-6pwr-pxpj\nCVE-2026-160089\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

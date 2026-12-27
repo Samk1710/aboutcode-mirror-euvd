@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/future-agi/future-agi/commit/b4ab4d413137db3da0053b80708a1b994447355c\nhttps://github.com/future-agi/future-agi/releases/tag/v1.64.0\nhttps://github.com/future-agi/future-agi/blob/v1.63.0/futureagi/ee/falcon_ai/views_connectors.py#L456-L476\nhttps://github.com/future-agi/future-agi/blob/v1.63.0/futureagi/ee/falcon_ai/views_connectors.py#L569-L588\nhttps://www.vulncheck.com/advisories/future-agi-before-1.64.0-reflected-xss-via-mcp-connector-oauth-callback\n",
-  "aliases": "CVE-2026-160107\n",
+  "aliases": "GHSA-84j7-4cmq-597w\nCVE-2026-160107\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

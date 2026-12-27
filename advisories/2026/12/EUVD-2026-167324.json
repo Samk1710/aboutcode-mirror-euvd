@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/novuhq/novu/pull/13662\nhttps://github.com/novuhq/novu/commit/36d4ceab33f2c689a21a74bbaecdb26e850c8d17\nhttps://github.com/novuhq/novu/blob/v3.21.0/apps/api/src/app/environments-v2/environments.controller.ts#L49-L76\nhttps://github.com/novuhq/novu/blob/v3.21.0/libs/application-generic/src/usecases/get-environment-tags/get-environment-tags.usecase.ts#L31-L52\nhttps://www.vulncheck.com/advisories/novu-through-3.21.0-cross-environment-information-disclosure-via-environment-tags-endpoint\n",
-  "aliases": "CVE-2026-160092\n",
+  "aliases": "CVE-2026-160092\nGHSA-m7jx-q7p2-5jmq\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

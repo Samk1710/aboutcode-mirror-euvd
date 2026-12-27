@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/Pouzor/homelable/pull/672\nhttps://github.com/Pouzor/homelable/commit/e0b623ec34cacedf9efb10063f620d864ca773ee\nhttps://github.com/Pouzor/homelable/releases/tag/v4.0.0\nhttps://github.com/Pouzor/homelable/blob/v3.8.0/backend/app/api/routes/unifi.py#L66-L96\nhttps://www.vulncheck.com/advisories/homelable-before-4.0.0-credential-disclosure-via-unifi-test-connection-and-import-host\n",
-  "aliases": "CVE-2026-160103\n",
+  "aliases": "CVE-2026-160103\nGHSA-hf7p-x6gc-f4r3\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

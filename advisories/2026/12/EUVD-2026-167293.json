@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/beautifulrem/tdl-next/commit/d82c5af9112e54fc16c77702c0a71b05d827654c\nhttps://github.com/beautifulrem/tdl-next/releases/tag/v0.2.0\nhttps://github.com/beautifulrem/tdl-next/blob/v0.1.6/crates/tdl-core/src/path.rs#L296-L304\nhttps://www.vulncheck.com/advisories/tdl-next-before-0.2.0-toctou-race-condition-via-staged-download-file-creation\n",
-  "aliases": "CVE-2026-160123\n",
+  "aliases": "CVE-2026-160123\nGHSA-c4w7-7jr7-fr5p\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

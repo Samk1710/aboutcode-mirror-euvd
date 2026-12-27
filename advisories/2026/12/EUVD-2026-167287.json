@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
   "references": "https://www.bravurasecurity.com/cve-2026-145749-and-cve-2026-145748-sign-out\n",
-  "aliases": "CVE-2026-145749\n",
+  "aliases": "CVE-2026-145749\nGHSA-p4m3-v66m-w2c3\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -10,7 +10,7 @@
   "references": "https://github.com/ggml-org/llama.cpp/pull/35110\nhttps://github.com/ggml-org/llama.cpp/pull/34105\nhttps://github.com/ggml-org/llama.cpp/blob/b13638/ggml/src/ggml-rpc/ggml-rpc.cpp#L1517-L1540\nhttps://github.com/ggml-org/llama.cpp/blob/b13638/ggml/src/ggml-rpc/ggml-rpc.cpp#L2006-L2018\nhttps://www.vulncheck.com/advisories/llama-cpp-through-b13638-heap-out-of-bounds-read-write-via-ggml-rpc-tensor-stride\n",
   "aliases": "GHSA-vpxm-2gh3-7m99\nCVE-2026-158483\n",
   "assigner": "VulnCheck",
-  "epss": 0.56,
+  "epss": 0.71,
   "enisaIdProduct": [
     {
       "id": "f7edc24b-3e68-3e27-b670-ac9cf025ec27",

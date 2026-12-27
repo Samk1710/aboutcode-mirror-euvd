@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/gin-gonic/gin/pull/4923\nhttps://github.com/gin-gonic/gin/blob/v1.12.0/gin.go#L781-L795\nhttps://github.com/gin-gonic/gin/blob/v1.12.0/gin.go#L797-L805\nhttps://www.vulncheck.com/advisories/gin-1.9.0-through-1.12.0-open-redirect-via-x-forwarded-prefix-in-redirecttrailingslash\n",
-  "aliases": "CVE-2026-160081\n",
+  "aliases": "GHSA-7mc8-2h4r-8p2p\nCVE-2026-160081\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

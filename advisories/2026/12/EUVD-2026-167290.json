@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://inverz-npm-package.web.app/shield/security/\nhttps://unpkg.com/@inverz/shield@0.4.1/CHANGELOG.md\nhttps://unpkg.com/@inverz/shield@0.4.0/src/hooks/xml.js\nhttps://www.vulncheck.com/advisories/inverz-shield-0.2.0-before-0.4.1-redos-via-xml-external-entity-check\n",
-  "aliases": "CVE-2026-160126\n",
+  "aliases": "GHSA-7mcw-fr5x-fvmm\nCVE-2026-160126\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

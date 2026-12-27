@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/mezonai/mezon/pull/14242\nhttps://github.com/mezonai/mezon/commit/770b42772db2afb61e24192d872736ed24709881\nhttps://github.com/mezonai/mezon/releases/tag/2.1.10\nhttps://github.com/mezonai/mezon/blob/2.1.9/apps/chat/src/app/loaders/appLoader.ts#L26-L48\nhttps://www.vulncheck.com/advisories/mezon-before-2.1.10-session-fixation-via-deeplinkurl-parameter\n",
-  "aliases": "CVE-2026-160111\n",
+  "aliases": "CVE-2026-160111\nGHSA-mmcq-r73j-24rq\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

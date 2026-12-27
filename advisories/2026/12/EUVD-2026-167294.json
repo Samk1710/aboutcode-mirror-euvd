@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/rustmailer/bichon/commit/59ae236078211d198cc96c3e8d746d4ab2d20776\nhttps://github.com/rustmailer/bichon/releases/tag/2.4.5\nhttps://github.com/rustmailer/bichon/blob/2.4.4/crates/server/src/common/auth.rs#L90-L146\nhttps://www.vulncheck.com/advisories/bichon-before-2.4.5-ip-allowlist-bypass-via-x-forwarded-for-headers\n",
-  "aliases": "CVE-2026-160122\n",
+  "aliases": "CVE-2026-160122\nGHSA-m56x-64mm-3m39\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/ParabolInc/parabol/pull/13838\nhttps://github.com/ParabolInc/parabol/commit/752d4ca45ccbda3bd28b646517371dbcd99c2e5b\nhttps://github.com/ParabolInc/parabol/releases/tag/v15.26.0\nhttps://github.com/ParabolInc/parabol/blob/v15.15.2/packages/server/utils/useAPIAccess.ts#L56-L79\nhttps://www.vulncheck.com/advisories/parabol-before-15.26.0-insufficient-session-expiration-via-personal-access-tokens\n",
-  "aliases": "CVE-2026-160124\n",
+  "aliases": "GHSA-2x4h-gh6q-p547\nCVE-2026-160124\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

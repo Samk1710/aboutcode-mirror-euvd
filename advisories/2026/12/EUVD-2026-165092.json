@@ -10,7 +10,7 @@
   "references": "https://github.com/Freika/dawarich/commit/d9896716e324518521aa333246e6fd7df07b9c8a\nhttps://github.com/Freika/dawarich/commit/08266155f644606823f18aa141129ce7089b5ae1\nhttps://github.com/Freika/dawarich/releases/tag/1.26.0\nhttps://github.com/Freika/dawarich/blob/1.25.0/config/initializers/oj.rb#L3\nhttps://github.com/Freika/dawarich/blob/1.25.0/app/services/own_tracks/rec_parser.rb#L18\nhttps://github.com/Freika/dawarich/blob/1.22.0/app/services/users/import_data/v2_handler.rb#L101-L129\nhttps://www.vulncheck.com/advisories/dawarich-before-1.26.0-insecure-deserialization-via-oj-object-mode-in-data-import\n",
   "aliases": "GHSA-pjxj-5xcq-f2m8\nCVE-2026-158232\n",
   "assigner": "VulnCheck",
-  "epss": 1.07,
+  "epss": 0.57,
   "enisaIdProduct": [
     {
       "id": "f4b691cf-957f-38d4-9ff7-b84f16fa9cda",

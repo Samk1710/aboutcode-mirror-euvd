@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/illuspas/Node-Media-Server/commit/418c08f1347cae95820c4f48dbe7d7c360c942be\nhttps://github.com/illuspas/Node-Media-Server/blob/v4.4.7/src/server/http_server.js#L156-L160\nhttps://github.com/illuspas/Node-Media-Server/blob/v4.4.7/src/session/flv_session.js#L58-L91\nhttps://www.vulncheck.com/advisories/node-media-server-before-4.4.8-denial-of-service-via-websocket-flv-upgrade\n",
-  "aliases": "CVE-2026-160094\n",
+  "aliases": "CVE-2026-160094\nGHSA-wwxv-64c7-pp5p\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

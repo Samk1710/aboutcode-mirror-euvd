@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/pglombardo/PasswordPusher/security/advisories/GHSA-mm29-xc23-jxh5\nhttps://github.com/pglombardo/PasswordPusher/pull/5218\nhttps://github.com/pglombardo/PasswordPusher/commit/4476a710899dce7e1dcdce00349d3d5ba77b4542\nhttps://github.com/pglombardo/PasswordPusher/releases/tag/v2.20.3\nhttps://github.com/pglombardo/PasswordPusher/blob/v2.20.2/app/controllers/application_controller.rb#L3-L4\nhttps://www.vulncheck.com/advisories/password-pusher-before-2.20.3-csrf-protection-bypass-via-json-request-format\n",
-  "aliases": "CVE-2026-160113\n",
+  "aliases": "CVE-2026-160113\nGHSA-hq67-3jx6-v7q5\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

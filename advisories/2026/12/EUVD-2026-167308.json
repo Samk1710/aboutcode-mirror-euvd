@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/modelflare-ai/AnyModelBot/commit/40a7219e73d25990ea6bfb72e3c37f751aaf3864\nhttps://github.com/modelflare-ai/AnyModelBot/releases/tag/v0.1.44\nhttps://github.com/modelflare-ai/AnyModelBot/blob/v0.1.43/src/web/file-previews.ts#L32-L39\nhttps://github.com/modelflare-ai/AnyModelBot/blob/v0.1.43/src/web/file-previews.ts#L216-L227\nhttps://www.vulncheck.com/advisories/anymodelbot-before-0.1.44-information-disclosure-via-html-file-preview\n",
-  "aliases": "CVE-2026-160108\n",
+  "aliases": "GHSA-j826-wf69-47p6\nCVE-2026-160108\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [
