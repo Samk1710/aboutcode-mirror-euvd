@@ -3,14 +3,14 @@
   "enisaUuid": "fac56aa9-0ddf-331d-9286-9fe81f4fd760",
   "description": "A weakness has been identified in WeEngine up to 2.9.13. Impacted is an unknown function of the file web/source/utility/verifycode.ctrl.php of the component Utility Controller Verifycode Endpoint. Executing a manipulation of the argument receiver/uniacid can lead to improper control of interaction frequency. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
   "datePublished": "Dec 22, 2026, 11:45:10 PM",
-  "dateUpdated": "Dec 22, 2026, 11:45:10 PM",
+  "dateUpdated": "Dec 28, 2026, 2:24:22 PM",
   "baseScore": 6.9,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/463073\nhttps://vuldb.com/vuln/463073/cti\nhttps://vuldb.com/cve/CVE-2026-157168\nhttps://vuldb.com/submit/1119737\nhttps://github.com/yswnb18/weengine-unauth-module-entry\n",
   "aliases": "CVE-2026-157168\nGHSA-v23q-jfcx-9wqw\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.6,
   "enisaIdProduct": [
     {
       "id": "023c74e8-0e4a-3787-8f8a-390b4faa920f",

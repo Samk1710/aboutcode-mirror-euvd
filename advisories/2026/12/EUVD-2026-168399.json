@@ -6,7 +6,7 @@
   "dateUpdated": "Dec 28, 2026, 12:38:58 AM",
   "baseScore": 0.0,
   "references": "https://metacpan.org/release/GETTY/SQL-Abstract-2.000004/changes\nhttps://github.com/dbsrgits/sql-abstract/commit/538f23c6ea8d60e9799b9526c59257f344fa12f2.patch\nhttps://www.cve.org/CVERecord?id=CVE-2026-121265\n",
-  "aliases": "CVE-2026-159183\n",
+  "aliases": "CVE-2026-159183\nGHSA-wmjv-ghx2-7ch5\n",
   "assigner": "CPANSec",
   "epss": 0.0,
   "enisaIdProduct": [],

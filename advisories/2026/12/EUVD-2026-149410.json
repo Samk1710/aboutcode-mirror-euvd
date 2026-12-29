@@ -3,14 +3,14 @@
   "enisaUuid": "e2ccd954-392a-31f8-b44e-de7d9db2d9f2",
   "description": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
   "datePublished": "Dec 8, 2026, 5:56:33 PM",
-  "dateUpdated": "Dec 22, 2026, 3:52:14 PM",
+  "dateUpdated": "Dec 29, 2026, 1:57:11 AM",
   "baseScore": 5.3,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N/E:U/RL:O/RC:C",
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134088\n",
   "aliases": "CVE-2026-134088\nGHSA-wqv9-r6fc-p99c\n",
   "assigner": "microsoft",
-  "epss": 0.9,
+  "epss": 0.99,
   "enisaIdProduct": [
     {
       "id": "2f608237-b950-3a9e-85a0-54b1a7a83c00",
@@ -53,16 +53,6 @@
       "product_version": "15.0.0 <15.0.2220.5"
     },
     {
-      "id": "a0456517-087c-34cf-889c-94d8998bb88a",
-      "product": {
-        "name": "Microsoft SQL Server 2025 for x64-based Systems (GDR)",
-        "vendor": {
-          "name": "Microsoft"
-        }
-      },
-      "product_version": "17.0.1050.2 <17.0.1165.4"
-    },
-    {
       "id": "bee25cf2-2d4f-37a7-a799-fa1d50d78863",
       "product": {
         "name": "Microsoft SQL Server 2022 for x64-based Systems (CU28)",
@@ -71,6 +61,16 @@
         }
       },
       "product_version": "16.0.4003.1 <16.0.4335.5"
+    },
+    {
+      "id": "cb435188-2d02-3566-84bc-0931e13eaa43",
+      "product": {
+        "name": "Microsoft SQL Server 2025 for x64-based Systems (GDR)",
+        "vendor": {
+          "name": "Microsoft"
+        }
+      },
+      "product_version": "17.0.0.0 <17.0.1165.4"
     },
     {
       "id": "de13ebce-4323-3a4d-925e-1acae37b14ee",

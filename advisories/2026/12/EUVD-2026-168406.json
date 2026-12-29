@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/polterguy/magic/pull/520\nhttps://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a\nhttps://github.com/polterguy/magic/releases/tag/v24.5.19\nhttps://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.slots/magic.lambda.slots/ReturnNodes.cs#L49-L76\nhttps://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.node/magic.node.extensions/Expression.cs#L222-L250\nhttps://www.vulncheck.com/advisories/magic-before-24.5.19-denial-of-service-via-self-referencing-yield-expression\n",
-  "aliases": "CVE-2026-160684\n",
+  "aliases": "CVE-2026-160684\nGHSA-9wp6-34vc-jm6c\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

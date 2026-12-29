@@ -3,14 +3,14 @@
   "enisaUuid": "8af16933-2748-3bd0-90b1-fdd17e812764",
   "description": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized data or disrupting service, depending on the data source and its permissions. Tesseract is not affected by this flaw. Version 1.4.5, 1.6.73, and 1.7.24 contain a fix.",
   "datePublished": "Dec 22, 2026, 11:49:02 PM",
-  "dateUpdated": "Dec 22, 2026, 11:49:02 PM",
+  "dateUpdated": "Dec 28, 2026, 1:53:57 PM",
   "baseScore": 8.1,
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
   "references": "https://github.com/cube-js/cube/security/advisories/GHSA-cfx6-94gc-h774\nhttps://github.com/cube-js/cube/pull/11575\nhttps://github.com/cube-js/cube/blob/v1.4.5/CHANGELOG.md\nhttps://github.com/cube-js/cube/blob/v1.6.73/CHANGELOG.md\nhttps://github.com/cube-js/cube/blob/v1.7.24/CHANGELOG.md\n",
   "aliases": "CVE-2026-158315\n",
   "assigner": "GitHub_M",
-  "epss": 0.0,
+  "epss": 0.46,
   "enisaIdProduct": [
     {
       "id": "0043fe11-8e4c-357d-a371-2b55c9767ea7",

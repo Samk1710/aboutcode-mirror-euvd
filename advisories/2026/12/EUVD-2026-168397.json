@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/465792\nhttps://vuldb.com/vuln/465792/cti\nhttps://vuldb.com/cve/CVE-2026-160466\nhttps://vuldb.com/submit/1122939\nhttps://github.com/go-gitea/gitea/security/advisories/GHSA-6vwh-8c4p-2rvm\nhttps://github.com/go-gitea/gitea/pull/40402\nhttps://github.com/ZSH402/FINDING-Gitea-read-repository-token-web-draft-release-\nhttps://github.com/go-gitea/gitea/commit/77b706ec51c18a0e6f1d3f7bc7608e9e9933809f\nhttps://github.com/go-gitea/gitea/\n",
-  "aliases": "CVE-2026-160466\n",
+  "aliases": "GHSA-mw3f-q4v7-mpwh\nCVE-2026-160466\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
