@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20834\n",
   "aliases": "CVE-2026-20834\nGHSA-p3j8-q3f7-m9xc\n",
   "assigner": "microsoft",
-  "epss": 0.77,
+  "epss": 0.76,
   "enisaIdProduct": [
     {
       "id": "02c4f2ca-4b92-3c49-9c55-9ccd89411da1",

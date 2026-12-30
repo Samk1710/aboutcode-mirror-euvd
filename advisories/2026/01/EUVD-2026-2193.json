@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20829\n",
   "aliases": "CVE-2026-20829\nGHSA-cfh3-7cxj-vmgg\n",
   "assigner": "microsoft",
-  "epss": 0.6,
+  "epss": 0.59,
   "enisaIdProduct": [
     {
       "id": "4b8382b6-63a6-34d4-a229-554fb4e5cbaa",

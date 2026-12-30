@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20853\n",
   "aliases": "CVE-2026-20853\nGHSA-frcp-54w2-rvj7\n",
   "assigner": "microsoft",
-  "epss": 0.34,
+  "epss": 0.33,
   "enisaIdProduct": [
     {
       "id": "4720dfbf-681b-3a8b-b8e6-75e729329d7e",

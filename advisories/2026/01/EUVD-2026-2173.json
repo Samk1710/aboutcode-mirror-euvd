@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20854\n",
   "aliases": "GHSA-7g73-j999-7mq6\nCVE-2026-20854\n",
   "assigner": "microsoft",
-  "epss": 1.16,
+  "epss": 1.15,
   "enisaIdProduct": [
     {
       "id": "409fa843-fc5a-3bbb-a22a-ac9805366212",

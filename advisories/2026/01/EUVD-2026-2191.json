@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20822\n",
   "aliases": "CVE-2026-20822\nGHSA-cxm2-5hv5-vp3m\n",
   "assigner": "microsoft",
-  "epss": 0.42,
+  "epss": 0.41,
   "enisaIdProduct": [
     {
       "id": "23ad291d-7492-3f5c-9758-f3b8a8dbfd31",

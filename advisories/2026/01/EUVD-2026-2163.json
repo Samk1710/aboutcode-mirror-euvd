@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20856\n",
   "aliases": "GHSA-gmj5-vp5f-rx2g\nCVE-2026-20856\n",
   "assigner": "microsoft",
-  "epss": 1.2,
+  "epss": 1.19,
   "enisaIdProduct": [
     {
       "id": "0565c6e1-cfe3-33f3-a168-1e160e79d4b4",

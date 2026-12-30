@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32186\n",
   "aliases": "GHSA-2vw7-mrf4-v3mh\nCVE-2026-32186\n",
   "assigner": "microsoft",
-  "epss": 0.78,
+  "epss": 0.77,
   "enisaIdProduct": [
     {
       "id": "b46a7902-a279-33c8-b1b0-9def1c39246d",

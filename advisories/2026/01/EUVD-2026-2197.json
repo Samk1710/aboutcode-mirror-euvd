@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20804\n",
   "aliases": "CVE-2026-20804\nGHSA-7mcr-xx2r-qf84\n",
   "assigner": "microsoft",
-  "epss": 0.54,
+  "epss": 0.53,
   "enisaIdProduct": [
     {
       "id": "1b5307f2-3f88-3c56-8bda-e85a41c56db8",

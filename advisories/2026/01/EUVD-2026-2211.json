@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20820\n",
   "aliases": "CVE-2026-20820\nGHSA-3jrx-h7mq-gphv\n",
   "assigner": "microsoft",
-  "epss": 6.49,
+  "epss": 6.44,
   "enisaIdProduct": [
     {
       "id": "27e4d5ee-fa19-3120-8120-58cd89b74355",

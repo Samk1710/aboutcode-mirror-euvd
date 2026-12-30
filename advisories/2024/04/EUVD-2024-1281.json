@@ -3,14 +3,14 @@
   "enisaUuid": "8357931e-c237-384a-8831-1a7c11f5fe4b",
   "description": "Centreon updateGroups SQL Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Centreon. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the updateGroups function. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-22295.",
   "datePublished": "Apr 1, 2024, 9:47:10 PM",
-  "dateUpdated": "Dec 21, 2026, 11:21:27 PM",
+  "dateUpdated": "Dec 29, 2026, 4:58:37 PM",
   "baseScore": 7.2,
   "baseScoreVersion": "3.0",
   "baseScoreVector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
   "references": "https://www.zerodayinitiative.com/advisories/ZDI-24-117/\n",
   "aliases": "CVE-2024-23115\nGHSA-qjvm-p5vg-437c\n",
   "assigner": "zdi",
-  "epss": 67.49,
+  "epss": 65.01,
   "enisaIdProduct": [
     {
       "id": "c8bea513-7a03-3572-8015-8866e17adc01",
