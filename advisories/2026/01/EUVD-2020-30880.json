@@ -10,7 +10,7 @@
   "references": "https://www.exploit-db.com/exploits/48987\nhttps://github.com/michalc/PDW-File-Browser\nhttps://www.vulncheck.com/advisories/pdw-file-browser-remote-code-execution\n",
   "aliases": "GHSA-vcq8-wcj4-22xm\nCVE-2020-36973\n",
   "assigner": "VulnCheck",
-  "epss": 1.85,
+  "epss": 1.98,
   "enisaIdProduct": [
     {
       "id": "03cb7fd0-9296-3129-a993-41c77d58a8fe",

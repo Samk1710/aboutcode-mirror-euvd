@@ -10,7 +10,7 @@
   "references": "https://github.com/smp46/pingvin-share-x/commit/e10d4b6de1ddd718f0f7a19a275030925e7fe21a\nhttps://github.com/smp46/pingvin-share-x/releases/tag/v2.1.0\nhttps://github.com/stonith404/pingvin-share/blob/v1.13.0/backend/src/auth/auth.service.ts#L175-L195\nhttps://github.com/stonith404/pingvin-share/blob/v1.13.0/backend/src/auth/auth.service.ts#L290-L303\nhttps://www.vulncheck.com/advisories/pingvin-share-through-1.13.0-insufficient-session-expiration-via-resetpassword\n",
   "aliases": "CVE-2026-161332\nGHSA-wq72-vv68-7hvp\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.29,
   "enisaIdProduct": [
     {
       "id": "4a476161-23fb-3b1a-a8ac-28325f59ac83",

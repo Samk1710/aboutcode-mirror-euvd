@@ -10,7 +10,7 @@
   "references": "https://github.com/steipete/CodexBar/releases/tag/v0.32.0\nhttps://github.com/steipete/CodexBar/pull/1228\nhttps://github.com/steipete/CodexBar/commit/e7d932616508cee43ea9bcc63c269b14698de655\nhttps://www.vulncheck.com/advisories/codexbar-insecure-temporary-file-handling-in-notarization-workflow\n",
   "aliases": "GHSA-8v4r-w49g-jc9w\nCVE-2026-49135\n",
   "assigner": "VulnCheck",
-  "epss": 0.23,
+  "epss": 0.24,
   "enisaIdProduct": [
     {
       "id": "253eba94-a7c8-38fe-8571-39c9e5139d6e",

@@ -10,7 +10,7 @@
   "references": "https://github.com/steipete/CodexBar/releases/tag/v0.32.0\nhttps://github.com/steipete/CodexBar/pull/1222\nhttps://github.com/steipete/CodexBar/commit/dbc944d46cd4cf7877d1ca47c44556fe573b46e8\nhttps://www.vulncheck.com/advisories/codexbar-privilege-escalation-via-cli-installer-temp-file\n",
   "aliases": "GHSA-gg57-wg6f-c8vg\nCVE-2026-49134\n",
   "assigner": "VulnCheck",
-  "epss": 0.27,
+  "epss": 0.28,
   "enisaIdProduct": [
     {
       "id": "40d10ff8-f53e-36fa-ae98-0d3f6426c5ef",

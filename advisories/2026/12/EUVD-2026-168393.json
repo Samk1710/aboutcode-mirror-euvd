@@ -3,14 +3,14 @@
   "enisaUuid": "85894396-78c5-3c70-95d0-eb92192d0d61",
   "description": "A vulnerability was identified in smithyhq sqladmin up to 0.34.0. This issue affects the function _edit/_delete/_file_access of the file application.py of the component ModelView. Such manipulation leads to incorrect authorization. The attack may be performed from remote. The exploit is publicly available and might be used.",
   "datePublished": "Dec 27, 2026, 11:30:11 PM",
-  "dateUpdated": "Dec 27, 2026, 11:30:11 PM",
+  "dateUpdated": "Dec 30, 2026, 7:09:49 PM",
   "baseScore": 5.3,
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/465789\nhttps://vuldb.com/vuln/465789/cti\nhttps://vuldb.com/cve/CVE-2026-160463\nhttps://vuldb.com/submit/1105643\nhttps://github.com/smithyhq/sqladmin/issues/1192\nhttps://drive.google.com/file/d/1x2K4XvApqbTP5EIlQ3nhObqkBIsL9PA9/view?usp=sharing\nhttps://github.com/smithyhq/sqladmin/\n",
   "aliases": "GHSA-jg5v-whmr-p7wf\nCVE-2026-160463\n",
   "assigner": "VulDB",
-  "epss": 0.0,
+  "epss": 0.26,
   "enisaIdProduct": [
     {
       "id": "0065c621-5838-361b-bf99-256762cbe9bb",

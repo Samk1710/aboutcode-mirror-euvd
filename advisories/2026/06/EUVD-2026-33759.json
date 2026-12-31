@@ -10,7 +10,7 @@
   "references": "https://github.com/HKUDS/nanobot/releases/tag/v0.2.1\nhttps://github.com/HKUDS/nanobot/pull/4047\nhttps://github.com/HKUDS/nanobot/commit/232df45126bcf0f8fccd123d73714f202c8e8612\nhttps://www.vulncheck.com/advisories/nanobot-ssrf-via-microsoft-teams-channel-serviceurl-poisoning\n",
   "aliases": "CVE-2026-49139\nGHSA-gv7x-pq3j-c5mj\n",
   "assigner": "VulnCheck",
-  "epss": 0.38,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "8e6e9f51-54a8-3a1c-b985-afd998cc7181",

@@ -10,7 +10,7 @@
   "references": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41109\n",
   "aliases": "CVE-2026-41109\n",
   "assigner": "microsoft",
-  "epss": 1.1,
+  "epss": 1.13,
   "enisaIdProduct": [
     {
       "id": "5708a1dd-66e4-3c76-83d4-3ca78185db47",

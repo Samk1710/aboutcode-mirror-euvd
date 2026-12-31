@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/thinkgem/jeesite5/commit/4a74af290f9dd2b61a457f6ff5372a816fda36f5\nhttps://github.com/thinkgem/jeesite5/commit/ae4a167dd05440e0950f59d2e3fbf17c3d49835e\nhttps://github.com/thinkgem/jeesite5/releases/tag/v5.18.1.springboo4\nhttps://github.com/thinkgem/jeesite5/releases/tag/v5.18.1.springboo3\nhttps://github.com/thinkgem/jeesite5/blob/v5.18.0.springboo4/modules/core/src/main/java/com/jeesite/modules/msg/web/MsgInnerController.java#L46-L49\nhttps://github.com/thinkgem/jeesite5/blob/v5.18.0.springboo4/modules/core/src/main/java/com/jeesite/modules/msg/web/MsgInnerController.java#L97-L111\nhttps://www.vulncheck.com/advisories/jeesite-before-5.18.1-idor-in-internal-message-view-via-id\n",
-  "aliases": "CVE-2026-162308\n",
+  "aliases": "GHSA-5phw-78cp-ph4c\nCVE-2026-162308\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

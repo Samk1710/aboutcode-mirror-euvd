@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://sqlite.org/bugs/info/cb9ffe6b730b0816\nhttps://sqlite.org/bugs/forumpost/bc41ea8bd3\nhttps://sqlite.org/src/info/d85cc64f4e5de60c\nhttps://github.com/sqlite/sqlite/commit/ed87e3c0f2c4b880f4fdfdcef80a1e073b90d051\nhttps://github.com/sqlite/sqlite/blob/version-3.55.0/ext/rtree/rtree.c#L3322-L3328\nhttps://github.com/sqlite/sqlite/blob/version-3.55.0/ext/rtree/rtree.c#L3770-L3785\nhttps://www.vulncheck.com/advisories/sqlite-through-3.55.0-out-of-bounds-read-via-r-tree-rtreeupdate\n",
-  "aliases": "CVE-2026-162305\n",
+  "aliases": "CVE-2026-162305\nGHSA-43g4-jv88-jgq5\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

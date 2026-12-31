@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/466633\nhttps://vuldb.com/vuln/466633/cti\nhttps://vuldb.com/cve/CVE-2026-161588\nhttps://vuldb.com/submit/1131399\nhttps://gist.github.com/sqx1950059869-star/ee1def9b5541268cf6961df0fcfe8db4\nhttps://github.com/dataease/SQLBot/commit/d540309072e1d3f6d6a0248f27fc272a67b98c92\nhttps://github.com/dataease/SQLBot/\n",
-  "aliases": "CVE-2026-161588\n",
+  "aliases": "GHSA-whmm-85f6-388v\nCVE-2026-161588\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

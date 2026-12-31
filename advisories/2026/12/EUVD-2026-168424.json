@@ -10,7 +10,7 @@
   "references": "https://github.com/polterguy/magic/pull/520\nhttps://github.com/polterguy/magic/commit/85710650c7559d4ed9277deb07c8d2e3f339462a\nhttps://github.com/polterguy/magic/releases/tag/v24.5.19\nhttps://github.com/polterguy/magic/blob/v24.5.17/backend/files/system/auth/refresh-ticket.get.hl\nhttps://github.com/polterguy/magic/blob/v24.5.17/plugins/magic.lambda.auth/magic.lambda.auth/RefreshTicket.cs#L48-L68\nhttps://www.vulncheck.com/advisories/magic-before-24.5.19-insufficient-session-expiration-via-token-refresh\n",
   "aliases": "CVE-2026-160666\nGHSA-cgq8-7f5j-f3gv\n",
   "assigner": "VulnCheck",
-  "epss": 0.69,
+  "epss": 0.84,
   "enisaIdProduct": [
     {
       "id": "ef40aea5-2f03-3f79-becc-10b0094ed3c9",

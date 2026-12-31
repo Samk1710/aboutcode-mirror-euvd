@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/466680\nhttps://vuldb.com/vuln/466680/cti\nhttps://vuldb.com/cve/CVE-2026-161847\nhttps://vuldb.com/submit/1131628\nhttps://app.notion.com/p/Xinhu_RockOA_reimplat_AuthBypass-a8da769dcf408287acb801c1d914f4fa?source=copy_link\n",
-  "aliases": "CVE-2026-161847\n",
+  "aliases": "GHSA-rp59-f95v-hjfw\nCVE-2026-161847\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [
