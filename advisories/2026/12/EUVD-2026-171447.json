@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/467663\nhttps://vuldb.com/vuln/467663/cti\nhttps://vuldb.com/cve/CVE-2026-162559\nhttps://vuldb.com/submit/1124532\nhttps://github.com/zast-ai/vulnerability-reports/blob/main/DoraCMS/xss_2.md\n",
-  "aliases": "CVE-2026-162559\n",
+  "aliases": "CVE-2026-162559\nGHSA-7h9r-vc9h-m3rr\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

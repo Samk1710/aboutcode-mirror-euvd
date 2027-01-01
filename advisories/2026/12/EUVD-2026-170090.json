@@ -10,7 +10,7 @@
   "references": "https://github.com/Alinto/sope/commit/3f9f2e92f6a50708ab1e357248b5aa71629960b7\nhttps://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b\nhttps://github.com/mailcow/mailcow-dockerized/pull/7866\nhttps://www.vulncheck.com/advisories/sope-through-5.12.14-unauthenticated-path-traversal-file-read-via-woresourcerequesthandler\nhttps://github.com/Alinto/sogo/security/advisories/GHSA-q32f-prv7-wr9v\nhttps://www.sogo.nu/news/2026/sogo-v51215-released.html\n",
   "aliases": "GHSA-jgcr-2ccf-gvg8\nCVE-2026-160795\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.88,
   "enisaIdProduct": [
     {
       "id": "3115a6b1-2237-3a18-95f9-253de4d46109",

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://www.amd.com/en/resources/product-security/bulletin/AMD-SB-6028.html\nhttps://www.amd.com/en/resources/product-security/bulletin/AMD-SB-3066.html\nhttps://www.amd.com/en/resources/product-security/bulletin/AMD-SB-4028.html\n",
-  "aliases": "CVE-2026-0479\n",
+  "aliases": "GHSA-2739-r48p-rjw5\nCVE-2026-0479\n",
   "assigner": "AMD",
   "epss": 0.0,
   "enisaIdProduct": [

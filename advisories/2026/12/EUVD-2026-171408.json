@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/ireader/media-server/security/advisories/GHSA-f23x-5p3j-hr87\nhttps://github.com/ireader/media-server/blob/v1.0.0/librtp/payload/rtp-av1-unpack.c#L160-L190\nhttps://github.com/ireader/media-server/blob/v1.0.0/librtp/payload/rtp-av1-unpack.c#L340-L367\nhttps://www.vulncheck.com/advisories/ireader-media-server-through-1.0.0-buffer-underwrite-via-librtp-av1-unpacker\n",
-  "aliases": "CVE-2026-162883\n",
+  "aliases": "GHSA-pfqp-q2v6-f9v7\nCVE-2026-162883\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

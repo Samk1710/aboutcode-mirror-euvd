@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-c4g9-gpj4-px9c\nhttps://github.com/BaaRai/ARTEX/commit/8bb3ddeb84ba19ae89c4e9aabab804c9b0a0a2ad\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.7.1-before-0.7.3-evidence-gate-bypass-via-forged-capability-verified-flag\n",
-  "aliases": "CVE-2026-162814\n",
+  "aliases": "GHSA-jhgc-xmwx-4mxh\nCVE-2026-162814\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

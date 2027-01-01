@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/polterguy/magic/security/advisories/GHSA-8vp3-87h4-27jc\nhttps://github.com/polterguy/magic/commit/a2e07fae642229cc8582c0cd41f66ff4d03fb455\nhttps://github.com/polterguy/magic/releases/tag/v23.5.19\nhttps://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-pdf.get.hl#L12-L28\nhttps://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-txt.get.hl#L12-L28\nhttps://www.vulncheck.com/advisories/magic-before-23.5.19-unauthenticated-path-traversal-via-download-pdf-and-download-txt\n",
-  "aliases": "CVE-2026-162879\n",
+  "aliases": "GHSA-m9mv-5cq4-xpmc\nCVE-2026-162879\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

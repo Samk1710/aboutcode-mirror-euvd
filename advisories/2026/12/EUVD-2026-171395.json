@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j\nhttps://github.com/oauth2-proxy/oauth2-proxy/commit/bea3f04bf87b93f5354f392fe2216a88e6031350\nhttps://github.com/oauth2-proxy/oauth2-proxy/releases/tag/v7.15.5\nhttps://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616\nhttps://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61\nhttps://www.vulncheck.com/advisories/oauth2-proxy-7.5.1-before-7.15.5-authentication-bypass-via-skip-auth-path-matching\n",
-  "aliases": "CVE-2026-162896\n",
+  "aliases": "GHSA-f5rx-hcqc-6wxf\nCVE-2026-162896\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

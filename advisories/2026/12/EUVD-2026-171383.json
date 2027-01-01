@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/DRYTRIX/TimeTracker/security/advisories/GHSA-w92m-289h-vxph\nhttps://github.com/DRYTRIX/TimeTracker/commit/fc8d100f08686b1cd9974e3e00f0780b8f7b6c54\nhttps://github.com/DRYTRIX/TimeTracker/releases/tag/v5.26.0\nhttps://github.com/DRYTRIX/TimeTracker/blob/v5.25.2/app/routes/integrations.py#L164-L172\nhttps://github.com/DRYTRIX/TimeTracker/blob/v5.25.2/app/routes/integrations.py#L336-L338\nhttps://www.vulncheck.com/advisories/drytrix-timetracker-5.8.3-before-5.26.0-missing-authorization-via-global-integration-oauth-callback\n",
-  "aliases": "CVE-2026-162874\n",
+  "aliases": "GHSA-6hxv-q43c-xjj9\nCVE-2026-162874\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

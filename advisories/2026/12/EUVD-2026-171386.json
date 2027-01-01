@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/467659\nhttps://vuldb.com/vuln/467659/cti\nhttps://vuldb.com/cve/CVE-2026-162555\nhttps://vuldb.com/submit/1171375\nhttps://github.com/qwq-nm/CVE/tree/main/CVE32\nhttps://www.tenda.com.cn/\n",
-  "aliases": "CVE-2026-162555\n",
+  "aliases": "GHSA-98c4-4hxp-gjwm\nCVE-2026-162555\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

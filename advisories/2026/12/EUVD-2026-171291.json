@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/467657\nhttps://vuldb.com/vuln/467657/cti\nhttps://vuldb.com/cve/CVE-2026-162553\nhttps://vuldb.com/submit/1171367\nhttps://github.com/open5gs/open5gs/issues/5303\nhttps://github.com/open5gs/open5gs/issues/5217\nhttps://github.com/user-attachments/files/36194857/10.zip\nhttps://github.com/open5gs/open5gs/commit/eb6f0fd465825328ee450a5b557a48278a61cd77\nhttps://github.com/open5gs/open5gs/\n",
-  "aliases": "CVE-2026-162553\n",
+  "aliases": "GHSA-42pv-mh8w-q63v\nCVE-2026-162553\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

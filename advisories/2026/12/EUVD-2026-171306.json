@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fgph-gvq2-28gv\nhttps://github.com/BaaRai/ARTEX/commit/1a5acbafdae01c1a8bac894d850458ef9ead3668\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.6.0-before-0.7.3-guard-bypass-via-executeextratool-in-newtargetonly\n",
-  "aliases": "CVE-2026-162816\n",
+  "aliases": "GHSA-33qr-3r3q-j2cw\nCVE-2026-162816\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

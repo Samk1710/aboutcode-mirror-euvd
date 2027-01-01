@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/467658\nhttps://vuldb.com/vuln/467658/cti\nhttps://vuldb.com/cve/CVE-2026-162554\nhttps://vuldb.com/submit/1171374\nhttps://github.com/qwq-nm/CVE/tree/main/CVE31\nhttps://www.tenda.com.cn/\n",
-  "aliases": "CVE-2026-162554\n",
+  "aliases": "CVE-2026-162554\nGHSA-f864-gf87-9wg3\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

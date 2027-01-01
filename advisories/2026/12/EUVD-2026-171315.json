@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-pjr4-8mj4-3r2m\nhttps://github.com/BaaRai/ARTEX/commit/1a5acbafdae01c1a8bac894d850458ef9ead3668\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-built-in-rm-deny-rule-bypass-via-option-permutation\n",
-  "aliases": "CVE-2026-162825\n",
+  "aliases": "GHSA-pw52-r855-xf49\nCVE-2026-162825\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

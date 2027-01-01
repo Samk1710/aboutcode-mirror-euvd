@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-pvm4-cqq9-43gf\nhttps://github.com/BaaRai/ARTEX/commit/ff4c32097aa87881b6e71fc947f429dbf93e2af7\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-0.7.2-shared-browser-filename-argument-guard-bypass-leading-to-rce\n",
-  "aliases": "CVE-2026-162826\n",
+  "aliases": "GHSA-58j5-3w82-4phm\nCVE-2026-162826\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-rh6h-27q3-r5hw\nhttps://github.com/BaaRai/ARTEX/commit/b9eff992c37f768f28336bd7851a4d42a8ac21a5\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.7.1-before-0.7.3-sandbox-egress-bypass-via-exact-domain-rules\n",
-  "aliases": "CVE-2026-162828\n",
+  "aliases": "GHSA-cx5x-7pph-2877\nCVE-2026-162828\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/Dolibarr/dolibarr/pull/44649\nhttps://github.com/Dolibarr/dolibarr/commit/63c7ba0bb70d488dbd07141dc7bfcc3e43e83edd\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L105-L113\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L294-L302\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L355-L368\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/user/class/user.class.php#L620-L650\nhttps://www.vulncheck.com/advisories/dolibarr-erp-crm-18.0.0-through-24.0.4-authentication-bypass-via-google-oauth-callback\n",
-  "aliases": "CVE-2026-162901\n",
+  "aliases": "CVE-2026-162901\nGHSA-cg89-42h7-9c3p\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-92gq-pmwq-3qcw\nhttps://github.com/BaaRai/ARTEX/commit/3b22b388caee733a343815cab7a5553b32042590\nhttps://github.com/BaaRai/ARTEX/commit/cd420f6f73d5f4529c4e904b41bada23dbc91b2f\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-credential-exposure-via-custom-http-tool-url-userinfo\n",
-  "aliases": "CVE-2026-162813\n",
+  "aliases": "CVE-2026-162813\nGHSA-h2h7-56w8-4rpc\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

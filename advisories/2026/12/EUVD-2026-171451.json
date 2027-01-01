@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/weaviate/weaviate/pull/12930\nhttps://github.com/weaviate/weaviate/releases/tag/v1.39.3\nhttps://github.com/weaviate/security-hall-of-fame\n",
-  "aliases": "CVE-2026-162909\n",
+  "aliases": "CVE-2026-162909\nGHSA-5v87-cx87-pqw9\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

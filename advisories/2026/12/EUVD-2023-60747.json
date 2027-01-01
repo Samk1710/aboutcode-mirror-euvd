@@ -10,7 +10,7 @@
   "references": "https://github.com/EventSource/eventsource/issues/322\nhttps://github.com/EventSource/eventsource/commit/372d387b0ca0046e798f272bbe8f42a002103c3a\nhttps://github.com/EventSource/eventsource/commit/a9f213ed097754563b95803d66eebffebe2b276d\nhttps://github.com/EventSource/eventsource/releases/tag/v3.0.0\nhttps://github.com/EventSource/eventsource/releases/tag/v2.0.3\nhttps://github.com/EventSource/eventsource/blob/v2.0.2/lib/eventsource.js#L104-L106\nhttps://www.vulncheck.com/advisories/eventsource-1.0.0-before-3.0.0-improper-certificate-validation-via-eventsource-constructor\n",
   "aliases": "GHSA-cgp9-jfc9-x8jf\nCVE-2023-54430\n",
   "assigner": "VulnCheck",
-  "epss": 0.37,
+  "epss": 0.4,
   "enisaIdProduct": [
     {
       "id": "94e70b00-7c87-3f34-8216-5f31bf45ed9e",

@@ -10,7 +10,7 @@
   "references": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD\nhttps://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7\n",
   "aliases": "GHSA-g874-wh2f-r32g\nCVE-2026-136270\n",
   "assigner": "glibc",
-  "epss": 0.23,
+  "epss": 0.25,
   "enisaIdProduct": [
     {
       "id": "81a20671-d510-3aae-b760-e3d6a270cddf",

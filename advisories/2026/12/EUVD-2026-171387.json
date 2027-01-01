@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
   "references": "https://github.com/yudaocode/yudao-mall-uniapp/commit/fb84c3b4e1ef80d48ae7d68b3782726bc05b8609\nhttps://github.com/yudaocode/yudao-mall-uniapp/releases/tag/v2026.11\n",
-  "aliases": "CVE-2026-162877\n",
+  "aliases": "CVE-2026-162877\nGHSA-jfpx-vp57-mrpm\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

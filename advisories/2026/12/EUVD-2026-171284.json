@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-2356-2275-mcx4\nhttps://github.com/BaaRai/ARTEX/commit/1a5acbafdae01c1a8bac894d850458ef9ead3668\nhttps://github.com/BaaRai/ARTEX/commit/8986759142024b764e80f9cbdd6523998dc6f6bc\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.7.1-before-0.7.3-domain-block-rule-bypass-via-idna-refused-labels\n",
-  "aliases": "CVE-2026-162804\n",
+  "aliases": "GHSA-jj36-j483-q9f4\nCVE-2026-162804\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/croffasia/itsaplan/security/advisories/GHSA-hg85-39c4-qm6q\nhttps://github.com/croffasia/itsaplan/blob/v2.2.0/packages/auth/src/index.ts#L91-L96\nhttps://github.com/croffasia/itsaplan/blob/v2.2.0/packages/auth/src/index.ts#L1149-L1152\nhttps://www.vulncheck.com/advisories/itsaplan-through-2.2.0-authentication-rate-limit-bypass-via-x-forwarded-for-header\n",
-  "aliases": "CVE-2026-162892\n",
+  "aliases": "GHSA-gh35-5p9r-g8g9\nCVE-2026-162892\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

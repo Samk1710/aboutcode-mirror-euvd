@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
   "references": "https://vuldb.com/vuln/467637\nhttps://vuldb.com/vuln/467637/cti\nhttps://vuldb.com/cve/CVE-2026-162543\nhttps://vuldb.com/submit/1169478\nhttps://github.com/vgmstream/vgmstream/issues/2101\nhttps://github.com/vgmstream/vgmstream/\n",
-  "aliases": "CVE-2026-162543\n",
+  "aliases": "CVE-2026-162543\nGHSA-mrc3-hh4m-3xrc\n",
   "assigner": "VulDB",
   "epss": 0.0,
   "enisaIdProduct": [

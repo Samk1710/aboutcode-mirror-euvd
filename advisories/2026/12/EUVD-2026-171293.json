@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/HoosatNetwork/HTND/commit/8bc25e0d9a3d6a9c23d5bf3dc776b9444a02d9c0\nhttps://github.com/HoosatNetwork/HTND/releases/tag/v2.18.2\nhttps://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-02.md\n",
-  "aliases": "CVE-2026-162871\n",
+  "aliases": "GHSA-m7qp-7h6h-3fq4\nCVE-2026-162871\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

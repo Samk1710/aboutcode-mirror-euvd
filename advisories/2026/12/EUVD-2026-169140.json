@@ -10,7 +10,7 @@
   "references": "https://github.com/mikopbx/Core/commit/8ff1d52a1d2933dcf8b398dde0bebe9899b910fe\nhttps://github.com/mikopbx/Core/releases/tag/2026.12.32\nhttps://github.com/mikopbx/Core/security/advisories/GHSA-29cw-5q24-xq86\nhttps://github.com/mikopbx/Core/security/advisories/GHSA-v6rc-m82g-g2hx\nhttps://www.vulncheck.com/advisories/mikopbx-2026.11.1-unauthenticated-path-traversal-via-cdr-v2-playback-endpoint\n",
   "aliases": "CVE-2026-160790\nGHSA-qq67-5hh9-95qr\n",
   "assigner": "VulnCheck",
-  "epss": 1.12,
+  "epss": 1.38,
   "enisaIdProduct": [
     {
       "id": "87dd4a26-f9a9-38d5-ab0d-35c25dca2723",

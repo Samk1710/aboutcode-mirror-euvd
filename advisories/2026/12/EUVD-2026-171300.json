@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-73vq-6ppj-rpvv\nhttps://github.com/BaaRai/ARTEX/commit/fd4f937270747012fd4daea9ffa109b8df74adff\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.7.1-before-0.7.3-egress-deny-bypass-via-nat64-6to4-addresses\n",
-  "aliases": "CVE-2026-162810\n",
+  "aliases": "CVE-2026-162810\nGHSA-gfq4-9379-jxmg\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://blog.koga.ar/posts/opensign-signer-account-takeover-and-pkcs7-signature-forgery/\nhttps://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/pdf/PDF.js#L388-L418\nhttps://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/pdf/PDF.js#L457-L471\nhttps://www.vulncheck.com/advisories/opensign-2.3.2-through-3.3.3-missing-authentication-via-signpdf-cloud-function\n",
-  "aliases": "CVE-2026-162875\n",
+  "aliases": "GHSA-wwwv-26m3-mx33\nCVE-2026-162875\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

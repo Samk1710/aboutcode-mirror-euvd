@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-wfhx-x3f7-g5pw\nhttps://github.com/BaaRai/ARTEX/commit/b9eff992c37f768f28336bd7851a4d42a8ac21a5\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-session-cookie-leak-via-spider-mpa-py\n",
-  "aliases": "CVE-2026-162833\n",
+  "aliases": "CVE-2026-162833\nGHSA-8wr4-9q53-w5x4\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

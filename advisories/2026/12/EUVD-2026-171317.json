@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-q9px-hg3x-8mwp\nhttps://github.com/BaaRai/ARTEX/commit/ab7de6e39150045bcc83df2647aa8289d25c0450\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-memory-exhaustion-via-uncapped-sse-stream-capture\n",
-  "aliases": "CVE-2026-162827\n",
+  "aliases": "CVE-2026-162827\nGHSA-mjpq-fjh2-c6qm\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

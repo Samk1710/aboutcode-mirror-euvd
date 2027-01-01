@@ -10,7 +10,7 @@
   "references": "https://github.com/DRYTRIX/TimeTracker/security/advisories/GHSA-hjgm-jwhc-pfmg\nhttps://github.com/DRYTRIX/TimeTracker/commit/c3151dd06f96c8d05474564b4cee1dadc7d28748\nhttps://github.com/DRYTRIX/TimeTracker/releases/tag/v5.25.1\nhttps://github.com/DRYTRIX/TimeTracker/blob/v5.25.0/app/routes/api_v1_invoices.py#L592-L606\nhttps://www.vulncheck.com/advisories/drytrix-timetracker-5.21.0-before-5.25.1-authorization-bypass-via-send-sdi-endpoint\n",
   "aliases": "CVE-2026-161573\nGHSA-f4jm-g67q-g26v\n",
   "assigner": "VulnCheck",
-  "epss": 0.0,
+  "epss": 0.37,
   "enisaIdProduct": [
     {
       "id": "1dcdfb76-d723-3a27-8584-4ccf51bcbae8",

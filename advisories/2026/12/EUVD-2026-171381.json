@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/HoosatNetwork/htn-stratum-bridge/commit/836bb34176839e16dcc0616fcd039698c448ad83\nhttps://github.com/HoosatNetwork/htn-stratum-bridge/releases/tag/v1.8.1\nhttps://github.com/Evern00b-fi/htn-research/blob/main/security/HTN-SA-05.md\n",
-  "aliases": "CVE-2026-162876\n",
+  "aliases": "GHSA-pf73-j4r5-6g9x\nCVE-2026-162876\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/YFGaia/dify-plus/issues/143\nhttps://github.com/YFGaia/dify-plus/commit/4253761dcd8e0769214c31054150d01723321aa5\nhttps://github.com/YFGaia/dify-plus/releases/tag/1.21.1-plus.2\nhttps://github.com/YFGaia/dify-plus/blob/1.17.1-plus.1/api/services/ding_talk_extend.py#L242-L286\nhttps://github.com/YFGaia/dify-plus/blob/1.17.1-plus.1/api/controllers/console/app/ding_talk_extend.py#L16-L61\nhttps://www.vulncheck.com/advisories/dify-plus-before-1.21.1-plus.2-account-takeover-via-dingtalk-login-email-binding\n",
-  "aliases": "CVE-2026-162881\n",
+  "aliases": "CVE-2026-162881\nGHSA-ghr8-wvh8-4fpm\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

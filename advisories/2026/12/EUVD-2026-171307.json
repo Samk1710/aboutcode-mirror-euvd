@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-g4mw-cg56-22h8\nhttps://github.com/BaaRai/ARTEX/commit/c60d8e8367c902777283f9fa4d842cb30649ba3a\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-cross-task-information-disclosure-via-traffic-search-and-traffic-get\n",
-  "aliases": "CVE-2026-162817\n",
+  "aliases": "GHSA-9cvc-phhc-gh47\nCVE-2026-162817\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/DRYTRIX/TimeTracker/security/advisories/GHSA-vggp-r89r-qvg7\nhttps://github.com/DRYTRIX/TimeTracker/commit/c3151dd06f96c8d05474564b4cee1dadc7d28748\nhttps://github.com/DRYTRIX/TimeTracker/releases/tag/v5.25.1\nhttps://github.com/DRYTRIX/TimeTracker/blob/v5.25.0/app/routes/api_v1.py#L4096-L4098\nhttps://github.com/DRYTRIX/TimeTracker/blob/v5.25.0/app/utils/api_object_auth.py#L150-L156\nhttps://www.vulncheck.com/advisories/drytrix-timetracker-4.0.0-before-5.25.1-missing-authorization-via-api-v1-inventory-endpoints\n",
-  "aliases": "CVE-2026-162873\n",
+  "aliases": "CVE-2026-162873\nGHSA-vw4r-g4mv-rm5j\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

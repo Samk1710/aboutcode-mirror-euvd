@@ -8,7 +8,7 @@
   "baseScoreVersion": "3.1",
   "baseScoreVector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
   "references": "https://github.com/casdoor/casdoor/pull/5668\nhttps://github.com/casdoor/casdoor/commit/06bdb087514edc65c5e0471a10e19444fa7f059e\nhttps://github.com/casdoor/casdoor/releases/tag/v3.128.0\nhttps://turingpoint.de/advisories/tp-2026-036/\n",
-  "aliases": "CVE-2026-52352\n",
+  "aliases": "CVE-2026-52352\nGHSA-h37f-6jrj-949c\n",
   "assigner": "mitre",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-4rw7-fmfh-3qqq\nhttps://github.com/BaaRai/ARTEX/commit/fb082dc3d45e6cbf05230d83ca9c40b38318f3a4\nhttps://github.com/BaaRai/ARTEX/releases/tag/v0.7.3\nhttps://www.vulncheck.com/advisories/baarai-artex-from-0.5.1-before-0.7.3-login-rate-limit-bypass-via-ipv6-rotation\n",
-  "aliases": "CVE-2026-162808\n",
+  "aliases": "CVE-2026-162808\nGHSA-wxjf-c7c7-j26g\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [
