@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/SimonCropp/MarkdownSnippets/pull/919\nhttps://github.com/SimonCropp/MarkdownSnippets/commit/08f771998ee5a32ea92ed9f4a3c866ba17a42cca\nhttps://github.com/SimonCropp/MarkdownSnippets/releases/tag/31.0.0\nhttps://github.com/SimonCropp/MarkdownSnippets/blob/30.0.1/src/MarkdownSnippets/Processing/RelativeFile.cs#L3-L44\nhttps://github.com/SimonCropp/MarkdownSnippets/blob/30.0.1/src/MarkdownSnippets/Processing/IncludeProcessor.cs#L126\nhttps://www.vulncheck.com/advisories/CVE-2026-163759\n",
-  "aliases": "CVE-2026-163759\n",
+  "aliases": "GHSA-x842-89f3-cwr3\nCVE-2026-163759\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

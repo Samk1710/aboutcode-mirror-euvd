@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/1Panel-dev/MaxKB/commit/04d95c35c7097633f4f8573d7b60a236d7778a8d\nhttps://github.com/1Panel-dev/MaxKB/releases/tag/v3.1.0\nhttps://github.com/1Panel-dev/MaxKB/blob/v3.0.0/apps/knowledge/serializers/document.py#L1266-L1297\nhttps://github.com/1Panel-dev/MaxKB/blob/v3.0.0/apps/knowledge/services/document_cleanup.py#L114-L136\nhttps://github.com/1Panel-dev/MaxKB/blob/v2.10.11-lts/apps/knowledge/serializers/document.py#L832-L838\nhttps://www.vulncheck.com/advisories/CVE-2026-163742\n",
-  "aliases": "CVE-2026-163742\n",
+  "aliases": "CVE-2026-163742\nGHSA-96h5-fhmh-rvr5\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

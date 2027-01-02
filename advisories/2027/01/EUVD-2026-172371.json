@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/marcpope/cortendesk/releases/tag/v1.24.3\nhttps://github.com/marcpope/cortendesk/commit/ce6248a30c845abeed2da4c9039eaa68d49258d0\nhttps://github.com/marcpope/cortendesk/releases/tag/v2.0.0-beta.7\nhttps://github.com/marcpope/cortendesk/blob/v1.24.2/app/Http/Controllers/Api/SyncController.php#L113-L143\nhttps://github.com/marcpope/cortendesk/blob/v1.24.2/app/Http/Controllers/Api/SyncController.php#L193-L197\nhttps://www.vulncheck.com/advisories/CVE-2026-163749\n",
-  "aliases": "CVE-2026-163749\n",
+  "aliases": "CVE-2026-163749\nGHSA-m48w-wh32-4g63\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

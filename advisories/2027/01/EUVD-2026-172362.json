@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/Dolibarr/dolibarr/pull/44939\nhttps://github.com/Dolibarr/dolibarr/commit/5d83bee60d62730b0ebcf5897d996ffe096af1da\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/login/functions_ldap.php#L140-L157\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/main.inc.php#L845\nhttps://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/dav/fileserver.php#L150-L155\nhttps://www.vulncheck.com/advisories/CVE-2026-163740\n",
-  "aliases": "CVE-2026-163740\n",
+  "aliases": "GHSA-p8q6-wvc4-q7xm\nCVE-2026-163740\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

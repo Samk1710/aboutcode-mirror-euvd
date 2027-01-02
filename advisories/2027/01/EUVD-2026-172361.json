@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/mindee/doctr/issues/2323\nhttps://github.com/mindee/doctr/blob/v1.2.0/doctr/datasets/datasets/base.py#L84-L120\nhttps://www.vulncheck.com/advisories/CVE-2026-163739\n",
-  "aliases": "CVE-2026-163739\n",
+  "aliases": "CVE-2026-163739\nGHSA-q7w4-6hfp-pp8h\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

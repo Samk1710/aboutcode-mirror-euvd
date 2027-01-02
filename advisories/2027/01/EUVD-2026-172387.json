@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/Arcenox-co/TickerQ/pull/935\nhttps://github.com/Arcenox-co/TickerQ/commit/8485c38906b1ee3b51daf2f45d34c46c372bbbba\nhttps://github.com/Arcenox-co/TickerQ/releases/tag/v10.6.1\nhttps://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ.Dashboard/Hubs/TickerQNotificationHub.cs#L25-L50\nhttps://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ.Dashboard/Hubs/TickerQNotificationHubSender.cs#L101-L105\nhttps://github.com/Arcenox-co/TickerQ/blob/v10.6.0/src/TickerQ/Src/BackgroundServices/TickerQSchedulerBackgroundService.cs#L387-L397\nhttps://www.vulncheck.com/advisories/CVE-2026-163765\n",
-  "aliases": "CVE-2026-163765\n",
+  "aliases": "GHSA-7mj2-x758-x234\nCVE-2026-163765\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

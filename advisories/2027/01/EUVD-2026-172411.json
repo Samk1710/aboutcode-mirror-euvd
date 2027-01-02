@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/aleksey-hoffman/sigma-file-manager/security/advisories/GHSA-w929-3rg3-m6g7\nhttps://github.com/aleksey-hoffman/sigma-file-manager/commit/81f262b85431a3ae2e12227ebef11fb503e9d11f\nhttps://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.4.0\nhttps://github.com/aleksey-hoffman/sigma-file-manager/blob/v2.3.0/src-tauri/src/archive/extract.rs#L314-L333\nhttps://github.com/EnisAksu/Argonis/blob/main/CVEs/SigmaFileManager/SigmaFileManager_MoTW_Bypass.md\nhttps://www.vulncheck.com/advisories/CVE-2026-163789\n",
-  "aliases": "CVE-2026-163789\n",
+  "aliases": "GHSA-mw67-32j6-jchp\nCVE-2026-163789\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

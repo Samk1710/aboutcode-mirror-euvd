@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
   "references": "https://github.com/DuendeSoftware/products/security/advisories/GHSA-hhqg-4hp5-4v5h\nhttps://github.com/DuendeSoftware/products/commit/8c43bb5839252ea07b7e5f9344d9c6315ecd7514\nhttps://github.com/DuendeSoftware/products/releases/tag/is-8.0.11\nhttps://github.com/DuendeSoftware/products/blob/is-8.0.10/identity-server/src/IdentityServer/Internal/Saml/Sp/Bindings/Saml2RedirectBinding.cs#L147-L170\nhttps://github.com/DuendeSoftware/products/blob/is-8.0.10/identity-server/src/IdentityServer/Internal/Saml/Sp/Helpers/QueryStringHelper.cs#L15-L43\nhttps://www.vulncheck.com/advisories/CVE-2026-163766\n",
-  "aliases": "CVE-2026-163766\n",
+  "aliases": "GHSA-82hv-f8p8-pc83\nCVE-2026-163766\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

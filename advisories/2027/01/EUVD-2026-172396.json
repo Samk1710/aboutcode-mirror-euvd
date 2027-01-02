@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/files-community/Files/pull/19490\nhttps://github.com/files-community/Files/commit/3558142eb022731628dbcce8ba31901dc1517a6e\nhttps://github.com/files-community/Files/blob/v4.4/src/Files.App/Services/Storage/StorageArchiveService.cs#L127-L204\nhttps://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/Files/Files_MoTW_Bypass.md\nhttps://www.vulncheck.com/advisories/CVE-2026-163774\n",
-  "aliases": "CVE-2026-163774\n",
+  "aliases": "GHSA-wrq8-rr3h-x4c7\nCVE-2026-163774\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

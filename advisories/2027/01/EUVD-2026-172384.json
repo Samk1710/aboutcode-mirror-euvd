@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/ruby/rdoc/security/advisories/GHSA-f2h7-gh53-jh39\nhttps://github.com/ruby/rdoc/commit/ebfb6aa4715632f52897763e4c57bfb9324f9263\nhttps://github.com/ruby/rdoc/releases/tag/v8.2.0\nhttps://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/server.rb#L178-L180\nhttps://www.vulncheck.com/advisories/CVE-2026-163762\n",
-  "aliases": "CVE-2026-163762\n",
+  "aliases": "GHSA-gfmq-7xwr-549g\nCVE-2026-163762\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

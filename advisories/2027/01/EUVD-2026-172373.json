@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/halo-dev/halo/security/advisories/GHSA-gj52-hph7-p84x\nhttps://github.com/halo-dev/halo/pull/10986\nhttps://github.com/halo-dev/halo/commit/62417acf604dcd3a9002be8a95be4696b58d2adc\nhttps://github.com/halo-dev/halo/releases/tag/v2.28.2\nhttps://github.com/halo-dev/halo/blob/v2.28.1/application/src/main/java/run/halo/app/security/HaloServerRequestCache.java#L44-L52\nhttps://github.com/halo-dev/halo/blob/v2.28.1/application/src/main/java/run/halo/app/security/HaloServerRequestCache.java#L89-L100\nhttps://www.vulncheck.com/advisories/CVE-2026-163751\n",
-  "aliases": "CVE-2026-163751\n",
+  "aliases": "CVE-2026-163751\nGHSA-6f4g-xp38-5f45\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

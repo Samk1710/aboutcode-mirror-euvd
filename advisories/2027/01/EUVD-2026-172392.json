@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/fastavro/fastavro/issues/975\nhttps://github.com/fastavro/fastavro/commit/009d52848b2bdd9bce17e3b17829aec1ef51d606\nhttps://github.com/fastavro/fastavro/releases/tag/1.16.0\nhttps://github.com/fastavro/fastavro/blob/1.15.0/fastavro/_read.pyx#L450-L500\nhttps://www.vulncheck.com/advisories/CVE-2026-163770\n",
-  "aliases": "CVE-2026-163770\n",
+  "aliases": "GHSA-7249-p7w2-5779\nCVE-2026-163770\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

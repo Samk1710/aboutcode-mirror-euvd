@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
   "references": "https://github.com/LibreSign/libresign/security/advisories/GHSA-vvv2-xwm7-2qcq\nhttps://github.com/LibreSign/libresign/commit/b66d66ac55349aba501e70a3b42da0953bfc901b\nhttps://github.com/LibreSign/libresign/commit/176c62a663521b8f583ae4c53d9cae41132d0cf6\nhttps://github.com/LibreSign/libresign/commit/996639d91e86f7d19404ed869b060c891ce062d1\nhttps://github.com/LibreSign/libresign/releases/tag/v15.0.13\nhttps://github.com/LibreSign/libresign/blob/v15.0.12/lib/Service/Crl/CrlRevocationChecker.php#L284-L318\nhttps://github.com/LibreSign/libresign/blob/v15.0.12/lib/Controller/FileController.php#L171-L176\nhttps://www.vulncheck.com/advisories/CVE-2026-163763\n",
-  "aliases": "CVE-2026-163763\n",
+  "aliases": "CVE-2026-163763\nGHSA-564p-m3fc-4pv7\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

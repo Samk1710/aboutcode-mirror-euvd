@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/ExtractNow/ExtractNow_MoTW_Bypass.md\nhttps://www.extractnow.com/\nhttps://www.vulncheck.com/advisories/CVE-2026-163775\n",
-  "aliases": "CVE-2026-163775\n",
+  "aliases": "GHSA-ch6h-v8x9-79m4\nCVE-2026-163775\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/pyscada/PyScada/issues/223\nhttps://github.com/pyscada/PyScada/blob/v0.8.3/pyscada/hmi/views.py#L651-L658\nhttps://www.vulncheck.com/advisories/CVE-2027-26554\n",
-  "aliases": "CVE-2027-26554\n",
+  "aliases": "GHSA-6f3h-c956-j3fh\nCVE-2027-26554\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

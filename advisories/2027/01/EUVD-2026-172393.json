@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/iOfficeAI/OfficeCLI/commit/970426a521c15221b04bb15ae2a36e938d479962\nhttps://github.com/iOfficeAI/OfficeCLI/releases/tag/v1.0.169\nhttps://github.com/iOfficeAI/OfficeCLI/blob/v1.0.168/src/officecli/Core/SsrfGuard.cs#L110-L139\nhttps://www.vulncheck.com/advisories/CVE-2026-163771\n",
-  "aliases": "CVE-2026-163771\n",
+  "aliases": "CVE-2026-163771\nGHSA-g5jq-83g4-vmqh\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

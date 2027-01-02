@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/mailjet/mailjet-apiv3-php/pull/338\nhttps://github.com/mailjet/mailjet-apiv3-php/commit/9e65e851808c025b90dc27134c08b823fa7a5f50\nhttps://github.com/mailjet/mailjet-apiv3-php/releases/tag/v1.6.9\nhttps://github.com/mailjet/mailjet-apiv3-php/blob/v1.6.8/src/Mailjet/Client.php#L330-L345\nhttps://www.vulncheck.com/advisories/CVE-2026-163748\n",
-  "aliases": "CVE-2026-163748\n",
+  "aliases": "GHSA-xp77-x2h7-qqg9\nCVE-2026-163748\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

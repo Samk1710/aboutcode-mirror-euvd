@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/scrapy/scrapy/security/advisories/GHSA-q7wc-mr9r-gcjh\nhttps://github.com/scrapy/scrapy/commit/2b30fee435639c6194998219f97e7c00e22a49fa\nhttps://github.com/scrapy/scrapy/releases/tag/2.20.0\nhttps://github.com/scrapy/scrapy/blob/2.19.0/scrapy/spiders/sitemap.py#L69-L117\nhttps://github.com/scrapy/scrapy/blob/2.19.0/scrapy/linkextractors/__init__.py#L123-L124\nhttps://www.vulncheck.com/advisories/CVE-2026-163769\n",
-  "aliases": "CVE-2026-163769\n",
+  "aliases": "CVE-2026-163769\nGHSA-m97v-jjrr-jg69\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

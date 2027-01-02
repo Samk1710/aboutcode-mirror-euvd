@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/php-http/message/security/advisories/GHSA-3586-q26c-8wh6\nhttps://github.com/php-http/message/commit/c504ec151dc50d32f9f86af18caa37bd4b3b5bf4\nhttps://github.com/php-http/message/releases/tag/1.17.0\nhttps://github.com/php-http/message/blob/1.16.2/src/Cookie.php#L293-L306\nhttps://www.vulncheck.com/advisories/CVE-2026-163755\n",
-  "aliases": "CVE-2026-163755\n",
+  "aliases": "CVE-2026-163755\nGHSA-r53v-pq5r-pr69\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x\nhttps://github.com/WGDashboard/WGDashboard/commit/0a9f37cd2eee67af9440370a0525e48c23501656\nhttps://github.com/WGDashboard/WGDashboard/releases/tag/v4.3.5\nhttps://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/modules/DashboardClients.py#L418-L460\nhttps://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/client.py#L98-L160\nhttps://www.vulncheck.com/advisories/CVE-2026-163768\n",
-  "aliases": "CVE-2026-163768\n",
+  "aliases": "GHSA-xjvq-r98v-8cqx\nCVE-2026-163768\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

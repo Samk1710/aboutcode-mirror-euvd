@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/lukr54/cram/commit/fde940ef330973bdec99e4b3aa5aff717e885be7\nhttps://github.com/lukr54/cram/releases/tag/v2.0.2\nhttps://github.com/lukr54/cram/blob/v2.0.1/crates/cram-core/src/engine/quarantine.rs#L113-L121\nhttps://github.com/EnisAksu/Argonis/blob/f4fc930cb8c276f23dc6a4f21a4a1133a1e5b6ca/CVEs/Cram/Cram_MoTW_Bypass.md\nhttps://www.vulncheck.com/advisories/CVE-2026-163772\n",
-  "aliases": "CVE-2026-163772\n",
+  "aliases": "GHSA-xhr3-8vgj-5c3q\nCVE-2026-163772\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

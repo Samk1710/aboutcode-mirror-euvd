@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/fesiong/anqicms/security/advisories/GHSA-6rj5-4qcm-r6gq\nhttps://github.com/fesiong/anqicms/commit/6caaddb898ac30bb43ede99a399c4751a46339b4\nhttps://github.com/fesiong/anqicms/releases/tag/v3.9.1\nhttps://github.com/fesiong/anqicms/blob/v3.8.6/provider/transfer.go#L921-L985\nhttps://www.vulncheck.com/advisories/CVE-2026-163752\n",
-  "aliases": "CVE-2026-163752\n",
+  "aliases": "GHSA-p78c-j6cj-c4c9\nCVE-2026-163752\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

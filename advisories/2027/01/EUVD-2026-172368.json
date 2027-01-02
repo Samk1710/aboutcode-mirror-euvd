@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/tomas/needle/security/advisories/GHSA-6h6v-wwpx-f4wr\nhttps://github.com/tomas/needle/commit/1b047ac9cd966e865f0bd995e65c767280d0716a\nhttps://github.com/tomas/needle/commit/ab82c746eba011e243773b1b5e65c8e342e588e3\nhttps://github.com/tomas/needle/blob/v3.5.0/lib/needle.js#L250-L264\nhttps://www.vulncheck.com/advisories/CVE-2026-163746\n",
-  "aliases": "CVE-2026-163746\n",
+  "aliases": "CVE-2026-163746\nGHSA-gmhx-vx7w-69jm\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

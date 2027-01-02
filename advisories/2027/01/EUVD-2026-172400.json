@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/EnisAksu/Argonis/blob/main/CVEs/arc/arc_MoTW_Bypass.md\nhttps://github.com/mholt/archiver/blob/v3.5.1/archiver.go#L292-L314\nhttps://www.vulncheck.com/advisories/CVE-2026-163778\n",
-  "aliases": "CVE-2026-163778\n",
+  "aliases": "CVE-2026-163778\nGHSA-jf7v-xhv3-2j7c\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

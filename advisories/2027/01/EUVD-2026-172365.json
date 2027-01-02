@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/ruby/rdoc/security/advisories/GHSA-r7hm-9qmr-qfh4\nhttps://github.com/ruby/rdoc/commit/2d2163bb24d8e3f52050b28610b6b6fab748de3f\nhttps://github.com/ruby/rdoc/releases/tag/v8.2.0\nhttps://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/ri/servlet.rb#L102-L109\nhttps://github.com/ruby/rdoc/blob/v8.1.0/lib/rdoc/ri/driver.rb#L1529\nhttps://www.vulncheck.com/advisories/CVE-2026-163743\n",
-  "aliases": "CVE-2026-163743\n",
+  "aliases": "GHSA-vqwx-6jqq-vrfp\nCVE-2026-163743\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

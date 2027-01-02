@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/Tyrrrz/YoutubeExplode/security/advisories/GHSA-jvp9-58vr-3hrm\nhttps://github.com/Tyrrrz/YoutubeExplode/commit/7c8e250f260293c3bf6dce78f6ab423cbc3d64bc\nhttps://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.5\nhttps://github.com/Tyrrrz/YoutubeExplode/blob/6.6.4/YoutubeExplode/Playlists/PlaylistId.cs#L30-L60\nhttps://www.vulncheck.com/advisories/CVE-2026-163764\n",
-  "aliases": "CVE-2026-163764\n",
+  "aliases": "GHSA-cc78-335x-x394\nCVE-2026-163764\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

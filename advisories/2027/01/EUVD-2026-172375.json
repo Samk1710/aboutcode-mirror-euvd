@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
   "references": "https://github.com/Ne-Lexa/php-zip/commit/50566e1d722162d7bc4e1ded085501027bc069d8\nhttps://github.com/Ne-Lexa/php-zip/blob/4.1.1/src/ZipFile.php#L355-L357\nhttps://github.com/Ne-Lexa/php-zip/blob/4.1.1/src/ZipFile.php#L438-L441\nhttps://www.vulncheck.com/advisories/CVE-2026-163753\n",
-  "aliases": "CVE-2026-163753\n",
+  "aliases": "GHSA-g55f-5f76-v9qh\nCVE-2026-163753\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

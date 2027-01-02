@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/yjid/kensaku/pull/282\nhttps://github.com/yjid/kensaku/commit/ded8d14981f83aa3d57778f3c1f95305fcba1f17\nhttps://github.com/yjid/kensaku/commit/319490a865d087fdcc27f667ddfe4d3bbdcba7ac\nhttps://github.com/yjid/kensaku/releases/tag/v1.0.21\nhttps://github.com/yjid/kensaku/blob/v1.0.20/src-tauri/src/agent/http.rs#L453-L475\nhttps://www.vulncheck.com/advisories/CVE-2026-163757\n",
-  "aliases": "CVE-2026-163757\n",
+  "aliases": "CVE-2026-163757\nGHSA-5p9v-c75g-pmmr\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

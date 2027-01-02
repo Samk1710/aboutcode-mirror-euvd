@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
   "references": "https://github.com/soxoj/maigret/pull/3768\nhttps://github.com/soxoj/maigret/commit/923349207d008b9d2e341e341873d56201aa84c9\nhttps://github.com/soxoj/maigret/releases/tag/v0.6.8\nhttps://github.com/soxoj/maigret/blob/v0.6.7/maigret/web/templates/base.html#L568-L592\nhttps://github.com/soxoj/maigret/blob/v0.6.7/maigret/web/app.py#L579-L581\nhttps://www.vulncheck.com/advisories/CVE-2026-163750\n",
-  "aliases": "CVE-2026-163750\n",
+  "aliases": "CVE-2026-163750\nGHSA-4p67-cm7c-6qhj\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

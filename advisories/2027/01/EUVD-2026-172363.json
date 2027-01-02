@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw\nhttps://github.com/LeeMangold/OpenGRC/commit/34a9696a1d8fbb6012027fa7df7ecbbd6b5f2c51\nhttps://github.com/LeeMangold/OpenGRC/releases/tag/v1.1.0\nhttps://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/routes/web.php#L69-L71\nhttps://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L80-L100\nhttps://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L260-L354\nhttps://www.vulncheck.com/advisories/CVE-2026-163741\n",
-  "aliases": "CVE-2026-163741\n",
+  "aliases": "GHSA-v2j7-c6gr-jm4w\nCVE-2026-163741\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

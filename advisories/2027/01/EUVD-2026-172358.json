@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/krayin/laravel-crm/commit/23932029e1c0c0d1651730fb7ad5eb93ef89b4c8\nhttps://github.com/krayin/laravel-crm/releases/tag/v2.2.9\nhttps://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Lead/src/Repositories/LeadRepository.php#L114-L122\nhttps://github.com/krayin/laravel-crm/blob/v2.2.8/packages/Webkul/Lead/src/Repositories/LeadRepository.php#L169-L179\nhttps://www.vulncheck.com/advisories/CVE-2026-163736\n",
-  "aliases": "CVE-2026-163736\n",
+  "aliases": "CVE-2026-163736\nGHSA-fgv9-7wx4-8rwc\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/EnisAksu/Argonis/blob/main/CVEs/MultiCommander/MultiCommander_MoTW_Bypass.md\nhttps://multicommander.com/\nhttps://www.vulncheck.com/advisories/CVE-2026-163780\n",
-  "aliases": "CVE-2026-163780\n",
+  "aliases": "GHSA-w532-mp58-rw7g\nCVE-2026-163780\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

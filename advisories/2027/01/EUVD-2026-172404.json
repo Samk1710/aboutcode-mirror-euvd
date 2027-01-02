@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/EnisAksu/Argonis/blob/main/CVEs/PowerISO/PowerISO_MoTW_Bypass.md\nhttps://www.poweriso.com/\nhttps://www.vulncheck.com/advisories/CVE-2026-163782\n",
-  "aliases": "CVE-2026-163782\n",
+  "aliases": "CVE-2026-163782\nGHSA-gpm3-3gv9-p6x2\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

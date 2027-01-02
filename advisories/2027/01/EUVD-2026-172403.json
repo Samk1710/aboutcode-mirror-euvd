@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/EnisAksu/Argonis/blob/main/CVEs/muCommander/muCommander_MoTW_Bypass.md\nhttps://github.com/mucommander/mucommander/blob/1.6.2-1/mucommander-core/src/main/java/com/mucommander/job/impl/UnpackJob.java#L300-L320\nhttps://github.com/mucommander/mucommander/releases/tag/1.6.2-1\nhttps://www.vulncheck.com/advisories/CVE-2026-163781\n",
-  "aliases": "CVE-2026-163781\n",
+  "aliases": "CVE-2026-163781\nGHSA-qvvx-2g2w-8m3g\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

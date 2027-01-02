@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://x-diesel.com/?whatsnew\nhttps://github.com/EnisAksu/Argonis/blob/main/CVEs/UnrealCommander/UnrealCommander_MoTW_Bypass.md\nhttps://www.vulncheck.com/advisories/CVE-2026-163790\n",
-  "aliases": "CVE-2026-163790\n",
+  "aliases": "CVE-2026-163790\nGHSA-97gj-w26v-6wp5\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

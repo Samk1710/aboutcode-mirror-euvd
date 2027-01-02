@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/doublecmd/doublecmd/commit/5fdd7d62ff66523617db19b27e1fbf458159d0da\nhttps://github.com/doublecmd/doublecmd/commit/afa43cdb3f512038502c6c7a4fa48dc4276da5bb\nhttps://github.com/doublecmd/doublecmd/releases/tag/v1.2.13\nhttps://github.com/doublecmd/doublecmd/blob/v1.2.12/src/filesources/wcxarchive/uwcxarchivecopyoutoperation.pas#L265-L360\nhttps://github.com/EnisAksu/Argonis/blob/main/CVEs/DoubleCommander/DoubleCommander_MoTW_Bypass.md\nhttps://www.vulncheck.com/advisories/CVE-2026-163784\n",
-  "aliases": "CVE-2026-163784\n",
+  "aliases": "GHSA-rqj6-653w-7qg9\nCVE-2026-163784\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

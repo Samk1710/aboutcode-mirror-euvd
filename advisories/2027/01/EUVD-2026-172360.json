@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
   "references": "https://github.com/SModelS/smodels/issues/60\nhttps://github.com/SModelS/smodels/blob/3.3.0/smodels/tools/particlesLoader.py#L117-L125\nhttps://www.vulncheck.com/advisories/CVE-2026-163738\n",
-  "aliases": "CVE-2026-163738\n",
+  "aliases": "CVE-2026-163738\nGHSA-4rjr-5g99-xxp6\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

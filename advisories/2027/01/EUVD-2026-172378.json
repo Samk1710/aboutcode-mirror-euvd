@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/SiriLee/dsh-rewind/security/advisories/GHSA-f5vp-j8xr-xx99\nhttps://github.com/SiriLee/dsh-rewind/commit/3483ec224665896fce4983abaa29062470a07d6b\nhttps://github.com/SiriLee/dsh-rewind/releases/tag/v0.30.1\nhttps://github.com/SiriLee/dsh-rewind/blob/v0.30.0/native/store/src/fs.rs#L162-L187\nhttps://www.vulncheck.com/advisories/CVE-2026-163756\n",
-  "aliases": "CVE-2026-163756\n",
+  "aliases": "GHSA-qmx6-4mfg-7fff\nCVE-2026-163756\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [

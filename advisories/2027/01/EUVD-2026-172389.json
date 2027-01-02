@@ -8,7 +8,7 @@
   "baseScoreVersion": "4.0",
   "baseScoreVector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
   "references": "https://github.com/haydenbleasel/files-sdk/security/advisories/GHSA-qvpw-2wfc-jqpc\nhttps://github.com/haydenbleasel/files-sdk/commit/0cecde67d35cec18b35363c7df997a4d9be12b7c\nhttps://github.com/haydenbleasel/files-sdk/releases/tag/files-sdk%403.3.1\nhttps://github.com/haydenbleasel/files-sdk/blob/files-sdk%403.3.0/packages/files-sdk/src/internal/key-prefix.ts#L1-L30\nhttps://www.vulncheck.com/advisories/CVE-2026-163767\n",
-  "aliases": "CVE-2026-163767\n",
+  "aliases": "CVE-2026-163767\nGHSA-w3g5-rhp8-vw8m\n",
   "assigner": "VulnCheck",
   "epss": 0.0,
   "enisaIdProduct": [
